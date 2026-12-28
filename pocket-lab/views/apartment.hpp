@@ -506,7 +506,7 @@ inline void View::project(Game &g) {
                     save.done    ? tr("✓ Готово")
                     : save.moves ? tr("В работе")
                                  : to_string(spec.size()) +
-                                       (spec.size() == 1 ? pick(" circuit", " линия", " 条回路") : tr(" лин.")),
+                                       (spec.size() == 1 ? tr(" линия") : tr(" лин.")),
                     x + 185, y + 15,
                     on          ? ink
                     : save.done ? mint
