@@ -4,7 +4,7 @@
 Последовательно	Series	串联
 Параллельно	Parallel	并联
 Смешанные цепи	Mixed circuits	混联电路
-Подбери ток	Tune the current	调节电流
+Подбери ток	Match the current	调节电流
 Один путь для тока	One path for current	电流只有一条路径
 Независимые ветви	Independent branches	独立支路
 Общий участок и ветви	A shared path and branches	干路与支路
@@ -256,7 +256,7 @@ Y меняет схему.	Y changes the circuit.	按 Y 切换电路。
 Яркость зависит от мощности. Сопротивление задано.	Power sets brightness. Resistance is fixed.	亮度取决于功率。电阻为定值。
 В последовательной цепи ток одинаков.	Current is the same throughout a series circuit.	串联电路中各处的电流相等。
 В параллельных ветвях одинаково напряжение.	Parallel branches share the same voltage.	并联电路中各支路的电压相等。
-В режиме «Подбери ток» меняй лампы.	In Tune the current, change the bulbs.	在调节电流模式中更换灯泡。
+В режиме «Подбери ток» меняй лампы.	Swap bulbs in Match the current.	在调节电流模式中更换灯泡。
 задаёт 6, 12 или 24 Ом. Открой X и нажми →.	sets 6, 12 or 24 Ω. Press X, then →.	可选 6、12 或 24 Ω。按 X 再按 →。
 На экране «Цепи» кнопка Y открывает проект квартиры.	In Circuits, press Y for the apartment project.	在电路界面按 Y 打开公寓布线项目。
 Страница	Page	翻页
@@ -559,8 +559,8 @@ X   Аудиовыход · системный	X   Audio output · System	X   �
 Собери щиток с двумя кухонными линиями.	Build a panel with two kitchen circuits.	给配电箱配两条厨房回路。
 Семейный вечер	Family evening	家庭之夜
 Проверь четыре смены и отдельную линию ванной.	Check four periods and a separate bathroom circuit.	检查四个时段和独立的浴室回路。
-Три комнаты под ключ	Three rooms, ready to go	三室全套布线
-18 нагрузок, 8 линий, четыре смены и смета.	18 loads, 8 circuits, four periods and a budget.	18 个负载，8 条回路，4 个时段，预算有限。
+Три комнаты под ключ	The whole apartment	三室全套布线
+18 нагрузок, 8 линий, четыре смены и смета.	Plan 8 circuits for 18 loads. Check all four times of day.	18 个负载，8 条回路，4 个时段，预算有限。
 Свободный проект	Free design	自由设计
 Меняй мощности и расписания. Наблюдай за щитком.	Change power and schedules. Watch the panel.	改变功率与使用时段，观察配电箱。
 Л	C	路
@@ -587,9 +587,9 @@ X   Аудиовыход · системный	X   Audio output · System	X   �
 Д	D	日
 В	V	V
 Н	N	N
-Точек	Points	接点
+Точек	Loads	接点
 Масштаб	Zoom	缩放
-Стрелки выбирают комнату    L1 и R1 меняют масштаб	Arrows select a room    L1 and R1 zoom	方向键选房间    L1 和 R1 缩放
+Стрелки выбирают комнату    L1 и R1 меняют масштаб	Use the arrows to pick a room. Press L1 or R1 to zoom.	方向键选房间    L1 和 R1 缩放
 Комната	Room	房间
 Щиток	Panel	配电箱
 Помощь	Help	帮助
@@ -628,7 +628,7 @@ X   Аудиовыход · системный	X   Audio output · System	X   �
 Схема	Diagram	电路图
 230 В	230 V	230 V
 Разрыв	Break	断路
-Питание	Power	供电
+Питание	Power on	供电
 Отключён	Off	断开
 0 А	0 A	0 A
 Нет приборов	No appliances	无电器
@@ -640,11 +640,11 @@ X   Аудиовыход · системный	X   Audio output · System	X   �
 Печь	Oven	烤箱
 Уборка	Clean	清扫
 Бак	Tank	水箱
-Цифра = № комнаты	Digit = room no.	数字 = 房间号
+Цифра = № комнаты	Dots show room numbers	数字 = 房间号
 Ввод отключён	Main off	总路已断开
 отключена	off	已断开
-↑↓ линия    ←→ масштаб    L1 и R1 смена    Вт под точками	↑↓ circuit    ←→ zoom    L1 R1 period    Watts below dots	↑↓ 回路    ←→ 缩放    L1 R1 时段    点下方为瓦数
-↑↓ линия    ←→ масштаб    L1 и R1 смена    A разрыв цепи	↑↓ circuit    ←→ zoom    L1 R1 period    A cut power	↑↓ 回路    ←→ 缩放    L1 R1 时段    A 断开
+↑↓ линия    ←→ масштаб    L1 и R1 смена    Вт под точками	↑↓ Circuit    ←→ Zoom    L1 R1 Time of day    Watts below dots	↑↓ 回路    ←→ 缩放    L1 R1 时段    点下方为瓦数
+↑↓ линия    ←→ масштаб    L1 и R1 смена    A разрыв цепи	↑↓ Circuit    ←→ Zoom    L1 R1 Time of day    A Toggle power	↑↓ 回路    ←→ 缩放    L1 R1 时段    A 断开
 Включить	Turn on	接通
 Отключить	Turn off	断开
 С чего начать	Getting started	从哪里开始
@@ -692,9 +692,9 @@ L1 и R1 в щитке меняют время. Для каждой линии �
 Перейти к прибору	Go to appliance	前往电器
 Перейти к щитку	Go to panel	前往配电箱
 Исправить	Fix	修改
-План квартиры	Apartment plan	公寓平面图
+План квартиры	Floor plan	公寓平面图
 Комнаты	Rooms	房间
-Общая схема	Full diagram	总电路图
+Общая схема	Wiring diagram	总电路图
 Разбор цепи	Circuit analysis	电路解析
 Замыкание	Short circuit	短路
 Не все концы соединены	Loose wire ends	有线头未连接
@@ -725,7 +725,7 @@ R всей цепи	Total R	总电阻 R
 снята	removed	已取下
 Те же две лампы	The same two bulbs	相同的两个灯泡
 Батарея ·	Battery ·	电池 ·
-R цепи	Circuit R	总电阻
+R цепи	Resistance	总电阻
 Общий ток	Total current	总电流
 Лампа А	Bulb A	灯泡 A
 Лампа Б	Bulb B	灯泡 B
@@ -775,7 +775,7 @@ I = 0 А	I = 0 A	I = 0 A
 Ток	Current	电流
 Провод	Wire	导线
 Есть разрывы	Gaps remain	还有断点
-Стыки на месте	All ends joined	全部接好
+Стыки на месте	All wires connected	全部接好
 Выбери лампу	Pick a bulb	选择灯泡
 Повернуть	Rotate	旋转
 Лампа снята	Bulb removed	已取下灯泡
@@ -788,8 +788,9 @@ X  Измерения	X  Meters	X  测量
 Замкнуть	Close	闭合
 Проверь провода	Check wires	检查导线
 Y  Другая схема	Y  Next circuit	Y  更换电路
-Цель достигнута	Goal reached	达到目标
+Цель достигнута	You got it!	达到目标
 Y  Завершить	Y  Finish	Y  完成
+Завершить	Finish	完成
 Концы проводов	Wire ends	导线两端
 Соедини их	Connect them	将其接好
 Ток другой	Wrong current	电流不符

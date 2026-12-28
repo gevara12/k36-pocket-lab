@@ -6,9 +6,9 @@ These are 640 × 480 captures from the games. Select a picture to open it at ful
 
 ## Electrician
 
-| [**Tune the current**](https://github.com/gevara12/k36-pocket-lab/releases/latest/download/Electrician-K36.zip) | [**Series or parallel?**](https://github.com/gevara12/k36-pocket-lab/releases/latest/download/Electrician-K36.zip) |
+| [**Match the current**](https://github.com/gevara12/k36-pocket-lab/releases/latest/download/Electrician-K36.zip) | [**Series or parallel?**](https://github.com/gevara12/k36-pocket-lab/releases/latest/download/Electrician-K36.zip) |
 | --- | --- |
-| [![Tune the current](electrician.png)](electrician.png) | [![Series or parallel?](comparison.png)](comparison.png) |
+| [![Match the current](electrician.png)](electrician.png) | [![Series or parallel?](comparison.png)](comparison.png) |
 | Split the current between two branches and bring the total to 0.6 A. | Compare the same two bulbs across two circuits on a 6 V battery. |
 
 

@@ -18,8 +18,9 @@ def run(*args, cwd=ROOT, env=None, log=None):
 
 
 def prepare(out, games, reuse):
-    if not reuse:
-        run(sys.executable, "-B", "tools/prepare.py", out)
+    # Text and supported glyphs depend on both the source and the translation file.
+    # Refresh them even on a quick rebuild so new labels cannot use a stale table.
+    run(sys.executable, "-B", "tools/prepare.py", out)
     for family in sorted(set(row[1] for row in games)):
         src = ROOT / ("pocket-" + family)
         if family == "six":
@@ -99,7 +100,7 @@ def main():
     parser.add_argument("--languages", default="en,ru,zh")
     parser.add_argument("--screens", type=Path)
     parser.add_argument("--only", nargs="+", choices=[row[0] for row in GAMES])
-    parser.add_argument("--reuse", action="store_true", help="Reuse prepared artwork, fonts and dictionary")
+    parser.add_argument("--reuse", action="store_true", help="Reuse baked artwork and native image helpers")
     parser.add_argument("--quick", action="store_true", help="Skip compiler optimization in UI tests")
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--qa-only", action="store_true")

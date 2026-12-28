@@ -484,7 +484,13 @@ inline void View::paint(Game &g) {
         status(tr("Выключатели"), tr("Меняй их по ") + keyName(A));
     if (r.lab)
         footer({{A, tr("Изменить")}, {X, tr("Приборы")}, {Y, tr("Схема")}, {Select, tr("Правила")}});
-    else
-        footer({{A, tr("Действие")}, {X, tr("Приборы")}, {Y, tr("Проверить")}, {Start, tr("Пауза")}});
+    else {
+        const char *command = selectedPart.part == Part::Lead ? tr("Повернуть")
+                              : selectedPart.part == Part::Switch ? (dial ? tr("Разомкнуть") : tr("Замкнуть"))
+                              : lamp && r.active(r.cursor) ? tr("Сменить")
+                                                          : tr("Действие");
+        footer({{A, command}, {X, tr("Приборы")}, {Y, ready ? tr("Завершить") : tr("Проверить")},
+                {Start, tr("Пауза")}});
+    }
 }
 } // namespace pocket
