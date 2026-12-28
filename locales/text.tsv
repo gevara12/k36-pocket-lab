@@ -1,0 +1,2488 @@
+# ru	en	zh-Hans
+Электрик	Electrician	电工
+Цепи	Circuits	电路
+Последовательно	Series	串联
+Параллельно	Parallel	并联
+Смешанные цепи	Mixed circuits	混联电路
+Подбери ток	Tune the current	调节电流
+Один путь для тока	One path for current	电流只有一条路径
+Независимые ветви	Independent branches	独立支路
+Общий участок и ветви	A shared path and branches	干路与支路
+Сопротивление и ток	Resistance and current	电阻与电流
+Портовый кран	Harbor Crane	港口起重机
+Крановщик	Crane operator	起重机司机
+На весах	On the scales	天平
+Рычаги	Levers	杠杆
+Полиспаст	Pulleys	滑轮组
+Погрузка	Cargo lift	装货
+Уравновесь груз	Balance the load	平衡重物
+Плечо и сила	Lever arm and force	力臂与力
+Сила и длина троса	Force and rope length	拉力与绳长
+Лебёдка и бюджет	Winch and budget	绞车与预算
+Часовщик	Clockmaker	钟表匠
+Мастерская	Workshop	工坊
+Пара колёс	Two wheels	两轮传动
+Направление	Direction	方向
+Ремни	Belts	皮带
+Редуктор	Gearbox	减速器
+Зубья и скорость	Teeth and speed	齿数与转速
+Соседние шестерни	Meshing gears	齿轮啮合
+Прямой или крестом	Open or crossed	开口或交叉
+Две ступени передачи	Two stages of gearing	两级传动
+Капитан Архимед	Captain Archimedes	阿基米德船长
+Верфь	Shipyard	船厂
+Плот	Raft	木筏
+Погружение	Diving	下潜
+Балласт	Ballast	压载
+Спасатели	Rescue crew	救援队
+Масса и объём	Mass and volume	质量与体积
+Осадка в разной воде	Draft in different waters	不同水域的吃水深度
+Нейтральная плавучесть	Neutral buoyancy	中性浮力
+Груз и равновесие	Cargo and balance	载货与平衡
+Водопроводчик	Plumber	水管工
+Водоканал	Waterworks	自来水厂
+Башня	Tower	水塔
+Два бака	Two tanks	双水箱
+Трубопровод	Pipeline	管道
+Гидропресс	Hydraulic press	液压机
+Напор у дома	Pressure at the house	入户水压
+Общий уровень	A common water level	相通的水面
+Поток и сопротивление	Flow and resistance	流量与阻力
+Площадь поршня	Piston area	活塞面积
+Солнечный луч	Sunbeam	一束阳光
+Оптика	Optics	光学
+У берега	At the shore	岸边
+Линза	Lens	透镜
+Палитра	Palette	调色板
+Телескоп	Telescope	望远镜
+Свет на границе сред	Light at a boundary	介质交界处的光
+Собери изображение	Form an image	透镜成像
+Смешай цветные лучи	Mix colored beams	混合彩色光束
+Пара линз	Two lenses	两枚透镜
+Тёплый дом	Warm Home	温暖小屋
+Микроклимат	Indoor climate	室内气候
+Кружка чая	Cup of tea	一杯茶
+Утепление	Insulation	保温
+Солнце	Sunlight	阳光
+Зимовка	Winter	过冬
+Остывание и нагрев	Cooling and heating	冷却与加热
+Стены и окна	Walls and windows	墙壁与窗户
+Тень и вентиляция	Shade and ventilation	遮阳与通风
+Тепло и расход энергии	Heat and energy use	热量与能耗
+Космическая почта	Space Mail	太空邮差
+Орбиты	Orbits	轨道
+Старт	Launch	发射
+На орбите	In orbit	在轨飞行
+Переход	Transfer	变轨
+Стыковка	Docking	对接
+Импульс и притяжение	Momentum and gravity	动量与引力
+Высота и скорость	Altitude and speed	高度与速度
+Экономь топливо	Save fuel	节省燃料
+Выбери момент старта	Time your launch	选择发射时机
+Мастер звука	Sound Master	声音大师
+Акустика	Acoustics	声学
+Струна	String	琴弦
+Эхо	Echo	回声
+Две волны	Two waves	两列波
+Резонатор	Resonator	共鸣器
+Длина и натяжение	Length and tension	长度与张力
+Измерь расстояние	Measure the distance	测量距离
+Фаза и амплитуда	Phase and amplitude	相位与振幅
+Настрой трубу	Tune the pipe	调节音管
+Фабрика молекул	Molecule Factory	分子工厂
+Молекулы	Molecules	分子
+Атомы	Atoms	原子
+Связи	Bonds	化学键
+Уравнения	Equations	方程式
+Запасы	Supplies	库存
+Собери состав	Build the molecule	组合分子
+Проверь валентность	Check the valence	检查化合价
+Баланс атомов	Balance the atoms	配平原子
+Лимит и остаток	Limiting reagent and excess	限量试剂与剩余量
+Сад Менделя	Mendel's Garden	孟德尔花园
+Оранжерея	Greenhouse	温室
+Лепестки	Petals	花瓣
+Потомство	Offspring	子代
+Родословная	Pedigree	家系图
+Два признака	Two traits	两对性状
+Окраска и аллели	Color and alleles	花色与等位基因
+Решётка Пеннета	Punnett square	庞氏方格
+Восстанови генотип	Infer the genotype	推断基因型
+Независимые признаки	Independent traits	独立遗传的性状
+Живой остров	Living Island	生命之岛
+Экосистема	Ecosystem	生态系统
+Луг	Meadow	草地
+Стадо	Herd	兽群
+Хищники	Predators	捕食者
+Сто лет	A century	百年
+Вода и растения	Water and plants	水与植物
+Пастбище и травоядные	Pasture and grazers	牧场与食草动物
+Пищевая сеть	Food web	食物网
+Устойчивая популяция	A stable population	稳定的种群
+Планета погоды	Weather Planet	气象星球
+Метеостанция	Weather station	气象站
+Облако	Cloud	云
+Ветер	Wind	风
+Перевал	Mountain pass	山口
+Побережье	Coast	海岸
+Точка росы	Dew point	露点
+Давление и поток	Pressure and airflow	气压与气流
+Осадки в горах	Mountain rainfall	山区降水
+Море и суша	Land and sea	陆地与海洋
+Логические ворота	Logic Gates	逻辑门
+Схемы	Diagrams	电路图
+Вентиль	Gate	逻辑门
+Автоматика	Control	自动控制
+Сложение	Addition	加法
+Память	Memory	记忆
+Таблица истинности	Truth table	真值表
+Несколько условий	Multiple conditions	多个条件
+Сумма и перенос	Sum and carry	和与进位
+Триггер и счётчик	Flip-flop and counter	触发器与计数器
+Робот-почтальон	Postbot	邮递机器人
+Маршруты	Routes	路线
+Первые письма	First letters	第一批信件
+Циклы	Loops	循环
+Развилки	Branches	分支
+Процедуры	Procedures	子程序
+Команды по клеткам	Move tile by tile	逐格移动
+Повторяй узор	Repeat a pattern	重复图案
+Проверяй путь	Check the path	检查路线
+Вызов подпрограммы	Call a subroutine	调用子程序
+Строитель мостов	Bridge Builder	桥梁工程师
+Переправы	Crossings	跨越河流
+Ферма	Truss	桁架
+Под нагрузкой	Under load	承重
+Тросы	Cables	缆索
+Смета	Budget	预算
+Жёсткие треугольники	Rigid triangles	稳定的三角形
+Сжатие и растяжение	Compression and tension	受压与受拉
+Тяги и подпорки	Ties and struts	拉杆与撑杆
+Прочность и цена	Strength and cost	强度与成本
+Остров вероятностей	Probability Island	概率岛
+Вероятности	Probability	概率
+Кости	Dice	骰子
+Двери и приз	Prize doors	门后的奖品
+Совпадения	Matches	巧合
+Случайный путь	Random walk	随机游走
+Суммы и шансы	Sums and odds	点数和与概率
+Менять ли дверь	Should you switch?	要换门吗？
+Дни рождения	Birthdays	生日
+Шаги и ожидание	Steps and averages	步数与期望
+Чёрный ящик	Black Box	黑箱
+Гипотезы	Hypotheses	假设
+Механизм	Mechanism	机械装置
+Сеть	Network	网络
+Логика	Logic	逻辑
+Функция	Function	函数
+Передаточное отношение	Gear ratio	传动比
+Ток и напряжение	Current and voltage	电流与电压
+Двоичные входы	Binary inputs	二进制输入
+Найди правило	Find the rule	找出规律
+Светлячки	Fireflies	萤火虫
+Что изменилось?	What Changed?	哪里变了？
+Сокобан	Sokoban	推箱子
+Найди лишнего	Odd One Out	找不同
+Зеркальный лабиринт	Mirror Maze	镜子迷宫
+Сигналы	Signals	信号
+Витрины	Displays	橱窗
+Склады	Warehouses	仓库
+Наборы	Sets	组合
+Пещеры	Caves	洞穴
+Полянка	Clearing	林间空地
+У ручья	By the brook	小溪边
+Ночной лес	Night forest	夜晚的森林
+В обратном порядке	Backwards	倒序
+На столе	On the table	桌上
+В лавке	At the shop	商店里
+В мастерской	In the workshop	工坊里
+В музее	At the museum	博物馆里
+У причала	By the pier	码头边
+В амбаре	In the barn	谷仓里
+Грузовой двор	Freight yard	货场
+Дальний док	Far dock	远处的船坞
+Малыши	Little ones	小家伙
+Друзья	Friends	朋友
+Детали	Details	细节
+Зоркий глаз	Eagle eye	火眼金睛
+Вход в грот	Cave mouth	洞口
+Синие своды	Blue caverns	蓝色洞窟
+Россыпи	Gem beds	宝石滩
+Глубины	The depths	深处
+От 2 до 4 сигналов	2 to 4 signals	2 至 4 个信号
+От 3 до 6 сигналов	3 to 6 signals	3 至 6 个信号
+От 3 до 8 сигналов	3 to 8 signals	3 至 8 个信号
+От 3 до 7 · с конца	3 to 7 · backwards	3 至 7 个 · 倒序
+6 предметов · 1 отличие	6 items · 1 change	6 件物品 · 1 处变化
+9 предметов · 2 отличия	9 items · 2 changes	9 件物品 · 2 处变化
+12 предметов · 3 отличия	12 items · 3 changes	12 件物品 · 3 处变化
+20 предметов · 4 отличия	20 items · 4 changes	20 件物品 · 4 处变化
+Первые шаги	First steps	初次尝试
+Два и три ящика	Two or three boxes	两三个箱子
+Тесные проходы	Tight spaces	狭窄通道
+Для мастеров	For experts	高手挑战
+Поле 3 × 3	3 × 3 grid	3 × 3 方格
+Поле 4 × 4	4 × 4 grid	4 × 4 方格
+Поле 5 × 5	5 × 5 grid	5 × 5 方格
+Поле 6 × 6	6 × 6 grid	6 × 6 方格
+Первые отражения	First reflections	初识反射
+Повороты луча	Bending light	光束转向
+Пересечения	Crossings	交叉路径
+Длинные пути	Long paths	漫长路线
+Из резервной копии	Restored from backup	已从备份恢复
+Аудио недоступно	Audio unavailable	无法播放声音
+Звук выключен в меню паузы	Sound muted in the pause menu	暂停菜单中已静音
+Как играть	How to play	玩法
+Измерения	Measurements	测量
+Опыты	Experiments	实验
+Подсказки	Hints	提示
+Q и E	Q and E	Q 和 E
+L1 и R1	L1 and R1	L1 和 R1
+Собери цепь без свободных концов.	Build a circuit with no loose ends.	接好电路，别留下悬空的线头。
+Стрелки выбирают деталь.	Use the arrows to select a part.	用方向键选择元件。
+меняет её.	changes it.	可调整元件。
+Зажги только указанные лампы.	Light only the bulbs shown.	只点亮指定的灯泡。
+Поверни провода, замкни нужные выключатели.	Rotate wires and close the right switches.	旋转导线，闭合相应的开关。
+X откроет показания приборов.	Press X for meter readings.	按 X 查看仪表读数。
+Когда цель достигнута, нажми Y для проверки.	When you're ready, press Y to check.	完成后按 Y 检查。
+На экране «Цепи» нажми X для опытов.	In Circuits, press X to experiment.	在电路界面按 X 进入实验。
+Y меняет схему.	Y changes the circuit.	按 Y 切换电路。
+выбирают детали.	select parts.	可选择元件。
+меняет напряжение батареи.	changes the battery voltage.	可调节电池电压。
+На лампе меняй сопротивление или сними её.	Change a bulb's resistance or remove it.	调节灯泡电阻，或取下灯泡。
+Разомкни выключатель в одной из ветвей.	Open the switch on one branch.	断开一条支路上的开关。
+В приборах листай расчёты и сравнение стрелками.	Use the arrows in Meters to compare results.	在仪表中用方向键查看计算和对比结果。
+Для лампы ток I = U / R, мощность P = U × I.	Bulb current I = U / R, power P = U × I.	灯泡电流 I = U / R，功率 P = U × I。
+Яркость зависит от мощности. Сопротивление задано.	Power sets brightness. Resistance is fixed.	亮度取决于功率。电阻为定值。
+В последовательной цепи ток одинаков.	Current is the same throughout a series circuit.	串联电路中各处的电流相等。
+В параллельных ветвях одинаково напряжение.	Parallel branches share the same voltage.	并联电路中各支路的电压相等。
+В режиме «Подбери ток» меняй лампы.	In Tune the current, change the bulbs.	在调节电流模式中更换灯泡。
+задаёт 6, 12 или 24 Ом. Открой X и нажми →.	sets 6, 12 or 24 Ω. Press X, then →.	可选 6、12 或 24 Ω。按 X 再按 →。
+На экране «Цепи» кнопка Y открывает проект квартиры.	In Circuits, press Y for the apartment project.	在电路界面按 Y 打开公寓布线项目。
+Страница	Page	翻页
+Понятно	Got it	明白
+Назад	Back	返回
+Стрелки	Arrows	方向键
+Крестовина	D-pad	方向键
+Запомни, кто загорается и в каком порядке.	Remember which fireflies light up and in what order.	记住哪些萤火虫亮了，以及发光顺序。
+У каждого светлячка свой звук и своя кнопка.	Each firefly has its own sound and button.	每只萤火虫都有对应的声音和按键。
+Дождись сигнала «Твой ход».	Wait for “Your turn”.	等到出现“轮到你了”。
+Повторяй кнопками A, B, X, Y или стрелками.	Repeat with A, B, X, Y or the arrows.	用 A、B、X、Y 或方向键重现顺序。
+После успеха цепочка станет длиннее.	Get it right and the sequence grows.	答对后，序列会变长。
+В последнем режиме отвечай с конца.	In the last mode, repeat in reverse.	最后一种模式要倒序作答。
+Запомни предметы на полках.	Memorize the items on the shelves.	记住架子上的物品。
+закроет витрину на мгновение.	hides the display for a moment.	会暂时遮住橱窗。
+Что изменилось за это время?	What changed while it was hidden?	遮住的这段时间里，哪里变了？
+Ищи новые предметы или перестановки.	Look for new items or swaps.	找出新增或互换位置的物品。
+Выбери изменённое место и нажми	Select a changed spot and press	选中有变化的位置，按
+Найди все отличия в пяти витринах.	Find all the changes in five displays.	找出五个橱窗里的所有变化。
+Доставь все ящики на круглые метки.	Push every box onto a round marker.	把每个箱子推到圆形标记上。
+ведёт бобра по складу.	moves the beaver around the warehouse.	控制海狸在仓库里移动。
+Подойди к ящику и шагни в его сторону.	Walk up to a box, then step toward it.	走到箱子旁，再朝箱子走一步。
+За раз можно толкать только один ящик.	Push just one box at a time.	一次只能推一个箱子。
+Тянуть ящики на себя нельзя.	You can't pull boxes.	箱子只能推，不能拉。
+X отменяет шаг. Y начинает уровень заново.	X undoes a move. Y restarts the level.	按 X 撤销一步。按 Y 重玩本关。
+Найди одну непохожую картинку.	Find the picture that doesn't match.	找出与众不同的那张图。
+В каждом наборе есть ровно одно отличие.	Each set has exactly one odd picture.	每组只有一张图不同。
+перемещает рамку.	moves the frame.	移动选框。
+подтверждает твой выбор.	confirms your choice.	确认选择。
+Пройди восемь наборов подряд.	Complete eight sets in a row.	连续完成八组。
+Если ошибёшься, попробуй ещё раз.	Made a mistake? Try again.	选错了？再试一次。
+Зажги лучом все кристаллы сразу.	Light up all the crystals at once.	让所有水晶同时亮起。
+Свет проходит сквозь кристалл дальше.	Light travels through crystals.	光可以穿过水晶。
+Выбери зеркало и нажми	Select a mirror and press	选择镜子，按
+Зеркало отражает свет под прямым углом.	A mirror turns the beam by 90°.	镜子让光束转向 90°。
+Y выбирает следующее зеркало.	Y selects the next mirror.	按 Y 选择下一面镜子。
+X отменяет последний поворот.	X undoes the last turn.	按 X 撤销上次旋转。
+Повторяй по положению или по звуку.	Follow the positions or the sounds.	根据位置或声音重复顺序。
+Сверху X, справа A, снизу B, слева Y.	X up, A right, B down, Y left.	上 X，右 A，下 B，左 Y。
+повторяют показ.	replay the sequence.	可重播序列。
+Повтор стоит один ход. Время не ограничено.	A replay costs one move. No time limit.	重播计为一步。不限时。
+Ошибся? Светлячки повторят цепочку.	A miss makes the fireflies repeat the pattern.	出错后，萤火虫会重播一遍。
+Начни ответ заново с первого сигнала.	Start again with the first signal.	从第一个信号重新开始。
+Рассмотри каждую полку слева направо.	Scan each shelf from left to right.	从左到右观察每层架子。
+Запоминай предметы небольшими группами.	Remember the items in small groups.	把物品分成小组来记。
+X покажет, как было раньше.	Press X to see the original display.	按 X 查看原来的橱窗。
+Вернись по X. Просмотр стоит один ход.	Press X to return. A peek costs one move.	再按 X 返回。查看计为一步。
+На месте старого может появиться новый предмет.	One item may replace another.	有的物品可能被换掉了。
+При обмене отметь оба места.	If two items swap, mark both spots.	如果物品互换了位置，两处都要标记。
+Сначала найди место для бобра.	First, find where the beaver should stand.	先找好海狸要站的位置。
+Для толчка нужна клетка позади ящика.	Leave room behind a box to push it.	箱子后面得留一格才能推。
+покажет опасные места.	shows danger spots.	显示危险位置。
+С красных крестиков ящик уже не спасти.	A box on a red cross is stuck for good.	箱子推上红叉就再也推不出来了。
+Не перекрывай ящиком узкие проходы.	Keep narrow passages clear.	别用箱子堵住狭窄的通道。
+Чтобы выйти из тупика, отменяй ходы по X.	Stuck? Use X to undo moves.	卡住了？按 X 撤销几步。
+Просматривай ряды последовательно.	Check one row at a time.	逐行查看。
+Сравнивай форму, цвет и направление.	Compare shape, color and direction.	比较形状、颜色和方向。
+Проверь детали.	Check the details.	仔细看细节。
+Сосчитай лепестки или точки на кубиках.	Count petals or dots on the dice.	数一数花瓣或骰子的点数。
+Время не ограничено.	There's no time limit.	不限时。
+Сначала в рекорде учитываются ходы, потом время.	Fewer moves win. Time breaks a tie.	先比步数，步数相同再比时间。
+Начни от источника света.	Start at the light source.	从光源开始。
+Золотой наконечник показывает направление.	The gold tip shows the direction.	金色箭头指示方向。
+Если луч упёрся в камень, вернись назад.	If the beam hits a rock, trace it back.	光束碰到岩石时，沿原路往回看。
+Проверь зеркала, которые он уже прошёл.	Check the mirrors it already hit.	检查光束经过的镜子。
+перебирают зеркала.	cycle through mirrors.	可切换镜子。
+Лучи могут пересекаться и не мешают друг другу.	Beams can cross without affecting each other.	光束可以交叉，彼此不影响。
+Пробел открывает паузу. Для выхода нажми Cmd + Q.	Space pauses. Press Cmd + Q to quit.	空格暂停。按 Cmd + Q 退出。
+START открывает паузу. Для выхода держи START + SELECT.	START pauses. Hold START + SELECT to quit.	按 START 暂停。按住 START + SELECT 退出。
+Изменить	Change	更改
+←→ выбор    ↑↓ по	←→ select    ↑↓ step	←→ 选择    ↑↓ 步长
+A или R1 +1    L1 −1	A or R1 +1    L1 −1	A 或 R1 +1    L1 −1
+Опыт	Experiment	实验
+Задача	Problem	题目
+·  Свободный опыт	·  Free play	·  自由实验
+Стрелки выбирают    A и R1 вперёд    L1 назад	Arrows select    A or R1 next    L1 back	方向键选择    A 或 R1 下一个    L1 上一个
+Разбор	Analysis	解析
+Пример	Example	示例
+Проверка	Check	检查
+Правила	Rules	规则
+Наблюдение	Observation	观察
+Объяснение	Explanation	解释
+Прогноз	Prediction	预测
+Свободный опыт	Free play	自由实验
+Задание	Goal	目标
+Сейчас	Now	当前
+Что попробовать	Try this	试一试
+Все условия выполнены. Вернись к задаче и нажми Y.	All conditions met. Return to the problem and press Y.	条件都满足了。返回题目并按 Y。
+Сделай прогноз и проверь себя.	Make a prediction and test it.	先预测，再验证。
+Страницы	Pages	翻页
+Ответ	Answer	回答
+Проверить	Check	检查
+К опыту	To experiment	回到实验
+Лаборатория	Laboratory	实验室
+Выбирай стрелками. A или R1 листают варианты вперёд, L1 возвращает предыдущий.	Select with the arrows. A or R1 goes forward, L1 goes back.	用方向键选择。按 A 或 R1 查看下一项，按 L1 返回上一项。
+Выбери главу	Choose a chapter	选择章节
+Кнопка	Press	按
+откроет задачи. У каждой свой результат и своя сохранённая партия.	to see the problems. Each has its own score and save.	查看题目。每道题都有独立的成绩和存档。
+Проверь идею	Test your idea	验证想法
+Меняй условия. Нажми Y для проверки. Если что-то не сходится, появится подсказка.	Change the settings. Press Y to check. If something is off, you'll get a hint.	调整条件后按 Y 检查。若结果不对，会出现提示。
+Разберись в расчётах	Explore the math	了解计算过程
+Нажми X и листай страницы стрелками. На третьей странице проверь свой прогноз.	Press X, then turn pages with the arrows. Test your prediction on page three.	按 X 后用方向键翻页。在第三页验证预测。
+Опыты без оценок	Try it without scoring	自由探索
+На экране глав нажми X. Меняй параметры, наблюдай и сравнивай разные примеры по Y.	Press X on the chapter screen. Change settings, observe and press Y to compare examples.	在章节界面按 X。调整参数，观察结果，按 Y 切换示例进行比较。
+Возвращайся к задаче	Return to a problem	返回题目
+Опыты не меняют рекорды и решения.	Experiments leave scores and solutions intact.	实验不会影响纪录和解题进度。
+возвращает к главам.	returns to chapters.	返回章节。
+Пауза и выход	Pause and quit	暂停和退出
+открывает меню. Для выхода на K36 удерживай START и SELECT вместе.	opens the menu. On K36, hold START and SELECT together to quit.	打开菜单。在 K36 上同时按住 START 和 SELECT 退出。
+Глава пройдена!	Chapter complete!	本章完成！
+Получилось!	Success!	成功了！
+Новый рекорд	New record	新纪录
+Задача решена	Problem solved	解题成功
+К главам	Chapters	章节
+Дальше	Next	下一关
+Ещё раз	Try again	再试一次
+Задачи	Problems	题目
+Меморики	Memory Pairs	记忆配对
+Пятнашки	Fifteen	数字华容道
+Разминка	Warm-up	热身
+Знаток	Expert	高手
+Классика	Classic	经典
+карточки	cards	张卡片
+карточек	cards	张卡片
+Пробел	Space	空格
+ход	move	步
+хода	moves	步
+ходов	moves	步
+Сбой чтения	Read error	读取失败
+Пройдено	Cleared	已完成
+из 10	of 10	/ 10
+Продолжить ·	Resume ·	继续 ·
+Рекорд ·	Best ·	最佳 ·
+Квартира	Apartment	公寓
+В игре	In progress	进行中
+Сыграть ещё раз	Play again	再玩一次
+В  ·	V  ·	V  ·
+лампа	bulb	个灯泡
+лампы	bulbs	个灯泡
+ламп	bulbs	个灯泡
+Звезда за кратчайший путь	Earn a star for the shortest route	用最短路线赢取星星
+Продолжить	Resume	继续
+Заново	Restart	重玩
+Выбор	Select	选择
+Играть	Play	开始
+Ходы	Moves	步数
+Время	Time	时间
+Победы	Wins	胜场
+Новый рекорд!	New record!	新纪录！
+Отлично!	Excellent!	太棒了！
+Все уровни пройдены	All levels complete	已完成全部关卡
+Так держать!	Keep it up!	再接再厉！
+К режимам	Modes	模式
+Уровни	Levels	关卡
+Режимы	Modes	模式
+Ошибка записи · проверь карту	Write error · Check the card	写入失败 · 请检查存储卡
+Пауза	Pause	已暂停
+Выйти из игры	Quit game	退出游戏
+Сбросить опыт	Reset experiment	重置实验
+Начать уровень заново	Restart level	重玩本关
+Новая партия	New game	新游戏
+Выбрать уровень	Choose level	选择关卡
+Выбрать режим	Choose mode	选择模式
+Сменить игрока	Switch player	切换玩家
+Звук	Sound	声音
+Нет звука	No audio	无声音
+Выкл.	Off	关
+Не удалось сохранить партию	Couldn't save this game	无法保存游戏
+Звук игры · X для проверки	Game sound · X to test	游戏声音 · 按 X 试听
+X   Аудиовыход · прямой	X   Audio output · Direct	X   音频输出 · 直连
+X   Аудиовыход · системный	X   Audio output · System	X   音频输出 · 系统
+Опыт можно повторить с начала	You can restart the experiment	可从头开始实验
+Игра сохраняется автоматически	Progress saves automatically	自动保存进度
+К игре	Resume	继续游戏
+Выбрать	Select	选择
+Начать заново	Restart	重新开始
+Обе копии недоступны. Начать заново?	Both saves failed. Start over?	两份存档均不可用。重新开始吗？
+Вернуть исходные условия?	Restore the original settings?	恢复初始条件吗？
+Начать заново? Рекорд сохранится.	Start over? Your record will be kept.	重新开始吗？将保留纪录。
+Отмена	Cancel	取消
+Подтвердить	Confirm	确定
+Ошибка сохранения	Save error	保存失败
+Не удалось записать партию. Проверь место	Couldn't save. Check the free space	无法保存。请检查存储卡
+на карте или попробуй сохранить ещё раз.	on the card, or try saving again.	剩余空间，或重新尝试保存。
+При выходе можно потерять последние ходы.	Quitting may lose your latest moves.	退出可能会丢失最近的进度。
+Повторить	Retry	重试
+Выйти без записи	Quit without saving	不保存并退出
+Размер поля	Board size	棋盘大小
+Сложность	Difficulty	难度
+пар	pairs	对
+4 хода до цели	4 moves to go	还差 4 步
+Лёгкий расклад	Easy shuffle	简单布局
+Сложный расклад	Hard shuffle	困难布局
+Полное перемешивание	Full shuffle	完全打乱
+Все пары!	All paired!	全部配对！
+Собрано!	Solved!	拼好了！
+Пары	Pairs	配对
+На месте	In place	已就位
+Ошибка записи	Write error	写入失败
+Проверь карту	Check card	检查存储卡
+победа	win	胜
+победы	wins	胜
+побед	wins	胜
+Сравниваем…	Checking…	对比中…
+Где вторая?	Where's its pair?	另一张在哪？
+Есть пара!	A match!	配对成功！
+Запомни их	Remember them	记住位置
+Найди пару	Find a pair	找出一对
+Двигай плитку	Move the tile	移数字块
+Двигай клетку	Move the gap	移空格
+Образец	Solution	目标
+Числа по рядам	Numbers in rows	按行排列数字
+слева направо	left to right	从左到右
+Пустая клетка	Empty space	空格
+справа внизу	at bottom right	在右下角
+Таймер на паузе	Timer paused	计时暂停
+Вернуться	Go back	返回
+Сдвиг	Slide	移动
+Открыть	Flip	翻牌
+Плитки	Tiles	数字块
+Что движется в сторону нажатия	What moves in the direction you press	选择按键方向所移动的对象
+Найди две одинаковые картинки.	Find two identical pictures.	找出两张相同的图。
+Выбирай карточки стрелками или мышью.	Select cards with the arrows or mouse.	用方向键或鼠标选择卡片。
+Крестовиной выбирай карточку.	Use the D-pad to select a card.	用方向键选择卡片。
+открывает карточку.	flips the card.	翻开卡片。
+Совпавшие картинки останутся на поле.	Matching pictures stay face up.	配对的图片会保持翻开。
+Запоминай, где спрятались картинки.	Remember where each picture is hiding.	记住每张图片藏在哪里。
+Постарайся найти все пары за минимум ходов.	Find all pairs in as few moves as you can.	尽量少用步数找出所有配对。
+Расставь числа от 1 до 15 по рядам.	Arrange 1 to 15 in rows.	将 1 到 15 按行排好。
+Оставь пустое место справа внизу.	Leave the bottom right corner empty.	右下角留空。
+Стрелки двигают плитку.	Arrows move a tile.	方向键移动数字块。
+Стрелки двигают пустую клетку.	Arrows move the gap.	方向键移动空格。
+Можно нажать на золотую плитку мышью.	You can click a gold tile with the mouse.	可用鼠标点击金色数字块。
+Крестовина двигает плитку.	The D-pad moves a tile.	用方向键移动数字块。
+Крестовина двигает пустую клетку.	The D-pad moves the gap.	用方向键移动空格。
+Золотые плитки можно сдвинуть.	Gold tiles can slide.	金色数字块可以移动。
+показывает собранное поле.	shows the solved board.	显示完成后的棋盘。
+Направление движения меняется в паузе.	Change what moves in the pause menu.	可在暂停菜单里更改移动方式。
+Новая игра	New game	新游戏
+ящик	box	个箱子
+ящика	boxes	个箱子
+ящиков	boxes	个箱子
+зеркало	mirror	面镜子
+зеркала	mirrors	面镜子
+зеркал	mirrors	面镜子
+кристалл	crystal	颗水晶
+кристалла	crystals	颗水晶
+кристаллов	crystals	颗水晶
+Браво!	Bravo!	真棒！
+Все найдены!	Found them all!	全找到了！
+На месте!	In place!	全部就位！
+Зоркий глаз!	Eagle eye!	好眼力！
+Сияние!	Brilliant!	闪闪发光！
+Вернуть исходную схему?	Restore the starting layout?	恢复初始布局吗？
+Гостиная	Living room	客厅
+Спальня	Bedroom	卧室
+Детская	Kids' room	儿童房
+Кухня	Kitchen	厨房
+Прихожая	Hall	玄关
+Ванная	Bathroom	浴室
+Утро	Morning	早晨
+День	Day	白天
+Вечер	Evening	傍晚
+Ночь	Night	夜间
+Свет	Lighting	照明
+Розетки	Outlets	插座
+Люстра	Chandelier	吊灯
+Телевизор	TV	电视
+Конвектор	Space heater	电暖器
+Бра	Wall light	壁灯
+Утюг	Iron	熨斗
+Плафон	Ceiling light	吸顶灯
+Компьютер	Computer	电脑
+Принтер	Printer	打印机
+Подсветка	Task light	工作灯
+Чайник	Kettle	电水壶
+Духовка	Oven	烤箱
+Роутер	Router	路由器
+Пылесос	Vacuum	吸尘器
+Стирка	Washer	洗衣机
+Нагреватель	Heater	加热器
+Один светильник	One light	一盏灯
+Подключи люстру. Подбери лимит линии и ввода.	Connect the chandelier. Set branch and main limits.	接好吊灯，调整支路和总路限流值。
+Две ветви	Two branches	两条支路
+Раздели свет и розетки гостиной.	Separate the living room lights and outlets.	将客厅照明和插座分开。
+Вторая комната	A second room	第二个房间
+Соедини приборы двух комнат с общим щитком.	Connect both rooms to the same panel.	将两个房间的用电器接到同一配电箱。
+Утро и день	Morning and day	早晨与白天
+Проверь две смены. Не суммируй их пики.	Check two periods. Don't add their peaks.	检查两个时段。不要把各自的峰值相加。
+За письменным столом	At the desk	书桌前
+Запитай три комнаты. Следи за вечерним пиком.	Power three rooms. Watch the evening peak.	为三个房间供电，注意傍晚的峰值。
+Кухонная линия	Kitchen circuit	厨房回路
+Выдели кухню и разведи её приборы по линиям.	Give the kitchen its own circuits and split the loads.	给厨房单独分组，将电器分配到各回路。
+Ночной режим	Night mode	夜间模式
+Раздели свет на две группы. Проверь ночь.	Split the lights into two groups. Check night use.	照明分成两组，再检查夜间用电。
+Для приборов ванной используй отдельную группу.	Give bathroom appliances their own group.	浴室电器要单独分组。
+Дежурный свет	Night light	夜灯
+Разнеси свет гостиной и спальни. Уложись в смету.	Separate living room and bedroom lights within budget.	分开客厅和卧室照明，别超出预算。
+Большая кухня	Large kitchen	大厨房
+Собери щиток с двумя кухонными линиями.	Build a panel with two kitchen circuits.	给配电箱配两条厨房回路。
+Семейный вечер	Family evening	家庭之夜
+Проверь четыре смены и отдельную линию ванной.	Check four periods and a separate bathroom circuit.	检查四个时段和独立的浴室回路。
+Три комнаты под ключ	Three rooms, ready to go	三室全套布线
+18 нагрузок, 8 линий, четыре смены и смета.	18 loads, 8 circuits, four periods and a budget.	18 个负载，8 条回路，4 个时段，预算有限。
+Свободный проект	Free design	自由设计
+Меняй мощности и расписания. Наблюдай за щитком.	Change power and schedules. Watch the panel.	改变功率与使用时段，观察配电箱。
+Л	C	路
+Вт	W	W
+А	A	A
+выкл	off	关
+сверх	over	超出
+Нужна линия	Assign a circuit	请分配回路
+Не та группа	Wrong group	分组有误
+Нужен резерв	Leave a spare	需预留
+Разведи свет гостиной и спальни по разным линиям.	Put living room and bedroom lights on separate circuits.	客厅和卧室照明要接到不同回路。
+Ввод	Main	总路
+Пустая линия	Empty circuit	空回路
+· Распредели приборы по всем линиям.	· Use all the circuits.	· 请用上所有回路。
+Перегрузка линии	Circuit overload	回路过载
+· Перенеси часть нагрузки на другую линию.	· Move some loads to another circuit.	· 把一部分负载转到其他回路。
+/ 230 В ≈	/ 230 V ≈	/ 230 V ≈
+Лимит слишком мал	Limit too low	限流值过低
+Нужен минимальный лимит	Use the lowest valid limit	请选择可用的最小限流值
+Превышена смета	Over budget	超出预算
+Разнеси одновременные нагрузки. Пики линий стоят жетонов.	Stagger loads that run together. Circuit peaks cost tokens.	错开同时用电的负载。各回路峰值会消耗代币。
+Все включены	All on	全部开启
+У	M	早
+Д	D	日
+В	V	V
+Н	N	N
+Точек	Points	接点
+Масштаб	Zoom	缩放
+Стрелки выбирают комнату    L1 и R1 меняют масштаб	Arrows select a room    L1 and R1 zoom	方向键选房间    L1 和 R1 缩放
+Комната	Room	房间
+Щиток	Panel	配电箱
+Помощь	Help	帮助
+Линия	Circuit	回路
+Нет линии	No circuit	未接回路
+Выключено	Off	已关闭
+Работает	Running	运行中
+Нет питания	No power	未供电
+Нужно	Needed	需要
+·    Потребление	·    Use	·    用电
+Стрелки меняют комнату    L1 и R1 смену    A линии	Arrows room    L1 R1 period    A circuits	方向键切换房间    L1 R1 切换时段    A 回路
+План	Plan	平面图
+Включено	On	已开启
+Свободно	Free	空闲
+Без линии	Unassigned	未分配
+Смени линию	Switch circuit	切换回路
+Ожидание	Idle	待机
+Нет тока	No current	无电流
+Выбери люстру. Подключи её к Л1 и открой щиток.	Select the chandelier. Connect it to C1 and open the panel.	选择吊灯，接到回路 1，打开配电箱。
+Цвет и номер показывают линию на щитке.	Color and number identify a circuit on the panel.	颜色和编号对应配电箱中的回路。
+Выбор линии	Choose circuit	选择回路
+Мощность прибора	Appliance power	电器功率
+Смены · утро, день, вечер, ночь	Periods · morning, day, evening, night	时段 · 早晨、白天、傍晚、夜间
+Группа «	Group «	分组 «
+↑↓ прибор   ←→ значение   L1 и R1 параметр	↑↓ appliance   ←→ value   L1 R1 setting	↑↓ 电器   ←→ 数值   L1 R1 参数
+↑↓ выбери прибор     ←→ назначь линию    B к комнатам	↑↓ appliance    ←→ assign circuit    B rooms	↑↓ 选电器    ←→ 分配回路    B 返回房间
+Сменить	Change	切换
+Готово	Done	完成
+Пик	Peak	峰值
+Лимит	Limit	限流值
+Потолок	Max	上限
+Общий ввод	Main supply	总进线
+Задай каждому выходу и вводу наименьший подходящий лимит.	Set each circuit and the main to the lowest limit that works.	为每条回路和总路设置合适的最小限流值。
+Подели пиковую мощность на 230 В. Проверь все смены.	Divide peak power by 230 V. Check every period.	峰值功率除以 230 V。检查每个时段。
+↑↓ строка    ←→ лимит    L1 и R1 смена    SELECT помощь	↑↓ row    ←→ limit    L1 R1 period    SELECT help	↑↓ 选行    ←→ 限流值    L1 R1 时段    SELECT 帮助
+Схема	Diagram	电路图
+230 В	230 V	230 V
+Разрыв	Break	断路
+Питание	Power	供电
+Отключён	Off	断开
+0 А	0 A	0 A
+Нет приборов	No appliances	无电器
+ТВ	TV	电视
+Тепло	Heat	供暖
+ПК	PC	电脑
+Печать	Print	打印
+Чай	Tea	茶壶
+Печь	Oven	烤箱
+Уборка	Clean	清扫
+Бак	Tank	水箱
+Цифра = № комнаты	Digit = room no.	数字 = 房间号
+Ввод отключён	Main off	总路已断开
+отключена	off	已断开
+↑↓ линия    ←→ масштаб    L1 и R1 смена    Вт под точками	↑↓ circuit    ←→ zoom    L1 R1 period    Watts below dots	↑↓ 回路    ←→ 缩放    L1 R1 时段    点下方为瓦数
+↑↓ линия    ←→ масштаб    L1 и R1 смена    A разрыв цепи	↑↓ circuit    ←→ zoom    L1 R1 period    A cut power	↑↓ 回路    ←→ 缩放    L1 R1 时段    A 断开
+Включить	Turn on	接通
+Отключить	Turn off	断开
+С чего начать	Getting started	从哪里开始
+Считаем ток	Calculate current	计算电流
+Смена и резерв	Periods and reserve	时段与预留
+Границы модели	Model limits	模型局限
+На плане выбери комнату стрелками и открой её кнопкой A. В комнате стрелки ведут к соседям. L1 и R1 увеличивают план или уменьшают его.	Choose a room with the arrows and press A to open it. Inside, arrows take you to adjacent rooms. L1 and R1 zoom the plan.	在平面图上用方向键选择房间，按 A 进入。在房间内用方向键前往相邻房间。按 L1 和 R1 缩放平面图。
+Ещё раз A откроет редактирование. Стрелки ↑↓ выбирают прибор, ←→ назначают линию нужной группы. Нажми B, чтобы снова листать комнаты.	Press A again to edit. Use ↑↓ to select an appliance and ←→ to assign a circuit in the right group. Press B to browse rooms again.	再按 A 开始编辑。用 ↑↓ 选择电器，用 ←→ 分配对应组的回路。按 B 返回房间浏览模式。
+По X открой щиток. Задай лимиты всех линий и ввода. Y проверит весь проект и подскажет, где искать ошибку.	Press X for the panel. Set the circuit and main limits. Y checks the whole project and tells you where to look for errors.	按 X 打开配电箱。设置各支路和总路的限流值。按 Y 检查整个项目，并查看错误提示。
+В учебной сети у всех приборов 230 В. Сложи мощности работающих приборов на линии. Ток равен сумме ватт, делённой на 230 В.	In this model every appliance uses 230 V. Add up the power of everything running on one circuit. Divide the total watts by 230 V to get the current.	模型中所有电器的电压都是 230 V。把同一回路上运行中的电器功率相加。总瓦数除以 230 V 就是电流。
+Пример. Две лампы по 60 Вт дают 120 Вт. Получится около 0,52 А. Выбери самую маленькую карточку, которая покрывает пик.	Two 60 W bulbs use 120 W, about 0.52 A. Pick the smallest limit card that covers the peak.	两盏 60 W 的灯共用 120 W，电流约 0.52 A。选择能覆盖峰值的最小限流卡。
+Ввод учитывает все включённые приборы. Подбери карточку и для него. Смета в жетонах равна сумме лимитов линий без ввода.	The main includes every appliance in use. Pick a card for it too. Your cost in tokens is the sum of circuit limits, excluding the main.	总路包括所有正在使用的电器，也要选一张限流卡。代币费用等于各支路限流值之和，不计总路。
+L1 и R1 в щитке меняют время. Для каждой линии важна её самая тяжёлая смена. У разных линий пики бывают в разное время.	L1 and R1 change the period on the panel. Each circuit needs to cover its busiest period. Circuits can peak at different times.	在配电箱上按 L1 和 R1 切换时段。每条回路都要能承担最大负载。不同回路的峰值可能出现在不同时段。
+Займи все линии. Если групп света две, люстра в гостиной и свет в спальне должны быть на разных линиях. Проверяй группу у каждого прибора.	Use every circuit. With two lighting groups, put the living room chandelier and the bedroom light on separate circuits. Check each appliance's group.	用上所有回路。若照明分为两组，客厅吊灯和卧室灯要接不同回路。检查每件电器的分组。
+Из щитка нажми X для общей схемы. Цифры у точек обозначают номера комнат. Кнопка A временно отключает выбранную линию или весь ввод.	Press X on the panel for the full diagram. Digits next to the dots are room numbers. A temporarily disconnects the selected circuit or the main.	在配电箱按 X 查看总电路图。圆点旁的数字是房间号。按 A 临时断开所选回路或总路。
+Это учебная модель с постоянным напряжением и только активной нагрузкой. Лимиты и цены заданы для игры. Они не определяют выбор защиты.	This teaching model uses constant voltage and purely resistive loads. Limits and prices are game values. They cannot be used to select protective devices.	教学模型采用恒定电压和纯电阻负载。限流值和价格仅供游戏使用，不能用于选择实际保护装置。
+Здесь нет расчёта проводки, пусковых токов, утечек и коротких замыканий. Проект не подходит для монтажа реального щита.	The model omits cable sizing, inrush current, leakage and short circuits. Never use it to build a real panel.	模型未考虑电线规格、启动电流、漏电和短路。请勿用于实际配电箱的安装。
+В свободном проекте меняй мощность и смены через L1 и R1 в редакторе. Можно смешивать группы. При проверке временные разрывы сбрасываются.	In free design, use L1 and R1 in the editor to change power and schedules. You can mix groups. Checking restores temporary disconnections.	自由设计中，在编辑器按 L1 和 R1 可调整功率与时段。可以混合分组。检查时会恢复临时断开的回路。
+Сбой чтения проекта	Project read error	项目读取失败
+Обе копии недоступны. Нажми B для выхода или Y для создания нового журнала проектов. Старые задачи о лампах сохранятся.	Neither copy can be read. Press B to exit or Y to start a new project log. Your bulb puzzles will be kept.	两份存档均无法读取。按 B 退出，或按 Y 新建项目记录。灯泡题目的进度将保留。
+Новый журнал	New log	新记录
+✓ Готово	✓ Done	✓ 已完成
+В работе	In progress	进行中
+лин.	circuits	条回路
+/ 12    ·    Смены	/ 12    ·    Periods	/ 12    ·    时段
+·    230 В	·    230 V	·    230 V
+Учебная модель. Для реального монтажа не подходит.	Teaching model only. Never use for real wiring.	仅供学习，不可用于实际布线。
+Проект	Project	项目
+Начать заново?	Start over?	重新开始吗？
+Сбросится только этот проект.	Only this project will reset.	只会重置本项目。
+Рекорд сохранится.	Your record will be kept.	将保留纪录。
+Сбросить	Reset	重置
+Сбросить проект	Reset project	重置项目
+К проектам	Projects	项目列表
+Проверка пройдена	Check passed	检查通过
+Пик ввода	Main peak	总路峰值
+По всем сменам проверены мощности и лимиты. На схеме по X можно отключить одну из ветвей и увидеть, что останется включённым.	Power and limits checked for all periods. Press X for the diagram, disconnect a branch and see what stays on.	已检查所有时段的功率与限流值。按 X 查看电路图，断开一条支路，看看哪些电器仍在运行。
+·     Ходов	·     Moves	·     步数
+·     Лучший результат	·     Best	·     最佳
+Проекты	Projects	项目
+Выбери нужный выход щитка. Стрелки ←→ меняют номер линии, ↑↓ выбирают другой прибор.	Select a panel output. Use ←→ to change the circuit number and ↑↓ to choose another appliance.	选择配电箱输出端。用 ←→ 切换回路编号，用 ↑↓ 选择其他电器。
+. Найди наименьший лимит, который покрывает пиковый ток. Если потолок ниже пика, измени распределение.	. Find the lowest limit that covers the peak current. If the maximum is too low, reassign the loads.	。找出能覆盖峰值电流的最小限流值。若上限低于峰值，重新分配负载。
+Проверь назначение приборов и линии щитка. Кнопка SELECT открывает справку.	Check appliance assignments and panel circuits. Press SELECT for help.	检查电器分配和配电箱回路。按 SELECT 查看帮助。
+Перейти к прибору	Go to appliance	前往电器
+Перейти к щитку	Go to panel	前往配电箱
+Исправить	Fix	修改
+План квартиры	Apartment plan	公寓平面图
+Комнаты	Rooms	房间
+Общая схема	Full diagram	总电路图
+Разбор цепи	Circuit analysis	电路解析
+Замыкание	Short circuit	短路
+Не все концы соединены	Loose wire ends	有线头未连接
+Сначала поверни провода на поле.	Rotate the wires on the board first.	先旋转面板上的导线。
+Красные точки отмечают свободные концы.	Red dots mark loose ends.	红点表示未接的线头。
+Ток в замкнутой цепи зависит от её сопротивления.	Current in a closed circuit depends on resistance.	闭合电路中的电流取决于电阻。
+Лампа снята · ток 0 А	Bulb removed · 0 A	灯泡已取下 · 电流 0 A
+Выключатель разомкнут · ток 0 А	Switch open · 0 A	开关断开 · 电流 0 A
+Ом   ·	Ω   ·	Ω   ·
+Цепь	Circuit	电路
+Ветвь	Branch	支路
+1 / R ветвей	1 / R parallel	1 / R 并联
+R ветвей	R parallel	R 并联
+Ом	Ω	Ω
+Ветви	Branches	支路
+Нет пути для тока	No path for current	电流无通路
+Общая лампа А	Shared bulb A	干路灯泡 A
+Снята	Removed	已取下
+R всей цепи	Total R	总电阻 R
+Вся цепь	Whole circuit	整个电路
+Разрыв · общий ток 0 А	Open · total current 0 A	断路 · 总电流 0 A
+Мощность	Power	功率
+Все лампы погасли	All bulbs are off	灯泡全灭
+Токи ветвей складываются	Branch currents add up	各支路电流相加
+В цепи с одним путём ток везде одинаков.	With one path, current is the same everywhere.	只有一条路径时，各处电流相同。
+Напряжение на параллельных ветвях одно и то же.	Voltage is the same across parallel branches.	各并联支路两端的电压相等。
+Сопротивление в омах · значения округлены до тысячных	Resistance in ohms · Rounded to three decimals	电阻单位为欧姆 · 保留三位小数
+снята	removed	已取下
+Те же две лампы	The same two bulbs	相同的两个灯泡
+Батарея ·	Battery ·	电池 ·
+R цепи	Circuit R	总电阻
+Общий ток	Total current	总电流
+Лампа А	Bulb A	灯泡 A
+Лампа Б	Bulb B	灯泡 B
+Обрыв	Open	断路
+Не горит	Unlit	不亮
+Сравниваем только А и Б при замкнутых выключателях.	Compare only A and B, with the switches closed.	只比较闭合开关后的 A 和 B。
+Смени или сними одну лампу и сравни ещё раз.	Change or remove one bulb and compare again.	更换或取下一只灯泡，再比较。
+В опытах можно снять лампу и повторить сравнение.	In Experiments, remove a bulb and compare again.	在实验中可取下灯泡，再次比较。
+Страницы  3/3	Page  3/3	第 3/3 页
+К схеме	Circuit	回到电路
+Страницы  2/	Page  2/	页码  2/
+Приборы	Meters	仪表
+Источник	Source	电源
+В     ·     Общий ток	V     ·     Total current	V     ·     总电流
+А     ·     R =	A     ·     R =	A     ·     R =
+0 Ом	0 Ω	0 Ω
+обрыв	open	断路
+Лампа	Bulb	灯泡
+R, Ом	R, Ω	R, Ω
+U, В	U, V	U, V
+I, А	I, A	I, A
+P, Вт	P, W	P, W
+Короткое замыкание	Short circuit	短路
+Источник отключён. Проверь провода.	Power disconnected. Check the wires.	电源已断开。请检查导线。
+Есть свободные концы	Loose wire ends	有悬空的线头
+Поверни провода. Тире означает, что U не определено.	Rotate the wires. A dash means U is undefined.	旋转导线。横线表示 U 未定义。
+Последовательно · ток во всех лампах одинаков	Series · Same current in every bulb	串联 · 每只灯泡的电流相等
+Сложи сопротивления. Напряжение делится между лампами.	Add the resistances. The bulbs share the voltage.	电阻相加，各灯泡分担总电压。
+Параллельно · общий ток равен сумме токов ветвей	Parallel · Branch currents add to the total	并联 · 总电流等于各支路电流之和
+У подключённых ветвей одинаковое напряжение.	All connected branches have the same voltage.	接通的各并联支路电压相等。
+Смешанная цепь · лампа А на общем участке	Mixed · Bulb A is on the shared path	混联 · 灯泡 A 在干路上
+Через неё проходит сумма токов всех подключённых ветвей.	It carries the sum of all active branch currents.	流过它的电流是所有接通支路的电流之和。
+Модель с постоянным сопротивлением · значения округлены	Fixed resistance model · Values rounded	恒定电阻模型 · 数值已四舍五入
+Сравнение и разбор	Compare and analyze	比较与解析
+Цепь разомкнута	Open circuit	电路断开
+I = 0 А	I = 0 A	I = 0 A
+Соедини красные точки	Join the red dots	连接红点
+Верни лампу в цепь	Put the bulb back	装回灯泡
+Замкни выключатель	Close the switch	闭合开关
+Смешанная	Mixed	混联
+Через А идёт весь ток	All current goes through A	电流都经过 A
+Нужный ток	Target current	目标电流
+Зажги все	Light up	全部点亮
+Зажги только	Light only	只点亮
+из 3	of 3	/ 3
+Батарея	Battery	电池
+Ток	Current	电流
+Провод	Wire	导线
+Есть разрывы	Gaps remain	还有断点
+Стыки на месте	All ends joined	全部接好
+Выбери лампу	Pick a bulb	选择灯泡
+Повернуть	Rotate	旋转
+Лампа снята	Bulb removed	已取下灯泡
+Нет контакта	No contact	未接通
+X  Измерения	X  Meters	X  测量
+Выключатель	Switch	开关
+Замкнут	Closed	已闭合
+Разомкнут	Open	已断开
+Разомкнуть	Open	断开
+Замкнуть	Close	闭合
+Проверь провода	Check wires	检查导线
+Y  Другая схема	Y  Next circuit	Y  更换电路
+Цель достигнута	Goal reached	达到目标
+Y  Завершить	Y  Finish	Y  完成
+Концы проводов	Wire ends	导线两端
+Соедини их	Connect them	将其接好
+Ток другой	Wrong current	电流不符
+Проверь лампы	Check bulbs	检查灯泡
+Попробуй ещё	Try again	再试一次
+Меняй лампы	Swap bulbs	更换灯泡
+Выключатели	Switches	开关
+Меняй их по	Toggle with	切换请按
+Действие	Action	操作
+Витрина	Display	橱窗
+Найдено	Found	已找到
+Ошибки	Errors	错误
+Как было	Before	变化前
+Запомни полки	Remember the shelves	记住架子
+Один миг…	One moment…	稍等…
+Всё найдено!	Found them all!	全找到了！
+Следующая витрина	Next display	下个橱窗
+Здесь всё так же	No change here	这里没变
+Поищи ещё	Keep looking	再找找
+Отметь место	Mark a spot	标记位置
+К поиску	Back to search	继续寻找
+Отметить	Mark	标记
+Верно!	Correct!	答对了！
+Твой ход	Your turn	轮到你了
+Готовься	Get ready	准备
+Смотри	Watch	仔细看
+Нужна	Needed	需要
+Цепочка	Sequence	序列
+Повторы	Replays	重播
+Смотри снова	Watch again	再看一遍
+Та же цепочка	Same sequence	同一序列
+Ещё один сигнал	One more signal	再加一个信号
+С конца	Reverse	倒序
+По порядку	In order	顺序
+из	of	/
+Запоминай	Memorize	记住
+Ответ с конца	Answer in reverse	倒序回答
+Цвет и звук	Color and sound	颜色与声音
+Повтор	Replay	重播
+Лабиринт	Maze	迷宫
+Зал	Hall	大厅
+Горит	Lit	已点亮
+Повороты	Turns	旋转次数
+Луч зациклен	Beam in a loop	光束陷入循环
+Смени поворот	Turn a mirror	转动镜子
+Выбери зеркало	Pick a mirror	选择镜子
+Y  К зеркалу	Y  Go to mirror	Y  跳至镜子
+Поверни зеркало	Turn the mirror	旋转镜子
+Y  Следующее	Y  Next	Y  下一个
+Набор	Set	组合
+Следующий набор	Next set	下一组
+Почти!	Almost!	差一点！
+Посмотри ещё	Look again	再看看
+Что отличается?	What's different?	哪个不同？
+Отметь картинку	Mark a picture	标记图片
+Склад	Warehouse	仓库
+Толчки	Pushes	推动次数
+Ящик в тупике	Box stuck	箱子卡住了
+X  Отмени ход	X  Undo	X  撤销
+Крестик — тупик	Cross = dead end	叉号表示死角
+Скрыть	Hide	隐藏
+Нет пути	No path	无路可走
+Попробуй иначе	Try another way	换条路试试
+Ящики на метки	Boxes onto dots	推箱子到圆点
+Y  Начать заново	Y  Restart	Y  重玩
+Шаг	Step	移动
+Тупики	Deadlocks	死角
+Два груза одинаковой массы висят на равных плечах. Один сдвинули ближе к опоре. Что опустится?	Equal masses hang on equal lever arms. Move one closer to the pivot. Which side drops?	两个等重物体挂在等长力臂上。把其中一个移近支点，哪边下沉？
+Сторона сдвинутого груза	The side you moved	移动重物的一边
+Другая сторона	The other side	另一边
+Останется ровно	It stays level	保持水平
+Момент равен силе, умноженной на плечо. Сдвинутый груз даёт меньший момент.	Torque equals force times the lever arm. The weight closer to the pivot exerts less torque.	力矩等于力乘以力臂。移近支点的重物产生的力矩较小。
+Как изменится сила на длинном конце рычага, если удвоить это плечо при том же грузе?	Double the long arm of a lever. How does the force needed there change for the same load?	将杠杆的长臂加倍，提起同一重物所需的力如何变化？
+Станет вдвое меньше	It halves	减半
+Удвоится	It doubles	加倍
+Не изменится	It stays the same	不变
+Для прежнего момента при удвоенном плече хватит половины силы.	With twice the lever arm, half the force produces the same torque.	力臂加倍，只需一半的力就能产生相同力矩。
+Груз висит на четырёх ветвях идеального троса. Сколько троса выбрать для подъёма на метр?	Four strands of an ideal rope support a load. How much rope must you pull to lift it 1 m?	理想滑轮组用四段绳支撑重物。要提升 1 米，需拉动多长的绳？
+25 см	25 cm	25 厘米
+1 м	1 m	1 米
+4 м	4 m	4 米
+Каждая из четырёх ветвей укорачивается на метр. Выигрыш в силе оплачен длиной пути.	Each of the four strands shortens by 1 m. You pull farther to use less force.	四段绳各缩短 1 米。省了力，就得多拉一段距离。
+Что произойдёт с работой подъёма того же груза на ту же высоту через идеальные блоки?	How do ideal pulleys change the work needed to lift the same load to the same height?	用理想滑轮把同一重物提升到相同高度，所需的功如何变化？
+Уменьшится	It decreases	减小
+Сохранится	It stays the same	不变
+Вырастет	It increases	增大
+Трение отсутствует. Во сколько раз уменьшается сила, во столько раз растёт путь.	There is no friction. The distance increases by the same factor that the force decreases.	没有摩擦。力减小几倍，距离就增大几倍。
+Ведущая шестерня имеет 12 зубьев, ведомая 36. Сколько оборотов ведомой дадут 3 оборота ведущей?	A 12-tooth gear drives a 36-tooth gear. The driver turns three times. How many turns does the other make?	12 齿主动轮带动 36 齿从动轮。主动轮转三圈，从动轮转几圈？
+Один	One	一
+Три	Three	三
+Девять	Nine	九
+За три оборота мимо точки контакта пройдут 36 зубьев. Это один оборот большого колеса.	In three turns, 36 teeth pass the contact point. That's one turn of the large gear.	主动轮转三圈，36 个齿经过啮合点，正好让大齿轮转一圈。
+В ряд сцеплены три внешние шестерни. Как крутятся крайние?	Three external gears mesh in a row. How do the two outer gears turn?	三个外齿轮依次啮合。两端的齿轮如何转动？
+В разные стороны	Opposite ways	反向
+В одну сторону	The same way	同向
+Крайняя стоит	One stays still	一端不动
+При каждом внешнем зацеплении направление меняется. Две смены возвращают первое направление.	Each external mesh reverses rotation. Two reversals restore the original direction.	每次外啮合都会改变转向。两次反向后恢复原方向。
+Как заставить два шкива на параллельных осях вращаться в разные стороны?	How can two pulleys on parallel shafts turn in opposite directions?	怎样让平行轴上的两个带轮反向转动？
+Укоротить ремень	Shorten the belt	缩短皮带
+Увеличить шкив	Enlarge one pulley	增大一个带轮
+Перекрестить ремень	Cross the belt	交叉皮带
+У перекрёстного ремня меняется сторона касания. Размеры шкивов влияют на скорость.	Crossing the belt changes which side makes contact. Pulley size affects speed.	交叉皮带改变了接触面。带轮大小影响转速。
+Две ступени подряд замедляют вал в 2 и в 3 раза. Каково итоговое замедление?	Two stages slow a shaft by factors of 2 and 3. What's the overall reduction factor?	两级传动先后使转速降为原来的二分之一和三分之一。总减速比是多少？
+В 5 раз	5 to 1	5 比 1
+В 6 раз	6 to 1	6 比 1
+В 1,5 раза	1.5 to 1	1.5 比 1
+Передаточные отношения последовательных ступеней перемножаются.	Multiply the ratios of successive stages.	各级传动比相乘。
+Что будет с уровнем воды в бассейне, если камень из плавающей лодки упадёт на дно?	A rock falls out of a floating boat and sinks to the pool floor. What happens to the water level?	石头从漂浮的小船上掉进水池，沉到池底。水位会怎样？
+Повысится	It rises	上升
+Понизится	It falls	下降
+В лодке камень вытеснял воду по своей массе. На дне он вытесняет меньший объём, равный его собственному.	On the boat the rock displaced its weight in water. On the bottom it displaces only its own, smaller volume.	在船上时，石头排开与它等重的水。沉底后只排开与自身体积相同的水，排水量变小了。
+Один и тот же плот плывёт из реки в более плотную морскую воду. Как изменится осадка?	A raft moves from a river into denser seawater. How does its draft change?	木筏从河中驶入密度更大的海水。吃水深度如何变化？
+Увеличится	It increases	增大
+Масса вытесненной воды та же. В более плотной воде для этого нужен меньший объём.	The displaced water has the same mass. Denser water takes up less space for that mass.	排开的水质量相同。水的密度越大，所需体积越小。
+Подлодка неподвижно висела в воде. Она приняла балласт, не меняя внешний объём. Что дальше?	A submarine hovers underwater. It takes on ballast without changing its outer volume. What happens?	潜艇悬浮在水中。它增加压载，外部体积不变。接下来会怎样？
+Всплывёт	It rises	上浮
+Начнёт погружаться	It starts sinking	开始下沉
+Останется на месте	It stays in place	保持原位
+Сила Архимеда та же, а сила тяжести выросла.	Buoyancy stays the same, but weight increases.	浮力不变，重力增大。
+Один ящик на палубе переносят с самого края к середине. Что станет с креном от этого ящика?	Move a crate from the edge of the deck toward the center. How does the tilt caused by the crate change?	把箱子从甲板边缘移向中央。箱子造成的船身倾斜如何变化？
+Уменьшилось плечо силы тяжести относительно продольной оси судна.	The weight acts on a shorter lever arm about the ship's lengthwise axis.	相对于船的纵轴，箱子重力的力臂变短了。
+Две открытые башни разной ширины полны до одной высоты. Где выше давление у дна?	Two open towers of different widths hold water to the same height. Which has higher bottom pressure?	两个宽度不同的敞口水塔水深相同。哪个底部压强更大？
+В узкой	The narrow one	窄的
+В широкой	The wide one	宽的
+Одинаково	Both are equal	相等
+Гидростатическое давление воды определяется плотностью, ускорением тяжести и высотой столба.	Water pressure depends on density, gravitational acceleration and the height of the water column.	水的静压强取决于密度、重力加速度和水柱高度。
+Соединили снизу два открытых бака с водой. Каким будет уровень после успокоения воды?	Two open water tanks are joined at the bottom. How do their water levels compare once the water settles?	两个敞口水箱底部连通。静止后，两边水位如何？
+Одинаковым	Equal	相同
+Выше в узком	Higher in the narrow tank	窄水箱更高
+Выше в широком	Higher in the wide tank	宽水箱更高
+У дна на одной высоте давление должно совпадать. Ширина бака влияет на объём.	Pressure at the same depth must match. Tank width affects volume.	静止时同一高度的水压必须相等。水箱宽度影响水量。
+К одной трубе добавили вторую такую же параллельно при прежнем перепаде давления. Что с общим расходом?	Add an identical pipe in parallel, keeping the pressure drop fixed. What happens to total flow?	保持压差不变，再并联一根相同的管道。总流量如何变化？
+Упадёт вдвое	It halves	减半
+Если напор поддерживается, обе одинаковые ветви проводят прежний расход каждая.	With the pressure difference held steady, each identical branch carries the original flow.	压差不变时，两条相同支路各自的流量都等于原流量。
+Площадь выходного поршня в 4 раза больше входного. Каков его ход при ходе входного 8 см?	The output piston has four times the input area. How far does it move when the input moves 8 cm?	输出活塞面积是输入活塞的四倍。输入活塞移动 8 厘米，输出活塞移动多远？
+32 см	32 cm	32 厘米
+8 см	8 cm	8 厘米
+2 см	2 cm	2 厘米
+Без утечек оба поршня перемещают один объём. При большей площади путь меньше.	With no leaks, both pistons displace the same volume. A larger area means a shorter stroke.	没有泄漏时，两活塞排开的体积相同。面积越大，行程越短。
+Луч падает из воздуха на воду перпендикулярно поверхности. Куда идёт прошедший луч?	Light hits water from air at right angles to the surface. Where does the transmitted ray go?	光从空气垂直射向水面。透射光向哪里传播？
+Прямо	Straight ahead	直行
+Вдоль воды	Along the surface	沿水面
+Обратно	Backwards	原路返回
+При падении по нормали скорость света меняется, направление сохраняется.	At normal incidence, light changes speed but keeps its direction.	垂直入射时，光速改变，方向不变。
+Где появится изображение далёкой звезды за собирающей линзой?	Where does a converging lens form an image of a distant star?	远处的恒星通过凸透镜成像在何处？
+У линзы	At the lens	透镜处
+В фокальной плоскости	In the focal plane	焦平面上
+За источником	Behind the source	光源后方
+Почти параллельные лучи от очень далёкой точки сходятся в фокальной плоскости.	Nearly parallel rays from a distant point meet in the focal plane.	来自远处一点的光线近乎平行，会聚在焦平面上。
+Каким станет белый экран, если на него одинаково ярко направить красный и зелёный каналы RGB?	Red and green RGB light shine equally brightly on a white screen. What color appears?	把等强度的红光和绿光投到白色屏幕上。按 RGB 模型会看到什么颜色？
+Синим	Blue	蓝色
+Серым	Gray	灰色
+Жёлтым	Yellow	黄色
+Свет складывается. В аддитивной модели равные красный и зелёный каналы дают жёлтый.	Light adds. In the additive RGB model, equal red and green make yellow.	光可以叠加。RGB 加色模型中，等强度的红光和绿光合成黄光。
+Объектив прежний. Что будет с угловым увеличением телескопа, если фокус окуляра сделать вдвое короче?	Keep the objective lens. What happens to angular magnification if you halve the eyepiece focal length?	物镜不变，目镜焦距减半，望远镜的角放大率如何变化？
+Уменьшится вдвое	It halves	减半
+Модуль увеличения настроенного на бесконечность телескопа равен отношению фокусных расстояний.	For a telescope focused at infinity, the magnitude of the magnification equals the ratio of the focal lengths.	望远镜对焦在无穷远时，放大率的绝对值等于物镜与目镜的焦距之比。
+В комнате завёрнуты в одинаковые одеяла горячая кружка и лёд. Что сделает изоляция?	A hot mug and some ice are wrapped in identical blankets indoors. What does the insulation do?	在室内用相同的毯子分别裹住一杯热茶和一块冰。保温层有何作用？
+Нагреет оба предмета	Heats both	让两者都升温
+Замедлит остывание и таяние	Slows cooling and melting	减缓冷却与融化
+Ускорит таяние	Speeds up melting	加快融化
+Одеяло замедляет обмен теплом в обе стороны. Тепло уходит от чая и поступает ко льду.	A blanket slows heat transfer both ways. Heat leaves the tea and enters the ice.	毯子减缓两个方向的热传递。热量从茶向外传，从外界传入冰块。
+Если утеплить только стены, куда ещё сможет уходить тепло?	If only the walls are insulated, where else can heat escape?	如果只给墙壁保温，热量还会从哪里散失？
+Никуда	Nowhere	不会散失
+Только через стены	Only through walls	只从墙壁
+Через окна, кровлю и с воздухом	Windows, roof and escaping air	窗户、屋顶和外流的空气
+Разные пути потери тепла действуют одновременно. Утепление одной стены не перекрывает все остальные.	Heat escapes in several ways at once. Insulating one wall leaves other paths open.	热量可以同时从多条路径散失。给一面墙保温，其他路径仍然存在。
+За окном жарче, чем внутри. Что в модели ослабит нагрев от прямого солнца?	It's hotter outside than inside. What reduces direct solar heating in this model?	室外比室内热。模型中怎样减弱阳光直射带来的升温？
+Наружное затенение	Exterior shade	室外遮阳
+Открытая форточка	Open a window	开窗
+Включённый обогреватель	Turn on a heater	打开暖气
+Тень уменьшает приток солнечной энергии. Тёплый наружный воздух не охладит комнату.	Shade reduces incoming solar energy. Hot outside air won't cool the room.	遮阳能减少进入室内的太阳能。室外热空气无法给房间降温。
+Дом теряет 1 кВт тепла при постоянной температуре. Сколько энергии нужно восполнить за 6 часов?	A house at constant temperature loses heat at 1 kW. How much energy must you replace in 6 hours?	一栋恒温房屋以 1 kW 的功率散热。6 小时需要补充多少能量？
+1 кВт·ч	1 kWh	1 千瓦时
+6 кВт·ч	6 kWh	6 千瓦时
+36 кВт·ч	36 kWh	36 千瓦时
+Энергия равна мощности, умноженной на время. Удержание температуры требует восполнить потери.	Energy equals power times time. To hold the temperature steady, replace the heat lost.	能量等于功率乘以时间。要保持恒温，必须补充散失的热量。
+Корабль выключил двигатель вдали от заметных сил. Как изменится его скорость?	A spacecraft shuts down its engine where other forces are negligible. What happens to its velocity?	飞船在其他力可忽略处关闭发动机。速度如何变化？
+Сразу станет нулевой	It drops to zero at once	立即降为零
+Будет падать	It keeps falling	逐渐减小
+Когда суммарная сила равна нулю, скорость сохраняет величину и направление.	With zero net force, velocity keeps both its magnitude and its direction.	合力为零时，速度的大小和方向都保持不变。
+На какой круговой орбите вокруг одной планеты скорость меньше?	On which circular orbit around the same planet is the speed lower?	绕同一行星做圆周运动，哪条轨道上的速度较小？
+На более высокой	The higher orbit	较高轨道
+На более низкой	The lower orbit	较低轨道
+Везде одинакова	It's equal everywhere	处处相同
+Круговая скорость убывает как единица, делённая на корень из радиуса орбиты.	Circular orbital speed is inversely proportional to the square root of the orbital radius.	圆轨道速度与轨道半径的平方根成反比。
+Корабль на круговой орбите коротко разогнался вдоль движения и остался связан с планетой. Что изменилось?	A ship in a circular orbit briefly speeds up along its path but stays bound to the planet. What changes?	飞船在圆轨道上沿运动方向短暂加速，仍受行星引力束缚。轨道有何变化？
+Радиус сразу вырос	The radius jumps at once	半径立刻增大
+Поднялась дальняя точка орбиты	The far point rises	远拱点升高
+Орбита осталась круговой	The orbit stays circular	仍是圆轨道
+Положение сразу не изменилось. Новая траектория стала эллипсом, а точка разгона стала ближней.	Position doesn't jump. The new orbit is an ellipse with its nearest point where the burn occurred.	位置不会突变。新轨道是椭圆，加速处成为近拱点。
+Два корабля встретились в одной точке. Чего ещё требует мягкая стыковка в модели?	Two ships reach the same point. What else does a gentle docking require in this model?	两艘飞船到达同一点。在模型中，平稳对接还需要什么条件？
+Равенства масс	Equal masses	质量相同
+Разных направлений движения	Different directions	运动方向不同
+Совпадения скоростей	Matching velocities	速度矢量相同
+При одинаковых векторах скорости относительное движение в момент встречи отсутствует.	With matching velocity vectors, there is no relative motion at the instant they meet.	速度矢量相同时，两船相遇的一刻没有相对运动。
+У струны при том же натяжении вдвое уменьшилась звучащая длина. Что с основной частотой?	Halve the vibrating length of a string at the same tension. What happens to its fundamental frequency?	张力不变，琴弦的振动长度减半。基频如何变化？
+Основная частота идеальной струны обратно пропорциональна длине звучащей части.	An ideal string's fundamental frequency is inversely proportional to the vibrating length.	理想琴弦的基频与振动部分的长度成反比。
+Эхо вернулось через 1 с при скорости звука 340 м/с. Как далеко стена?	An echo returns in 1 s. Sound travels at 340 m/s. How far away is the wall?	回声在 1 秒后传回。声速为 340 米/秒。墙有多远？
+340 м	340 m	340 米
+170 м	170 m	170 米
+680 м	680 m	680 米
+За секунду звук прошёл путь туда и обратно. Расстояние до стены вдвое меньше.	In one second sound goes to the wall and back. The wall is half that distance away.	一秒内声音往返一次。墙的距离是总路程的一半。
+Две одинаковые синусоиды в одной точке сдвинуты на полпериода. Какова амплитуда суммы?	Two identical sine waves at one point are half a period apart. What's the combined amplitude?	在某一点，两列相同的正弦波相差半个周期。合成振幅是多少？
+Двойная	Double	两倍
+Как у первой	Same as the first	与第一列相同
+Ноль	Zero	零
+В идеальной противофазе каждый пик совпадает с противоположной впадиной.	In perfect opposition, every crest meets a trough of equal size.	相位完全相反时，每个波峰都遇到等幅的波谷。
+Одинаковые открытые трубы различаются длиной. Какая даёт более низкий основной тон?	Two open pipes differ only in length. Which has a lower fundamental tone?	两根开管只有长度不同。哪根的基音更低？
+Длинная	The longer one	长管
+Короткая	The shorter one	短管
+Обе звучат одинаково	They sound the same	两者相同
+Чем длиннее труба, тем длиннее основная стоячая волна и тем меньше частота.	A longer pipe supports a longer fundamental standing wave, so its frequency is lower.	管子越长，基频驻波的波长越长，频率越低。
+Сколько атомов всего в трёх молекулах воды H₂O?	How many atoms are there in three water molecules, H₂O?	三个水分子 H₂O 一共有多少个原子？
+Шесть	Six	六
+В каждой молекуле два атома водорода и один атом кислорода. Вместе трижды три атома.	Each molecule has two hydrogen atoms and one oxygen atom. That's three times three atoms.	每个分子有两个氢原子和一个氧原子。三个分子就是三乘三个原子。
+Сколько общих электронных пар показывает двойная связь в простой модели?	How many shared electron pairs does a double bond represent in this model?	在简化模型中，一个双键表示几对共用电子？
+Одну	One	一对
+Две	Two	两对
+Четыре	Four	四对
+Две черты между атомами обозначают две общие пары.	Two lines between atoms mean two shared electron pairs.	原子间的两条线表示两对共用电子。
+Какая запись сохраняет число атомов водорода и кислорода?	Which equation preserves the number of hydrogen and oxygen atoms?	哪个方程式保持氢、氧原子的数量不变？
+Слева и справа должно быть четыре атома H и два атома O. Меняем только числа перед формулами.	Both sides need four H and two O atoms. Change only the numbers before the formulas.	等号两边都要有四个 H 原子和两个 O 原子。只改变化学式前的系数。
+Даны 4 молекулы H₂ и 3 молекулы O₂. Что останется при сборке наибольшего числа H₂O?	You have 4 H₂ and 3 O₂ molecules. What remains after making as much H₂O as possible?	现有 4 个 H₂ 分子和 3 个 O₂ 分子。尽量多地组成 H₂O 后还剩什么？
+Молекула H₂	One H₂ molecule	一个 H₂ 分子
+Ничего	Nothing	没有剩余
+Молекула O₂	One O₂ molecule	一个 O₂ 分子
+Четыре молекулы воды потребуют все восемь атомов H и четыре из шести атомов O.	Four water molecules need all eight H atoms and four of the six O atoms.	四个水分子需要全部八个 H 原子和六个 O 原子中的四个。
+Признак A полностью доминирует над a. Каким будет видимый признак у Aa?	A is completely dominant over a. Which trait will Aa show?	A 对 a 完全显性。Aa 会表现出怎样的性状？
+Как у aa	The same as aa	与 aa 相同
+Как у AA	The same as AA	与 AA 相同
+Промежуточным	An intermediate trait	中间性状
+При полном доминировании одной копии A достаточно для проявления признака.	With complete dominance, a single copy of A is enough for the trait to show.	完全显性时，有一个 A 就足以表现出显性性状。
+Оба родителя Aa. Какова вероятность aa при равновероятной передаче аллелей?	Both parents are Aa. If each allele is equally likely to pass on, what's the chance of aa?	双亲都是 Aa。每个等位基因传给子代的机会相同，子代为 aa 的概率是多少？
+Из четырёх равновероятных сочетаний AA, Aa, aA и aa подходит одно.	Of four equally likely combinations, AA, Aa, aA and aa, only one fits.	AA、Aa、aA 和 aa 四种组合等可能，只有一种符合。
+У двух растений с доминантным признаком получился потомок aa. Кто родители в этой модели?	Two plants show the dominant trait but produce aa offspring. What are the parents in this model?	两株表现显性性状的植物产生了 aa 子代。在模型中，双亲的基因型是什么？
+AA и AA	AA and AA	AA 和 AA
+AA и Aa	AA and Aa	AA 和 Aa
+Aa и Aa	Aa and Aa	Aa 和 Aa
+Каждый родитель передал a. Раз у обоих виден доминантный признак, у каждого есть и A.	Each parent passed on a. Both also carry A because they show the dominant trait.	双亲各传递了一个 a。它们都表现显性性状，所以又都带有 A。
+Независимые события имеют шансы 1/2 и 1/2. Каков шанс обоих сразу?	Two independent events each have a 1/2 chance. What's the chance of both happening?	两个独立事件的概率都是 1/2。两者同时发生的概率是多少？
+Для независимых признаков перемножаем вероятности отдельных исходов.	For independent traits, multiply the probabilities of the individual outcomes.	独立遗传的性状同时出现的概率等于各自概率的乘积。
+Что ограничит рост травы, если света и питательных веществ достаточно, а почва пересохла?	Grass has enough light and nutrients, but the soil is dry. What limits growth?	光照和养分充足，但土壤干燥。什么限制了草的生长？
+Вода	Water	水
+Избыток травоядных	Too many grazers	食草动物过多
+Число хищников	Number of predators	捕食者数量
+Даже при достаточном освещении дефицит воды ограничивает рост.	Even with plenty of light, a lack of water limits growth.	即使光照充足，缺水仍会限制生长。
+Что станет с количеством травы, если стадо долго съедает больше, чем вырастает?	What happens to the grass supply if a herd keeps eating more than grows back?	如果兽群长期吃掉的草比新长出的多，草量会怎样？
+Запас в конце года равен прежнему запасу плюс прирост за вычетом съеденного.	Year-end supply equals the starting supply plus growth minus what was eaten.	年末草量等于年初草量加上新增量，再减去被吃掉的量。
+Зайцев стало больше. Когда в модели вырастет численность лис благодаря этой пище?	Hare numbers rise. When will this extra food increase the fox population in the model?	野兔增加了。在模型中，多出的食物何时会使狐狸数量增加？
+До появления зайцев	Before the hares appear	野兔出现前
+С задержкой	After a delay	一段时间后
+В ту же секунду	That very second	立刻
+Для роста популяции нужны время и доступная пища. Поэтому пик численности хищников часто запаздывает.	Population growth takes time and food. Predator numbers often peak later than prey numbers.	种群增长需要时间和食物，所以捕食者数量的峰值常比猎物来得晚。
+Что лучше проверяет устойчивость острова в игре?	Which is the best test of island stability in this game?	怎样最能检验游戏中岛屿的生态稳定性？
+Длинный ряд лет с засухами	Many years including droughts	经过包含旱灾的许多年
+Один удачный год	One good year	一个好年景
+Больше всего зверей на старте	Most animals at the start	开局时动物最多
+Краткий всплеск численности ещё не говорит об устойчивости. Важна способность пережить плохие годы.	A short population boom says little about stability. Survival in bad years matters.	种群短期激增并不能说明生态稳定。能否熬过灾年才是关键。
+Воздух с водяным паром охлаждают до точки росы. Что может образоваться при дальнейшем охлаждении?	Moist air cools to its dew point. What may form if it cools further?	潮湿空气冷却到露点。继续冷却可能形成什么？
+Песок	Sand	沙子
+Дополнительный пар	More vapor	更多水蒸气
+Капли воды	Water droplets	小水滴
+Воздух достигает насыщения. При наличии ядер конденсации часть водяного пара образует капли.	The air reaches saturation. Some water vapor can form droplets around condensation nuclei.	空气达到饱和后，部分水蒸气可在凝结核周围形成水滴。
+Куда направлена сила от перепада давления в простой модели без вращения планеты?	In a model without planetary rotation, which way does the pressure gradient force point?	在不考虑行星自转的模型中，气压梯度力指向哪里？
+К большему давлению	Toward higher pressure	高压处
+К меньшему давлению	Toward lower pressure	低压处
+Всегда вверх	Always up	总是向上
+Градиент давления создаёт ускорение от высокого давления к низкому. Реальный ветер зависит и от других сил.	Pressure differences accelerate air from high to low pressure. Other forces also affect real winds.	气压差使空气从高压区向低压区加速。实际风向还受其他力影响。
+С какой стороны горы чаще идут дожди при устойчивом влажном ветре?	With a steady moist wind, which side of a mountain usually gets more rain?	持续吹来湿润的风时，山的哪一侧通常降雨更多？
+С наветренной	Windward	迎风坡
+С подветренной	Leeward	背风坡
+Только у подножия	Only at the foot	只有山脚
+Влажный воздух поднимается по наветренному склону и охлаждается. Влага конденсируется.	Moist air rises up the windward slope and cools, causing water vapor to condense.	湿润空气沿迎风坡上升并冷却，水蒸气随之凝结。
+Днём берег прогрелся сильнее моря. Куда у поверхности дует обычный морской бриз?	The land warms faster than the sea by day. Which way does a typical sea breeze blow near the surface?	白天陆地比海洋暖。近地面的海风通常吹向哪里？
+С суши к морю	From land to sea	从陆地吹向海洋
+Только вертикально	Only vertically	只沿竖直方向
+С моря на берег	From sea to land	从海洋吹向陆地
+Над тёплой сушей воздух поднимается. Более прохладный воздух у поверхности движется с моря.	Air rises over warm land. Cooler air near the surface moves in from the sea.	暖陆地上方的空气上升。近地面较冷的空气从海上吹来。
+Оба входа XOR равны 1. Какой выход?	Both XOR inputs are 1. What's the output?	异或门的两个输入都是 1。输出是多少？
+Зависит от прошлого	Depends on the past	取决于先前状态
+Исключающее ИЛИ выдаёт единицу, только если два входа различаются.	XOR outputs 1 only when its two inputs differ.	只有两个输入不同时，异或门才输出 1。
+Свет нужен при движении И в темноте. Когда он включится?	The light needs motion AND darkness. When will it turn on?	灯光需要检测到移动且天黑。什么时候会亮？
+Есть движение и темно	Motion in the dark	黑暗中有移动
+Просто темно	Darkness alone	仅天黑
+Движение днём	Motion in daylight	白天有移动
+Вентиль И требует выполнения обоих условий сразу.	An AND gate requires both conditions to hold at once.	与门要求两个条件同时成立。
+Складываем два двоичных разряда 1 и 1 без входного переноса. Что получится?	Add binary digits 1 and 1 with no incoming carry. What's the result?	两个二进制位 1 和 1 相加，无输入进位。结果是什么？
+Младший разряд суммы равен нулю, а перенос в следующий разряд равен единице.	The low bit is 0 and the carry to the next bit is 1.	和的低位为 0，向高一位进 1。
+Чем триггер отличается от обычного вентиля?	How does a flip-flop differ from a simple logic gate?	触发器与普通逻辑门有什么区别？
+У него всегда два входа	Always has two inputs	总有两个输入
+Он может хранить прошлое состояние	Can store a previous state	能保存先前状态
+Он не имеет выхода	Has no output	没有输出
+Элемент памяти способен удерживать бит после исчезновения управляющего импульса.	A memory element can hold a bit after the control pulse ends.	控制脉冲结束后，存储元件仍能保留一位信息。
+Робот смотрит на север. Повернул направо, потом налево. Куда смотрит?	The robot faces north, turns right, then left. Which way is it facing?	机器人面朝北，先右转再左转。现在朝哪边？
+На север	North	北
+На запад	West	西
+На юг	South	南
+Повороты одинаковой величины в разные стороны взаимно компенсируются.	Equal turns in opposite directions cancel out.	角度相同、方向相反的两次转动相互抵消。
+Цикл из двух шагов повторён три раза. Сколько шагов сделано?	A loop of two steps runs three times. How many steps does the robot take?	每轮走两步，循环执行三次。一共走几步？
+Два	Two	二
+Пять	Five	五
+Каждый из трёх повторов выполняет два шага. Получается 3 × 2.	Each of the three runs takes two steps, giving 3 × 2.	每次走两步，重复三次，即 3 × 2。
+Когда робот должен проверять свободный путь в меняющемся лабиринте?	When should a robot check the path in a changing maze?	在不断变化的迷宫中，机器人应何时检查前方是否畅通？
+Только в начале маршрута	Only at the start	只在出发时
+Перед каждым опасным шагом	Before every risky step	每个可能有危险的步骤前
+После столкновения	After a collision	碰撞后
+Условие нужно проверить для нынешней клетки и направления движения.	Check the condition for the current tile and direction of travel.	应根据当前方格和前进方向检查条件。
+Для чего полезно вынести одинаковый участок пути в процедуру?	Why put a repeated part of a route in a procedure?	为什么要把重复的路线写成子程序？
+Можно повторно вызвать один фрагмент	You can call the same code again	可以重复调用同一段代码
+Он всегда выполняется быстрее	It always runs faster	总能运行得更快
+Повороты больше не нужны	Turns are no longer needed	不再需要转弯
+Процедура позволяет уменьшить запись программы. Число реальных шагов при этом может остаться прежним.	A procedure can shorten the program even if the robot takes just as many steps.	子程序可以缩短代码，实际步数却可能不变。
+В прямоугольнике с шарнирными углами поставили жёсткую диагональ. Что изменилось?	Add a rigid diagonal to a rectangle with hinged corners. What changes?	在四角铰接的矩形中加一根刚性对角撑。会有什么变化？
+Он свободнее сгибается	It bends more freely	更容易变形
+Появились два жёстких треугольника	It forms two rigid triangles	形成两个稳定的三角形
+Чтобы поменять угол, пришлось бы изменить длину одного из стержней. Диагональ удерживает форму.	Changing an angle would require a bar to change length. The diagonal holds the shape.	要改变角度，就得改变某根杆的长度。对角撑能保持形状。
+Как называется усилие, при котором концы стержня тянут в разные стороны наружу?	What force pulls the ends of a bar out in opposite directions?	把杆件两端向相反方向拉开的力叫什么？
+Сжатие	Compression	压力
+Растяжение	Tension	拉力
+Вращение	Rotation	旋转
+При растяжении стержень немного удлиняется, при сжатии укорачивается.	A bar gets slightly longer in tension and shorter in compression.	杆件受拉会稍微伸长，受压会缩短。
+Какую нагрузку у прямого гибкого троса можно использовать для поддержки моста?	Which load can a straight, flexible cable carry to support a bridge?	一根拉直的柔性缆索可以通过承受哪种力来支撑桥梁？
+Любую поровну	Both equally	两者都一样
+При попытке сжать гибкий трос он провисает. Нужна схема, в которой трос натянут.	A flexible cable goes slack under compression. Design the bridge so the cable stays in tension.	柔性缆索受压就会松弛。设计时应让缆索保持受拉。
+Машина успешно стоит над одной опорой. Этого хватит для проверки переправы?	A car rests safely above one support. Is that enough to test the bridge?	汽车停在一个支座上方时安然无恙。这能说明整座桥都通过测试吗？
+Да, опора держит	Yes, the support holds	能，支座撑住了
+Нет, нужно сократить мост	No, shorten the bridge	不能，需要缩短桥梁
+Нет, надо проверить весь путь	No, test the entire crossing	不能，要测试整条路线
+При перемещении нагрузки меняются усилия в элементах. Опасной может оказаться любая другая позиция.	Forces in the members change as the load moves. Another position may be critical.	负载移动时，各杆件受力会变化。其他位置可能出现危险。
+Какую сумму чаще дают две независимые честные кости?	Which sum is most likely when rolling two independent fair dice?	独立掷两枚均匀的骰子，最可能出现的点数和是多少？
+Семёрку дают шесть упорядоченных пар из 36. Для двойки и двенадцати есть только по одной паре.	Six of 36 ordered pairs give 7. Only one pair each gives 2 or 12.	36 个有序组合中有 6 个的和是 7。和为 2 或 12 的组合各只有一个。
+Ведущий знает, где приз, и всегда открывает пустую чужую дверь. Что выгоднее в классической игре?	The host knows where the prize is and always opens an unchosen empty door. What's best in the classic game?	主持人知道奖品在哪，总会打开一扇你没选的空门。经典游戏中怎么做更有利？
+Сменить выбор	Switch doors	换门
+Остаться	Stay	不换
+Оба варианта равны	Both are equally good	两者一样
+Первая дверь выигрывает с вероятностью 1/3. Смена выигрывает тогда, когда первый выбор был ошибкой.	Your first door wins with probability 1/3. Switching wins whenever your first choice was wrong.	首次选中奖品的概率为 1/3。只要首次选错，换门就能赢。
+В группе из 23 человек дни рождения независимы и равномерны по 365 дням. Каков шанс совпадения хотя бы у пары?	For 23 people with independent birthdays spread evenly over 365 days, what's the chance of at least one shared birthday?	23 人的生日相互独立，均匀分布在 365 天中。至少两人同生日的概率是多少？
+Около 6%	About 6%	约 6%
+Около 99%	About 99%	约 99%
+Чуть больше 50%	Just over 50%	略高于 50%
+Сравниваются сразу 253 пары. Вероятность отсутствия совпадений около 49,3%, а совпадения около 50,7%.	There are 253 pairs. The chance of no match is about 49.3%, leaving about 50.7% for a match.	一共要比较 253 对。无人同生日的概率约为 49.3%，有人同生日约为 50.7%。
+Монетку бросают для симметричного шага вправо или влево. Каково среднее смещение за 100 шагов от нуля?	A fair coin chooses left or right for each step. Starting at zero, what's the mean displacement after 100 steps?	每步抛一枚均匀硬币决定向左还是向右。从零出发，100 步后的平均位移是多少？
+Право и лево равновероятны. Среднее смещение равно нулю, но отдельный путь может далеко уйти от начала.	Left and right are equally likely. Mean displacement is zero, though a single walk can end far away.	左右等可能。平均位移为零，但某一次行走的终点可能离起点很远。
+Для двух скрытых редукторов нулевой вход дал нулевой выход. Что проверить дальше?	Two hidden gearboxes both give zero output at zero input. What should you try next?	两个隐藏的减速器在输入为零时都输出零。接下来试什么？
+Ненулевую скорость	A nonzero speed	非零转速
+Ещё раз ноль	Zero again	再试零
+Цвет корпуса	The case color	外壳颜色
+Нулевая скорость не различает передаточные отношения. Нужен вход с разными предсказаниями.	Zero speed can't distinguish gear ratios. Pick an input for which the predictions differ.	零转速无法区分传动比。应选能产生不同预测结果的输入。
+При одинаковом напряжении в одном идеальном резисторе вдвое больше ток. Каково его сопротивление?	At the same voltage, one ideal resistor carries twice as much current. How does its resistance compare?	电压相同，一个理想电阻的电流是另一个的两倍。它的电阻值如何？
+Вдвое больше	Twice as large	两倍
+То же	The same	相同
+Вдвое меньше	Half as large	一半
+По закону Ома при неизменном напряжении большему току соответствует меньшее сопротивление.	By Ohm's law, at fixed voltage a larger current means a smaller resistance.	根据欧姆定律，电压不变时，电流越大，电阻越小。
+Какая пара входов позволяет отличить ИЛИ от исключающего ИЛИ?	Which input pair distinguishes OR from XOR?	哪组输入能区分或门和异或门？
+0 и 0	0 and 0	0 和 0
+1 и 1	1 and 1	1 和 1
+1 и 0	1 and 0	1 和 0
+На двух единицах ИЛИ выдаёт единицу, а XOR ноль. На остальных входах ответы одинаковы.	With two 1s, OR gives 1 and XOR gives 0. Other inputs give identical outputs.	两个输入都是 1 时，或门输出 1，异或门输出 0。其他输入下两者输出相同。
+Правила 2 × x и x + 2 дали 4 при x = 2. Какое следующее измерение различит их?	Both 2 × x and x + 2 give 4 at x = 2. Which test tells them apart?	当 x = 2 时，2 × x 和 x + 2 都得到 4。怎样测量才能区分它们？
+Подать 3	Try 3	输入 3
+Снова подать 2	Try 2 again	再输入 2
+Повторить старый ответ	Repeat the old answer	重复上次答案
+При x = 3 предсказания расходятся. Первое правило даёт 6, второе даёт 5.	At x = 3, the predictions differ. The first rule gives 6, the second gives 5.	当 x = 3 时，预测不同。第一条规则得到 6，第二条得到 5。
+Воздух	Air	空气
+Газ	Gas	气体
+Гц	Hz	Hz
+см	cm	厘米
+мс	ms	毫秒
+Укороти струну или увеличь натяжение для высокого тона. Номер гармоники задаёт число петель. Подбери частоту и гармонику. Нажми R1, чтобы услышать тон.	Shorten the string or raise the tension for a higher pitch. The harmonic number sets the number of loops. Match the frequency and harmonic. Press R1 to hear the tone.	缩短琴弦或增大张力可以提高音调。谐波次数决定波腹数。匹配频率和谐波次数，按 R1 试听。
+Задано время первого эха. Выбери среду и расстояние до стены, затем число возвратов. R1 подаёт короткий импульс и его отражения.	The time of the first echo is given. Choose a medium, distance to the wall and number of echoes. Press R1 for a pulse and its reflections.	已知首次回声的时间。选择介质、墙距和回声次数。按 R1 播放短脉冲及其回声。
+Частоты двух волн равны. Сохрани амплитуду A, указанную у цели. Меняй B и сдвиг фазы. Сумму можно прослушать по R1. Противофаза может дать тишину.	Both waves have the same frequency. Keep A at the target amplitude. Change B and the phase shift. Press R1 to hear the sum. Opposite phases can give silence.	两波频率相同。保持目标振幅 A，调整 B 和相位差。按 R1 听合成声。相位相反时可能完全消音。
+Подбери тип трубы, длину и гармонику. На рисунке показано смещение воздуха. В трубе с одним закрытым концом бывают только нечётные гармоники. R1 подаёт тон.	Choose pipe type, length and harmonic. The drawing shows air displacement. A pipe closed at one end has only odd harmonics. Press R1 to listen.	选择管型、长度和谐波次数。图中显示空气位移。一端封闭的管子只有奇次谐波。按 R1 试听。
+Стрелки выбирают    A и L1 меняют    R1 слушать	Arrows select    A and L1 change    R1 listen	方向键选择    A 和 L1 调整    R1 试听
+Настрой	Tune to	调至
+·  гармоника	·  harmonic	·  谐波
+·    Скорость волны	·    Wave speed	·    波速
+м/с	m/s	米/秒
+Сначала выбери номер гармоники.	Choose the harmonic number first.	先选谐波次数。
+Повысь натяжение или укороти струну.	Increase tension or shorten the string.	增大张力或缩短琴弦。
+Удлини струну или сделай её тяжелее.	Lengthen the string or make it heavier.	加长琴弦或增加弦的质量。
+При натяжении	With tension	张力为
+Н и массе метра	N and mass per meter	N，每米质量为
+г волна бежит со скоростью	g, wave speed is	克时，波速为
+м/с. В длине струны укладывается полуволн	m/s. Half-waves along the string	米/秒。弦上的半波数
+Длина	Length	长度
+Натяжение	Tension	张力
+Масса 1 м	Mass of 1 m	每米质量
+г	g	克
+Гармоника	Harmonic	谐波
+·  первое эхо	·  first echo	·  首次回声
+·  возвраты	·  echoes	·  回声次数
+Первое эхо	First echo	首次回声
+·    Скорость	·    Speed	·    速度
+Выбери среду из условия.	Choose the specified medium.	选择题目给出的介质。
+Проверь число отражений.	Check the number of reflections.	检查反射次数。
+За время эха звук идёт до стены и обратно.	An echo includes the trip to the wall and back.	回声时间包括声音到墙面再返回的过程。
+В модели скорость	In this model, speed is	模型中声速为
+м/с. Путь туда и обратно равен	m/s. The round trip is	米/秒。往返距离为
+м. Первый отклик придёт через	m. The first echo takes	米。首次回声用时
+. Повторный отклик слабее первого.	. The next echo is weaker.	。后续的回声更弱。
+До стены	To wall	墙距
+м	m	米
+Среда	Medium	介质
+Возвраты	Echoes	回声次数
+Сумма	Sum	和
+Амплитуда суммы	Combined amplitude	合成振幅
+Тишина	Silence	静音
+Проверь амплитуду A.	Check amplitude A.	检查振幅 A。
+Совмести частоту с целью.	Match the target frequency.	调至目标频率。
+0° усиливает, 180° даёт разность амплитуд.	0° adds the amplitudes. 180° gives their difference.	0° 时振幅相加，180° 时取振幅之差的绝对值。
+При сдвиге	At a phase shift of	相位差为
+° сумма имеет амплитуду	° the combined amplitude is	° 时，合成振幅为
+. При равных амплитудах противоположные отклонения могут полностью погасить звук.	. With equal amplitudes, opposite displacements can cancel the sound completely.	。振幅相等时，相反的位移能让声音完全抵消。
+Волна A	Wave A	波 A
+Волна B	Wave B	波 B
+Фаза	Phase	相位
+Частота	Frequency	频率
+Закрыт один торец	One end closed	一端封闭
+Оба торца открыты	Both ends open	两端开口
+·   Длина волны	·   Wavelength	·   波长
+·   v = 340 м/с	·   v = 340 m/s	·   v = 340 米/秒
+Измени тип трубы.	Change the pipe type.	更换管型。
+Проверь номер гармоники n.	Check the harmonic number n.	检查谐波次数 n。
+Короткая труба звучит выше длинной.	A shorter pipe gives a higher note.	管子越短，音调越高。
+, гармоника	, harmonic	，谐波次数
+. Идеальная частота	. Ideal frequency	。理想频率
+. Воздух у закрытой стенки неподвижен, у открытого конца смещение максимально.	. Air is still at the closed end. Displacement is greatest at an open end.	。封闭端的空气静止，开口端的空气位移最大。
+Торцы	Ends	管端
+Один закрыт	One closed	一端封闭
+Открыты	Open	两端开口
+Гармоника n	Harmonic n	谐波次数 n
+Туда →	Out →	去程 →
+← Эхо	← Echo	← 回声
+Импульсы	Pulses	脉冲
+10 мс   ·   в 1000 раз медленнее	10 ms   ·   1/1000 speed	10 毫秒   ·   千分之一速
+Колебания воздуха в трубе	Air vibration in a pipe	管内空气振动
+Стоячая волна на струне	Standing wave on a string	弦上的驻波
+Цель	Target	目标
+В 1000 раз медленнее	1/1000 speed	千分之一速
+12 В	12 V	12 V
+24 В	24 V	24 V
+об.	rev	转
+посл	series	串联
+И	AND	与
+ИЛИ	OR	或
+НЕ И	NAND	与非
+Выбери вход и нажми «Проба». Найди единственную версию и дай прогноз для контроля. Сброс очищает журнал.	Choose an input and run a test. Narrow it down to one model and predict the check result. Reset clears the log.	选择输入并进行测试。找出唯一符合的模型，预测验证结果。重置会清空记录。
+I и II обозначают валы. Знак минус означает обратный ход.	I and II mark the shafts. A minus sign means reverse motion.	I 和 II 表示转轴。负号表示反转。
+АВ — вся сеть. А и В можно проверять по отдельности.	AB is the whole network. Test A and B separately too.	AB 表示整个电路。也可以分别测试 A 和 B。
+Первые два бита идут на первые ворота. Третий идёт на вторые.	The first two bits go to gate one. The third goes to gate two.	前两位进入第一个门。第三位进入第二个门。
+Меняй знак входа. Вертикальные черты означают модуль.	Change the sign of the input. Vertical bars mean absolute value.	改变输入的正负号。竖线表示绝对值。
+Найди устройство и предскажи ответ на контроль	Find the device and predict its output	找出装置并预测验证结果
+Контроль	Check	验证
+•   Пробы	•   Tests	•   测试
+На каждой ступени ведущее колесо имеет 24 зуба. Карточка задаёт числа зубьев двух ведомых колёс. Каждое зацепление обращает ход. Валы I и II дают разные подсказки.	Each driver has 24 teeth. The card gives the tooth counts of the two driven gears. Every mesh reverses rotation. Shafts I and II offer different clues.	每级主动轮有 24 个齿。卡片给出两个从动轮的齿数。每次啮合都会反转。轴 I 和 II 提供不同线索。
+В цепочке сопротивления складываются. В параллельных ветвях токи складываются. Вход AB проверяет всю сеть. A и B проверяют каждый резистор отдельно.	In series, resistances add. In parallel, currents add. AB tests the whole network. A and B test each resistor separately.	串联时电阻相加，并联时各支路电流相加。AB 测试整个电路。A 和 B 分别测试单个电阻。
+I = U/R     посл • A+B     пар • A×B/(A+B)	I = U/R     series • A+B     parallel • A×B/(A+B)	I = U/R     串联 • A+B     并联 • A×B/(A+B)
+И даёт 1 при двух единицах, ИЛИ при любой единице, XOR при разных битах. НЕ И меняет ответ И на обратный. Подбери входы, которые различат похожие пары ворот.	AND needs two 1s. OR needs at least one. XOR needs different bits. NAND inverts AND. Choose inputs that tell similar gate pairs apart.	与门需要两个 1，或门至少需要一个 1，异或门需要两位不同，才会输出 1。与非门将与门的结果取反。选能区分相似逻辑门组合的输入。
+Выход = вторые ворота(первые(a,b), c)	Output = second gate(first gate(a,b), c)	输出 = 第二个门(第一个门(a,b), c)
+Несколько правил могут давать один ответ. Квадрат и модуль скрывают знак аргумента. Проверяй точки, где подозреваемые правила расходятся сильнее всего.	Several rules may give the same result. Squaring and absolute value hide the sign. Test where the candidate rules differ most.	多条规则可能得出相同结果。平方与绝对值会隐藏正负号。选择候选规则结果差异最大的点测试。
+Для каждого наблюдения должно быть y = f(x)	Every observation must satisfy y = f(x)	每次观察都应满足 y = f(x)
+Выбери вход и запусти пробу. Сравни отклик с версиями.	Choose an input and run a test. Compare the result with the models.	选择输入并测试。将结果与候选模型对比。
+Сбрось журнал и выбери входы, где версии расходятся.	Reset the log. Pick inputs that separate the models.	重置记录，选择能区分各模型的输入。
+Несколько версий подходят. Проведи ещё одну пробу.	Several models fit. Run another test.	多个模型符合。再测一次。
+Сверь колонку «Версия» с показаниями ящика.	Compare the Model column with the box readings.	将模型一栏与黑箱读数对比。
+Подставь контрольный вход в найденное правило.	Apply the rule you found to the check input.	把验证输入代入找到的规则。
+Версия	Model	模型
+для входа	for input	在输入
+даёт	gives	时得到
+. Совпадение в одной точке ещё не доказывает правило. Вывод ограничен набором карточек.	. One matching point doesn't prove a rule. The conclusion applies only to these cards.	。只在一点吻合不能证明规则正确。结论只限于这些卡片。
+Вход	Input	输入
+Проба	Test	测试
+Была	Tried	已测
+Пуск	Run	运行
+Журнал	Log	记录
+Сброс	Reset	重置
+Ящик	Box	黑箱
+Выход	Output	输出
+I и II — валы после ступеней	I and II are shafts after each stage	I 和 II 是两级的输出轴
+Сравни x и −x	Compare x and −x	比较 x 和 −x
+|x| — модуль числа x	|x| is the absolute value of x	|x| 表示 x 的绝对值
+AB — оба резистора	AB means both resistors	AB 表示两个电阻
+Число справа — обороты входа	Right number = input turns	右侧数字为输入转数
+A или B — отдельно	A or B tests one	A 或 B 单独测试
+Зубья двух колёс	Teeth on each gear	两个齿轮的齿数
+Сопротивления в омах	Resistance in ohms	电阻，单位为欧姆
+Первые и вторые ворота	First and second gates	第一和第二个逻辑门
+Возможные правила	Possible rules	候选规则
+Осталась одна версия	One model left	只剩一个模型
+Осталось версий •	Models left •	剩余模型 •
+Сбрось журнал и повтори	Reset the log and retry	重置记录后再试
+Пропуск	Gap	空缺
+Дерево	Wood	木材
+Сталь	Steel	钢材
+Трос	Cable	缆索
+кН	kN	kN
+Жёлтый номер указывает на стержень. Заполни пустые места деревом по A. Настил уже собран. Узлы могут поворачиваться, поэтому мосту нужны треугольники.	The yellow number marks a bar. Press A to fill gaps with wood. The deck is in place. Joints can rotate, so the bridge needs triangles.	黄色编号标出杆件。按 A 用木材填补空缺。桥面已经铺好。节点可以转动，所以桥需要三角形支撑。
+Грузовик нагружает узлы по очереди. Знак плюс означает растяжение, минус сжатие. Поставь дерево или сталь. Сравни пики и пределы для каждой детали.	The truck loads each joint in turn. Plus means tension, minus means compression. Choose wood or steel. Compare peak loads and limits for each part.	卡车依次经过各节点。正号表示受拉，负号表示受压。选择木材或钢材，对比每个构件的受力峰值和极限。
+Трос работает только на растяжение. Если в любой из позиций требуется сжатие, вместо него нужен стержень. Используй трос и уложись в смету.	A cable only works in tension. If any truck position needs compression, use a bar there. Use at least one cable and stay within budget.	缆索只能受拉。如果卡车在某处使构件受压，就要改用杆件。至少使用一根缆索，并控制预算。
+Цена зависит от материала и длины. Подбери самую дешёвую подходящую деталь на каждое место. Все позиции машины проверяются сразу. Настил в смету не входит.	Cost depends on material and length. Pick the cheapest part that works in each spot. All truck positions are checked at once. The deck is free.	费用取决于材料和长度。为每处选择最便宜的合格构件。一次检查卡车的所有位置。桥面不计费用。
+Замкни треугольники	Close the triangles	补全三角形
+Удержи машину на всём пути	Support the truck all the way across	让卡车安全通过全桥
+Задействуй трос и уложись в смету	Use cable and stay within budget	使用缆索且不超预算
+Собери самый экономный мост	Build the lowest-cost bridge	建造成本最低的桥
+←→ деталь и груз   A материал   R1 машина	←→ part and load   A material   R1 truck	←→ 构件和负载   A 材料   R1 卡车
+←→ деталь   A и L1 материал   R1 машина	←→ part   A or L1 material   R1 truck	←→ 构件   A 或 L1 材料   R1 卡车
+Материал	Material	材料
+Вес	Weight	重量
+Пусто	Empty	空
+·   Слабо	·   Weak	·   太弱
+·   Цена	·   Cost	·   费用
+Поставь стержень на место пропуска.	Fill the gap with a bar.	在空缺处加一根杆件。
+Нужно сжатие	Compression needed	需要承受压力
+у узла	at joint	在节点
+Нужно растяжение	Tension needed	需要承受拉力
+Найди деталь без сжатия и поставь трос.	Find a part with no compression and use cable.	找一个不受压的构件，换成缆索。
+Сравни цены. Сталь и двойная балка дороже дерева и троса.	Compare costs. Steel and double beams cost more than wood and cable.	比较价格。钢材和双梁比木材和缆索贵。
+Узел в покое    ΣFx = 0    ΣFy = 0	Joint at rest    ΣFx = 0    ΣFy = 0	节点静止    ΣFx = 0    ΣFy = 0
+Для детали №	For part no.	构件编号
+пики за путь равны	the peak loads are	全程受力峰值为
+на растяжение и	in tension and	拉力和
+на сжатие. Учебная модель без веса моста, ударов и потери устойчивости.	in compression. This model ignores bridge weight, impacts and buckling.	压力。模型忽略桥梁自重、冲击和失稳。
+Узел	Joint	节点
+Машина   ·	Truck   ·	卡车   ·
+A и L1 меняют нагрузку. R1 передвигает машину.	A and L1 change the load. R1 moves the truck.	A 和 L1 改变负载。R1 移动卡车。
+Цена	Cost	费用
+Тяга	Pull	拉力
+R1 проверяет следующий узел	R1 checks the next joint	按 R1 检查下一个节点
+За весь путь	Whole trip	全程
+Предел	Limit	极限
+Стандарт	Standard	标准
+Пластик	Plastic	塑料
+Брус	Timber	木方
+Собери плот с минимумом понтонов. 1 л вытесненной воды держит 1 кг. С задачи 7 добавляй понтоны парами. Уравняй слева и справа массу груза, умноженную на плечо.	Build a raft with the fewest pontoons. Each liter of displaced water supports 1 kg. From problem 7, add pontoons in pairs. Match mass times lever arm on both sides.	用最少的浮筒造筏。每排开 1 升水可支撑 1 千克。从第 7 题起成对添加浮筒。让两侧质量与力臂的乘积相等。
+Осадка равна глубине дна баржи от поверхности воды. Меняй груз и плотность воды. Если баржа уходит под воду, сними часть груза.	Draft is the depth of the barge bottom below the surface. Change the cargo and water density. If the barge sinks, unload some cargo.	吃水深度是水面到驳船底部的距离。调节货物和水的密度。若驳船下沉，卸下一部分货物。
+Подлодка целиком под водой. Наполняй цистерну местной водой или добавляй гири. Добейся равенства массы подлодки и массы вытесненной воды.	The submarine is fully submerged. Fill the tank with local water or add weights. Match the submarine's mass to that of the water it displaces.	潜艇完全浸没。将周围的水注入压载舱，或添加砝码。让潜艇质量等于排开水的质量。
+Сундук и жёсткие поплавки под водой. Подбери число поплавков и объём одного. В последних задачах положи в сундук хотя бы указанный груз.	The chest and rigid floats are underwater. Choose the number of floats and the volume of each. In later problems, load at least the stated mass into the chest.	宝箱和刚性浮子都在水下。选择浮子数量和单个体积。后几题中，装入宝箱的货物至少要达到指定质量。
+кг	kg	kg
+л	L	升
+кг/л	kg/L	千克/升
+Вези	Carry	运送
+на минимуме понтонов	on the fewest pontoons	用最少的浮筒
+· запас ≥	· reserve ≥	· 余量 ≥
+Масса	Mass	质量
+·   предел	·   limit	·   上限
+·   запас	·   reserve	·   余量
+Добавь понтон. Часть его объёма держит сам понтон.	Add a pontoon. Part of its lift supports its own weight.	加一个浮筒。部分浮力要支撑浮筒自身。
+Лишние понтоны оставь на берегу. Проверь запас.	Leave extra pontoons ashore. Check the reserve.	把多余浮筒留在岸上。检查余量。
+Чем тяжелее плот, тем глубже он садится. Каждый литр пресной воды, который он может вытеснить, держит 1 кг. Часть этой массы занимает сам понтон.	A heavier raft sits deeper. Each liter of fresh water it can displace supports 1 kg. Some of that goes to the pontoon itself.	木筏越重，吃水越深。每排开一升淡水就能支撑 1 千克。其中一部分用于支撑浮筒本身。
+Запас = масса воды во всём объёме − масса плота	Reserve = mass of water at full volume − raft mass	余量 = 全浸没时排水质量 − 木筏总质量
+Один понтон вытеснит до	One pontoon displaces up to	一个浮筒最多排开
+кг воды. Вычтем его массу	kg of water. Subtract its mass of	千克水。减去自身质量
+. Для груза останется	. Cargo capacity is	。可承载货物
+кг на понтон. Сейчас запас	kg per pontoon. Current reserve	千克，当前余量
+Понтоны	Pontoons	浮筒
+шт.	pcs	个
+Ровный плот · минимум пар · запас ≥	Level raft · fewest pairs · reserve ≥	木筏水平 · 对数最少 · 余量 ≥
+Плечо слева	Left arm	左力臂
+Плечо справа	Right arm	右力臂
+Слева	Left	左侧
+кг·м  ·  справа	kg·m  ·  right	千克·米  ·  右侧
+кг·м  ·  запас	kg·m  ·  reserve	千克·米  ·  余量
+Тяжёлый ящик сдвинь к центру, лёгкий дальше от него.	Move the heavy crate closer to the center and the light one farther out.	把重箱子移近中心，把轻箱子移远。
+Понтонов поровну с двух сторон. Для ровной палубы моменты должны совпадать. Ускорение тяжести одинаково, поэтому достаточно сравнить массу, умноженную на плечо.	Both sides have the same number of pontoons. Equal torques keep the deck level. Gravity is the same on both sides, so compare mass times lever arm.	两侧浮筒数量相同。力矩相等时甲板水平。重力加速度相同，只需比较质量与力臂的乘积。
+Одна пара после вычета своей массы держит	After supporting itself, a pair can carry	扣除自重后，一对浮筒可承载
+. Груз весит	. Cargo mass is	。货物质量为
+. Наклон показан условно. Массу палубы и волны не учитываем.	. Tilt is illustrative. We ignore deck mass and waves.	。倾斜程度仅作示意。忽略甲板质量和波浪。
+Груз	Cargo	货物
+Понтон	Pontoon	浮筒
+Сравни пустые понтоны одинакового объёма. Пластик и сталь здесь полые, брус сплошной.	Compare empty pontoons of equal volume. Plastic and steel are hollow here. Timber is solid.	比较相同体积的空浮筒。模型中的塑料和钢浮筒是空心的，木方是实心的。
+Доведи осадку баржи до	Set barge draft to	将驳船吃水深度调至
+·   вода	·   water	·   水
+Баржа тонет	Barge sinking	驳船下沉
+осадка	draft	吃水
+Умножь площадь в м² на осадку в см. Это десятки литров.	Area in m² times draft in cm gives units of 10 L.	面积用平方米，吃水用厘米。两者乘积再乘 10 即为升数。
+Баржа с вертикальными бортами вытесняет воду по мере погружения. На плаву масса этой воды равна массе баржи с грузом. В плотной воде осадка меньше.	The straight-sided barge displaces water as it sinks lower. When afloat, that water has the same mass as the loaded barge. Denser water reduces draft.	直壁驳船下沉时排开水。漂浮时，排开水的质量等于船和货物的总质量。水越密，吃水越浅。
+Осадка = масса / (плотность воды × площадь дна)	Draft = mass / (water density × bottom area)	吃水深度 = 质量 / (水的密度 × 船底面积)
+На каждый сантиметр осадки уходит	Each centimeter of draft displaces	吃水每增加一厘米，就排开
+л объёма. Это	L, or	升水，即
+кг воды.	kg of water.	千克水。
+дают расчётную осадку	give a calculated draft of	对应的计算吃水深度为
+см при высоте борта 100 см.	cm with a hull height of 100 cm.	厘米。船舷高 100 厘米。
+Дно	Bottom	船底
+м²	m²	平方米
+Удержи подлодку в толще воды без мотора	Keep the sub at depth without its motor	不用动力，让潜艇悬浮在水中
+·   вытеснено	·   displaced	·   排水
+Вверх	Up	向上
+Вниз	Down	向下
+Равновесие	Balance	平衡
+Масса слишком велика. Убавь балласт.	Too heavy. Reduce the ballast.	太重了。减少压载。
+Добери недостающую массу балластом.	Add ballast to make up the missing mass.	增加压载，补足质量。
+Под водой лодка вытесняет весь объём корпуса. Вода в цистерне добавляет массу при том же внешнем объёме. Равенство сил позволяет зависнуть в покое.	A submerged submarine displaces its full hull volume. Filling the tank adds mass without changing the outside volume. Balanced forces let it hover.	潜艇浸没时，排水体积等于整个艇身体积。压载舱进水增加质量，外部体积不变。受力平衡时可保持悬浮。
+Для равновесия масса лодки = плотность × объём	For balance, sub mass = density × volume	平衡时潜艇质量 = 水的密度 × 体积
+Масса воды в цистерне	Water mass in the tank	舱内水的质量
+. Вместе с корпусом	. Add hull mass	。加上艇身质量
+и гирями	and weights	以及砝码质量
+получаем	to get	得到
+. Вытеснено воды на	. Water displaced	。排开水的质量为
+В цистерне	In tank	舱内水量
+Гири	Weights	砝码
+Подъём сундука · итоговая сила вверх 100–300 Н	Raise the chest · net upward force 100–300 N	打捞宝箱 · 向上合力 100–300 N
+Сила вверх 100–300 Н · груз ≥	Upward force 100–300 N · cargo ≥	向上合力 100–300 N · 货物 ≥
+Вытеснено	Displaced	排水
+·   масса	·   mass	·   质量
+·   итог	·   net	·   合力
+Загрузи в сундук нужную массу и подбери поплавки.	Load the required mass and choose the floats.	装入所需货物，选择浮子。
+Добавь поплавки или увеличь объём каждого.	Add floats or increase the volume of each.	增加浮子数量或单个浮子的体积。
+Уменьши объём поплавков, чтобы ослабить рывок.	Reduce float volume for a gentler lift.	减小浮子体积，让上升更平稳。
+Поднимаем затонувший сундук жёсткими поплавками в пресной воде. Груз кладём внутрь. Каждый литр вытесняет 1 кг воды, а сам поплавок весит 10 кг.	Raise a sunken chest with rigid floats in fresh water. The cargo goes inside. Each liter displaces 1 kg of water. Each float weighs 10 kg.	在淡水中用刚性浮子打捞沉没的宝箱。货物放在箱内。每升体积排开 1 千克水，每个浮子重 10 千克。
+Сила вверх = (масса воды − общая масса) × 10 Н/кг	Lift = (water mass − total mass) × 10 N/kg	向上合力 = (排水质量 − 总质量) × 10 N/kg
+Под водой вытесняем	Underwater we displace	在水下排开
+. При 10 Н на килограмм итог (	. At 10 N per kg the result is (	。按每千克 10 N 计算，合力为 (
+. Минус означает движение вниз из покоя.	. A negative result means it starts moving down.	。负值表示从静止开始向下运动。
+Поплавки	Floats	浮子
+Объём одного	Volume each	单个体积
+В сундук	In chest	装入箱内
+Сундук	Chest	宝箱
+Один понтон	One pontoon	单个浮筒
+Общий объём	Total volume	总体积
+Груз на плоту	Raft cargo	筏上货物
+Запас массы	Spare capacity	剩余载重
+Корпус баржи	Barge hull	驳船船体
+Площадь дна	Bottom area	船底面积
+Борт над водой	Freeboard	干舷高度
+Перегруз	Overload	过载
+Сухая лодка	Dry sub	潜艇干重
+Объём корпуса	Hull volume	艇身体积
+Плотность воды	Water density	水的密度
+Масса балласта	Ballast mass	压载质量
+Пустой сундук	Empty chest	空箱
+Объём сундука	Chest volume	宝箱体积
+Один поплавок	One float	单个浮子
+· 10 кг	· 10 kg	· 10 千克
+Плот перегружен	Raft overloaded	木筏超载
+Один борт под водой	One side submerged	一侧入水
+Палуба ровная	Deck level	甲板水平
+Крен влево	Tilting left	向左倾斜
+Крен вправо	Tilting right	向右倾斜
+Перегруз · на дне	Overloaded · on bottom	超载 · 沉底
+Полное погружение	Fully submerged	完全浸没
+Под водой	Underwater	水下
+% объёма	% of volume	% 体积
+/ 500 л	/ 500 L	/ 500 升
+Выталкивание и вес	Buoyancy and weight	浮力与重力
+Всплытие ↑	Rising ↑	上浮 ↑
+На грунте	On the bottom	沉底
+Силы равны	Forces balanced	受力平衡
+Оцени шанс до целого процента. Выбери размер серии и нажми A на кнопке пуска. В таблице строка и столбец задают грани двух костей. Золотые клетки подходят.	Estimate the probability to the nearest percent. Choose a batch size, select Run and press A. Rows and columns show the two dice. Gold cells count as wins.	把概率估到最接近的整数百分比。选试验次数，选中运行并按 A。行和列分别代表两枚骰子的点数。金色格子符合条件。
+Ты у двери 1. Ведущий знает приз и случайно открывает пустые двери из других. Смена ведёт к случайной другой закрытой двери. Выбери выгодную тактику и предскажи шанс.	You start at door 1. The host knows the prize and randomly opens empty doors among the others. Switching picks another closed door at random. Choose a strategy and predict the odds.	你先选 1 号门。主持人知道奖品位置，从其余空门中随机打开几扇。换门时随机选择另一扇关着的门。选择有利策略并预测概率。
+Найди самую маленькую группу, где шанс общей даты достигнет цели. Запусти серию. При изменении группы отсчёт начнётся заново. Цветом выделены все повторы в последней группе.	Find the smallest group that reaches the target chance of a shared birthday. Run a batch. Changing group size starts over. Colors mark all matching dates in the last group.	找出同生日概率达到目标的最小人数。运行试验。改变人数会重新计数。最后一组中所有重复日期都会标上颜色。
+Монета задаёт каждый шаг. Сосчитай пути к отмеченным финишам и округли шанс до целого процента. Проверь прогноз в серии. Над делениями стоит число путей к каждой точке.	A coin decides each step. Count paths to the marked endpoints and round the chance to a whole percent. Test your guess. Numbers above the marks count paths to each point.	每步由硬币决定。数出到达指定终点的路径，概率四舍五入到整数百分比。运行试验验证。刻度上方是到达各点的路径数。
+сумма 7	sum of 7	和为 7
+дубль	doubles	点数相同
+сумма 12	sum of 12	和为 12
+сумма ≤ 5	sum ≤ 5	和 ≤ 5
+сумма ≥ 9	sum ≥ 9	和 ≥ 9
+чётная сумма	even sum	和为偶数
+первая кость больше	first die higher	第一枚点数较大
+разность ±2	difference ±2	相差 2
+сумма кратна 3	sum divisible by 3	和是 3 的倍数
+произведение > 12	product > 12	乘积 > 12
+Оцени шанс до целого % и брось кости	Estimate to the nearest % and roll	估计整数百分比并掷骰子
+Событие •	Event •	事件 •
+Пары равновероятны	Pairs equally likely	各组合等可能
+У каждой кости шесть равновероятных граней. Цвет отличает первую кость от второй. Пара 2 и 5 и пара 5 и 2 занимают разные клетки.	Each die has six equally likely faces. Color tells the dice apart. The pairs 2 and 5 and 5 and 2 occupy different cells.	每枚骰子的六个面等可能。颜色区分两枚骰子。2 和 5 与 5 和 2 是两个不同的格子。
+Шанс = число удачных пар ÷ 36	Chance = favorable pairs ÷ 36	概率 = 符合条件的组合数 ÷ 36
+Подходит	There are	有
+из 36 пар. Шанс равен	winning pairs out of 36. Chance is	组符合，共 36 组。概率为
+. Частота в серии может отклоняться от расчёта, особенно при малом числе бросков.	. Observed frequency may differ from the calculation, especially with few rolls.	。实际频率可能偏离计算值，掷的次数少时尤其明显。
+Сосчитай золотые клетки, раздели на 36 и умножь на 100.	Count gold cells, divide by 36 and multiply by 100.	数出金色格子，除以 36，再乘 100。
+Выбери выгодную тактику и оцени шанс до целого %	Pick a strategy and estimate to the nearest %	选择有利策略并估计整数百分比
+Приз 100   •   Смена стоит	Prize 100   •   Switch fee	奖品 100   •   换门费用
+•   Ведущий откроет	•   Host opens	•   主持人开门数
+Приз спрятан наугад. Первая дверь сохраняет свой шанс. Если она пуста, то при смене приз надо угадать среди остальных закрытых дверей. Плата взимается при каждой смене.	The prize is placed at random. Your first door keeps its odds. If it's empty, switching means guessing among the other closed doors. Each switch costs a fee.	奖品随机放置。第一扇门的中奖概率不变。如果它是空的，换门时要从其他关着的门中猜中。每次换门都要付费。
+Шанс смены = (1 − 1/N) ÷ (N − 1 − открытые)	Switch chance = (1 − 1/N) ÷ (N − 1 − opened)	换门中奖率 = (1 − 1/N) ÷ (N − 1 − 已开门数)
+Средний выигрыш за игру без смены	Mean return per game if you stay	不换门时每局平均收益
+. Со сменой выходит	. If you switch, it's	。换门时为
+. Сравни доход после платы. На короткой серии может повезти.	. Compare returns after fees. A short run can be lucky.	。比较扣费后的收益。短期结果可能受运气影响。
+Сравни средний доход. Прогноз оценивает шанс взять приз.	Compare mean returns. Predict the chance of winning the prize.	比较平均收益。预测的是中奖概率。
+Тактика	Strategy	策略
+Найди минимум гостей для шанса повтора ≥	Find the fewest guests for a match chance ≥	最少人数 · 重复概率 ≥
+Дней в году	Days in year	每年天数
+•   Ищем хотя бы одну пару	•   At least one match	•   至少一对同生日
+В нашем календаре все дни одинаково вероятны. Каждый новый гость выбирает дату независимо. Проще сначала найти шанс, что все дни рождения различны.	All dates are equally likely here. Each guest's birthday is independent. It's easier to find the chance that all birthdays differ first.	这里每个日期等可能。每位客人的生日相互独立。先求所有生日都不同的概率会更容易。
+P(повтор) = 1 − 1 × (Д−1)/Д × … × (Д−n+1)/Д	P(match) = 1 − 1 × (D−1)/D × … × (D−n+1)/D	P(重复) = 1 − 1 × (D−1)/D × … × (D−n+1)/D
+При числе гостей	With a guest count of	人数为
+шанс разных дат равен	the chance of distinct dates is	时，日期各不相同的概率为
+. Остаток	. The remaining	。余下的
+даёт шанс повтора. Реальные дни рождения распределены неровно.	is the chance of a match. Real birthdays are unevenly distributed.	是日期重复的概率。现实中的生日分布并不均匀。
+Проверь, хватает ли группы на одного меньше.	Try one fewer guest. Is that already enough?	减少一位客人后，概率仍达标吗？
+Прибавь гостей и посмотри на расчётный шанс.	Add guests and check the calculated chance.	增加客人，查看计算出的概率。
+Оцени шанс финиша в золотой зоне до целого %	Estimate the chance of ending in gold to the nearest %	估计落在金色区的概率，取整数百分比
+Шагов	Steps	步数
+•   Старт в 0   •   Цель	•   Start at 0   •   Target	•   从 0 出发   •   目标
+Один бросок монеты сдвигает на шаг влево или вправо. В каждую точку ведут пути из двух соседних точек. Мы проверяем только место финиша.	A coin toss moves you one step left or right. Each point can be reached from two adjacent points. Only the endpoint counts.	每次抛硬币向左或向右走一步。每个点都能从相邻两点到达。只看终点位置。
+Число путей = 2 в степени числа шагов	Paths = 2 raised to the number of steps	路径数 = 2 的步数次方
+В цель ведут	The target is reached by	到达目标的路径有
+путей. Шанс равен	paths. The chance is	条。概率为
+. В среднем сдвиг равен нулю, хотя отдельный путь может завести далеко.	. Mean displacement is zero, though an individual walk can go far.	。平均位移为零，但一次行走可能走出很远。
+Сложи числа над золотыми точками и раздели на все пути.	Add the counts above the gold points and divide by all paths.	把金色点上方的数字相加，再除以总路径数。
+Выбери размер серии, перейди на «Пуск» и нажми A.	Pick a batch size, select Run and press A.	选择试验次数，选中运行，按 A。
+Гостей	Guests	人数
+Серия	Trials	试验次数
+Расчёт	Expected	理论值
+В серии	Observed	实测值
+Запусти серию	Run a batch	开始试验
+Все разные •	All different •	全不相同 •
+Доход ≈	Return ≈	收益 ≈
+36 пар	36 pairs	36 组
+Суммы	Sums	点数和
+Успех	Win	成功
+Мимо	Miss	未中
+Итог последней игры	Last game	上一局结果
+Сначала выбираем дверь 1	First choose door 1	先选 1 号门
+Голубая рамка — выбор	Blue outline = choice	蓝框表示选择
+Пар с одной датой •	Same-date pairs •	同生日的对数 •
+У каждого гостя своя карточка	Each guest has a card	每位客人一张卡
+Финиш • число путей	Finish • path count	终点 • 路径数
+Монета выбирает шаг   ←  или  →	The coin chooses   ←  or  →	硬币决定方向   ←  或  →
+Мотор крутит входное колесо. Число в центре показывает зубья. Настрой обороты выхода. Сравни, сколько зубьев проходит за минуту у каждого колеса.	The motor turns the input gear. The number at the center is its tooth count. Set the output speed. Compare how many teeth pass each minute on both gears.	电机带动输入齿轮。中心数字表示齿数。调整输出转速，比较两轮每分钟经过的齿数。
+Отсчитай от мотора смены направления. Одна пара зубчатых колёс даёт одну смену. Вставки соединяют удалённые оси и меняют направление.	Count reversals from the motor. Each meshing pair reverses direction once. Idler gears link distant shafts and change the direction.	从电机开始数转向变化。每对啮合的齿轮让方向反转一次。惰轮可连接距离较远的轴，并改变转向。
+Подбери ремень и размеры шкивов. Числа на шкивах показывают диаметр в миллиметрах. Перекрёстный ремень меняет направление, прямой сохраняет.	Choose the belt and pulley sizes. Numbers on the pulleys are diameters in millimeters. A crossed belt reverses rotation. An open belt preserves it.	选择皮带和带轮大小。带轮上的数字表示直径，单位为毫米。交叉皮带反向传动，开口皮带同向传动。
+Собери два зацепления. Колёса Б и В сидят на одной оси и вращаются вместе. Сравни обороты этой оси с пределом, затем настрой последнюю пару.	Build two gear pairs. Gears B and C share a shaft and turn together. Check that shaft's speed against the limit, then adjust the last pair.	组装两对啮合齿轮。B 和 C 在同一根轴上同步转动。对照限值检查该轴转速，再调整最后一对齿轮。
+по часовой	clockwise	顺时针
+против часовой	counterclockwise	逆时针
+об/мин	rpm	转/分
+·   выход	·   output	·   输出
+· вставок ≥	· idlers ≥	· 惰轮 ≥
+· на оси БВ до	· shaft BC max	· 轴 BC 上限
+В месте контакта проходит поровну зубьев обоих колёс. Если у выходного колеса зубьев вдвое больше, оно делает вдвое меньше оборотов.	The same number of teeth pass the contact point on both gears. An output gear with twice as many teeth turns half as fast.	两齿轮经过啮合点的齿数相同。若输出轮齿数为两倍，转速就减半。
+Обороты выхода = обороты входа × зубья А / зубья Б	Output rpm = input rpm × teeth A / teeth B	输出转速 = 输入转速 × A 齿数 / B 齿数
+Вход подаёт	The input moves	输入轮每分钟经过
+зубьев за минуту. Делим на	teeth per minute. Divide by	个齿。除以
+зубьев второго колеса и получаем около	teeth on the driven gear to get about	个从动轮齿，得到约
+Выход Б	Output B	输出 B
+зуб.	teeth	齿
+Вход А	Input A	输入 A
+Соседние колёса вращаются в разные стороны. Вставка меняет направление выхода на обратное. Она передаёт столько же зубьев в минуту, сколько принимает.	Adjacent gears turn in opposite directions. An idler reverses the output. It passes on as many teeth per minute as it receives.	相邻齿轮反向转动。增加一个惰轮会使输出反向。惰轮每分钟传出的齿数等于接收的齿数。
+Чётное число зацеплений сохраняет направление	An even number of meshes keeps the direction	啮合次数为偶数时转向不变
+Зацеплений	Meshes	啮合次数
+. Выход крутится	. Output turns	。输出轮
+стрелки. Обороты зависят от крайних колёс. Получаем	. Only the end gears set the speed. We get	旋转。转速取决于两端齿轮。可得
+Вставки	Idlers	惰轮
+Ремень идёт без скольжения. За оборот большого шкива проходит больше ремня. Крест меняет направление вращения, отношение скоростей задают диаметры.	The belt does not slip. A larger pulley moves more belt per turn. Crossing reverses rotation, while diameters set the speed ratio.	皮带没有打滑。大带轮每转一圈带动更长的皮带。交叉会改变转向，直径决定传动比。
+Обороты выхода = обороты входа × D входа / D выхода	Output rpm = input rpm × input D / output D	输出转速 = 输入转速 × 输入直径 / 输出直径
+Диаметры	Diameters	直径
+и	and	和
+мм. На выходе	mm. Output	毫米。输出
+. При смене укладки ремня число оборотов сохраняется.	. Changing the belt layout keeps the same speed.	。更换皮带布置不会改变转速大小。
+Ремень	Belt	皮带
+Крестом	Crossed	交叉
+Прямой	Open	开口
+мм	mm	毫米
+Б и В закреплены на одном валу. Медленнее вращение — больше крутящий момент при той же мощности. На входе 1 Н·м. Трение и потери не учитываем.	B and C share a shaft. At equal power, slower rotation means more torque. Input torque is 1 N·m. Ignore friction and losses.	B 与 C 共轴。功率相同时，转速越慢，转矩越大。输入转矩为 1 N·m。忽略摩擦与损耗。
+Обороты Г = обороты А × (А / Б) × (В / Г)	D rpm = A rpm × (A / B) × (C / D)	D 转速 = A 转速 × (A / B) × (C / D)
+На оси БВ	On shaft BC	轴 BC 转速为
+. Выход даёт	. Output speed	。输出转速
+. Момент растёт в обратной пропорции. На выходе	. Torque scales inversely. Output torque	。转矩与转速成反比。输出转矩
+Н·м.	N·m.	N·m。
+·   ось БВ	·   shaft BC	·   轴 BC
+Б	B	B
+Г	D	D
+Мотор	Motor	电机
+·   Момент 1 Н·м  →	·   Torque 1 N·m  →	·   转矩 1 N·m  →
+Н·м	N·m	N·m
+Поставь больше вставок, чтобы дотянуться до выхода.	Add idlers to reach the output.	增加惰轮以连接到输出轮。
+Измени число вставок на одну для смены направления.	Add or remove one idler to reverse direction.	增减一个惰轮即可改变转向。
+Смени укладку ремня для обратного вращения.	Change the belt layout to reverse direction.	更换皮带布置以改变转向。
+Увеличь Б, чтобы замедлить средний вал.	Enlarge B to slow the middle shaft.	增大 B 轮，降低中间轴转速。
+Раздели цель на обороты оси БВ. Подбери отношение В / Г.	Divide the target by shaft BC speed. Match the C / D ratio.	目标转速除以轴 BC 转速。调整 C / D 齿数比。
+Меньше диаметр выхода — быстрее его вращение.	A smaller output pulley turns faster.	输出带轮直径越小，转得越快。
+Меньше зубьев на выходе — быстрее вращение.	Fewer output teeth mean faster rotation.	输出轮齿越少，转得越快。
+Вход ·	Input ·	输入 ·
+Выход ·	Output ·	输出 ·
+Прямой ремень	Open belt	开口皮带
+Вставок	Idlers	惰轮数
+Число зубьев	Teeth	齿数
+Момент	Torque	转矩
+1 Н·м	1 N·m	1 N·m
+Один вал ·	Same shaft ·	同一轴 ·
+Установи гири слева. Смотри, куда тянет балку. Если она наклонилась вправо, слева не хватает массы. Учитывай запас крупных гирь.	Put weights on the left. Watch the beam. If it tilts right, the left side needs more mass. You have a limited supply of large weights.	在左侧放砝码。观察横梁，若向右倾斜，左边还需增加质量。注意大砝码数量有限。
+Передвигай грузы по делениям. Плечо измеряй от оси башни. Размах равен расстоянию между подвесами. Совмести равновесие с нужным размахом.	Slide the loads along the marks. Measure each arm from the tower axis. Span is the distance between hangers. Balance the crane at the required span.	沿刻度移动重物。从塔轴量起力臂。跨度是两个吊点间的距离。按指定跨度保持起重机平衡。
+Укажи, сколько троса выбрать. Если тяги мало, добавь несущие ветви. Каждая должна укоротиться на высоту подъёма. Сверь длину с запасом.	Choose how much rope to pull. If the force is too low, add supporting strands. Each shortens by the lift height. Check how much rope you have.	设置拉绳长度。若拉力不足，增加承重绳段。每段都要缩短一个提升高度。别超过可用绳长。
+Выбери тягу лебёдки и число ветвей. Мотор стоит по монете за каждый Н·м крутящего момента, каждая ветвь по 4 монеты. Отмерь трос для подъёма.	Set winch pull and strand count. The motor costs one coin per N·m of torque. Each strand costs four coins. Measure enough rope for the lift.	选择绞车拉力和绳段数。电机每 N·m 转矩花 1 枚金币，每段绳花 4 枚。算出提升所需绳长。
+Уравновесь ящик массой	Balance a crate of	平衡箱子，质量为
+· крупных гирь ≤	· large weights ≤	· 大砝码 ≤
+кг   ·   справа	kg   ·   right	千克   ·   右侧
+Крупных гирь мало на складе. Замени часть мелкими.	Large weights are scarce. Use smaller ones too.	大砝码不够，用小砝码替换一部分。
+Левая чаша ниже. Сними часть гирь.	The left pan is lower. Remove some weights.	左盘较低。取下一些砝码。
+Раздели недостающую массу на массу одной гири.	Divide the missing mass by the mass of one weight.	所缺质量除以单个砝码的质量。
+Обе чаши висят на одном расстоянии от оси. Чтобы балка легла ровно, на чашах нужны равные массы. Сами чаши одинаковы.	The pans hang equally far from the pivot. They are identical, so equal masses keep the beam level.	两个托盘到支点距离相同，托盘也相同，所以两边所放物体质量相等时横梁水平。
+Масса гирь = масса ящика	Mass of weights = crate mass	砝码总质量 = 箱子质量
+кг.	kg.	千克。
+Обе стороны уравновешены. При равных плечах достаточно сравнить массы на чашах.	Both sides balance. With equal arms, just compare the masses in the pans.	两边已平衡。力臂相等时，只需比较盘中物体的质量。
+Разница	Difference	相差
+кг. Более тяжёлая чаша тянет свою сторону балки вниз до самого упора.	kg. The heavier pan pulls its end of the beam all the way down.	千克。较重的一盘将横梁这一端拉到最低处。
+Гири по	Weights of	砝码
+Уравновесь стрелу крана	Balance the crane boom	使起重臂平衡
+· размах	· span	· 跨度
+Моменты	Torques	力矩
+Н·м   ·   размах	N·m   ·   span	N·m   ·   跨度
+Сумма плеч должна равняться размаху. Сдвинь подвесы.	The two arms must add up to the span. Move the hangers.	两侧力臂之和应等于跨度。移动吊点。
+Более тяжёлый груз придвинь ближе к оси башни.	Move the heavier load closer to the tower axis.	把较重的物体移近塔轴。
+Плечо показывает, как далеко груз висит от оси на ровной стреле. Чтобы уравновесить лёгким грузом тяжёлый, увеличь плечо лёгкого.	The lever arm is the load's distance from the axis on a level boom. Give a lighter load a longer arm to balance a heavier load.	起重臂水平时，力臂是重物到轴的距离。要用轻物平衡重物，就增大轻物的力臂。
+Момент при горизонтальной стреле = вес × плечо	Torque on a level boom = weight × lever arm	起重臂水平时力矩 = 重力 × 力臂
+Н·м. Справа	N·m. On the right	N·m。右侧为
+Н·м. Принимаем вес груза в 1 кг за 10 Н. Стрелу считаем невесомой.	N·m. We use 10 N per kg and a weightless boom.	N·m。取每千克重 10 N，忽略起重臂自重。
+Противовес	Counterweight	配重
+Подними	Lift	提升
+кг на	kg by	千克，高度
+Высота	Height	高度
+м   ·   нужно	m   ·   need	米   ·   需要
+Выбрать трос	Pull rope	拉绳长度
+· запас	· available	· 可用
+·   тяга до	·   max pull	·   最大拉力
+Каждая опорная ветвь троса несёт одинаковую долю веса. Вчетверо меньше сила тяги — вчетверо длиннее путь конца троса. Трения нет.	Each supporting strand takes an equal share of the weight. A quarter of the force means pulling four times as far. We ignore friction.	每段承重绳平均分担重力。拉力减至四分之一，就要拉四倍距离。忽略摩擦。
+Тяга = вес / число ветвей · путь = высота × ветви	Pull = weight / strands · rope = height × strands	拉力 = 重力 / 绳段数 · 绳长 = 高度 × 绳段数
+Считаем вес груза в 1 кг равным 10 Н. Нужна тяга	We use 10 N per kg. Required pull	每千克重 10 N。所需拉力为
+Н. Без трения для подъёма на	N. Without friction, for a lift of	N。忽略摩擦，提升
+м выбери	m, pull	米需拉动
+м троса.	m of rope.	米绳子。
+· бюджет	· budget	· 预算
+монет	coins	枚金币
+·   цена	·   cost	·   费用
+Барабан радиусом 0,1 м даёт 10 Н тяги на каждый Н·м момента. Больше ветвей позволяет взять слабый мотор. За каждую ветвь платим 4 монеты.	A drum of radius 0.1 m gives 10 N of pull per N·m of torque. More strands allow a smaller motor. Each strand costs four coins.	半径 0.1 米的卷筒每 N·m 转矩产生 10 N 拉力。增加绳段可用较小电机。每段绳花 4 枚金币。
+Вес ≤ момент / радиус × число ветвей	Weight ≤ torque / radius × strands	重力 ≤ 转矩 / 半径 × 绳段数
+Без трения лебёдка поднимет груз весом до	With no friction, the winch lifts up to	忽略摩擦，绞车最多能提升
+Н. Масса 1 кг даёт 10 Н. Цена	N. A mass of 1 kg weighs 10 N. Cost	N。每千克重 10 N。费用
+монет.	coins.	枚金币。
+Увеличь число ветвей, чтобы хватило тяги.	Add supporting strands to get enough lift.	增加承重绳段以获得足够拉力。
+Усиль мотор или добавь ветви для подъёма.	Use a stronger motor or add strands.	增大电机转矩或添加绳段。
+Сократи число ветвей, чтобы хватило троса на подъём.	Use fewer strands so the rope reaches.	减少绳段数，使绳长足够提升。
+Сравни цену мотора и ветвей. Ищи дешёвую пару.	Compare motor and rope costs. Find a cheaper combination.	比较电机和绳段费用，找出更便宜的组合。
+Умножь высоту подъёма на число несущих ветвей.	Multiply lift height by the number of supporting strands.	提升高度乘以承重绳段数。
+Перевес слева	Left heavier	左侧较重
+Перевес справа	Right heavier	右侧较重
+Тяга на тросе	Rope tension	绳上拉力
+Тяга лебёдки	Winch pull	绞车拉力
+Тяги мало	Too little pull	拉力不足
+Несущие ветви	Supporting strands	承重绳段
+Цена в монетах	Cost in coins	金币费用
+Алый	Red	红色
+Розовый	Pink	粉色
+Белый	White	白色
+Рассмотри буквы у каждого цветка и выбери окраску. Если А сильнее, одной большой буквы хватает для алого цвета. При смешении Aa даёт розовый.	Read each flower's letters and choose its color. When A is dominant, one capital A gives red. With incomplete dominance, Aa gives pink.	观察每朵花的字母并选择花色。A 完全显性时，一个大写 A 就是红色。不完全显性时，Aa 为粉色。
+Стрелками ходи по решётке. Возьми букву слева и сверху, поставь их пару в клетку. Большую букву пиши первой. Заполни все четыре клетки и проверь ответ.	Use arrows to move through the grid. Pair the letters on the left and above, capital first. Fill all four cells and check.	用方向键在方格中移动。将左侧和上方的字母配对，大写在前。填满四格并检查。
+Восстанови пары букв у двух цветов по окраске и таблице потомков. Если есть подсказка про букву, учти её. Укажи число клеток нужного типа из четырёх.	Infer both flowers' letter pairs from their colors and the offspring table. Use any letter clue. Give the number of matching cells out of four.	根据花色和子代表格推断两朵花的字母组合。若有字母提示，也要考虑。指出四格中符合条件的格数。
+Меняй буквы двух цветов. A даёт алый цвет, B даёт крапинки. Соедини каждую клетку первой решётки с каждой клеткой второй. Добейся цели во всех четырёх строках.	Change both flowers' letters. A gives red, B gives spots. Pair each cell of the first grid with each cell of the second. Match all four rows.	调整两朵花的字母。A 表示红色，B 表示斑点。第一张方格的每格与第二张的每格配对。四行都要满足目标。
+Раскрась букет   •	Color the bouquet   •	给花束上色   •
+Смешение   •   AA алый    Aa розовый    aa белый	Blended   •   AA red    Aa pink    aa white	不完全显性   •   AA 红    Aa 粉    aa 白
+А сильнее   •   AA и Aa алые    aa белый	A dominant   •   AA and Aa red    aa white	A 完全显性   •   AA 和 Aa 红    aa 白
+В бумажном саду два аллеля записаны буквами. Их пара называется генотипом, видимый цвет — признаком. Правило для смешанной пары зависит от сорта.	In this garden, letters stand for two alleles. The pair is the genotype. Color is a visible trait. The rule for a mixed pair depends on the variety.	花园中用字母表示两个等位基因。它们的组合叫基因型，看到的花色是性状。杂合时的花色取决于品种。
+AA → алый     Aa → розовый     aa → белый	AA → red     Aa → pink     aa → white	AA → 红     Aa → 粉     aa → 白
+Есть A → алый     только aa → белый	Any A → red     only aa → white	含 A → 红     只有 aa → 白
+Смешанную пару закрась розовым. Проверь все три цветка.	Use pink for a mixed pair. Check all three flowers.	杂合时涂粉色。检查三朵花。
+Для алого хватает одной большой A. Проверь все цветки.	One capital A gives red. Check all the flowers.	一个大写 A 就是红色。检查所有花朵。
+У выбранного цветка	Selected flower	所选花朵
+. Больших букв	. Capitals	。大写字母数
+. Правило сорта даёт цвет «	. This variety gives “	。根据品种规则，花色为“
+». В нашем саду цвет зависит только от этой пары.	”. Here only this pair determines color.	”。花园中只用这一对字母决定花色。
+Цветок	Flower	花朵
+Красить	Paint	上色
+Заполни решётку Пеннета	Fill the Punnett square	填写庞氏方格
+слева   ×	on left   ×	左侧   ×
+сверху      •      Заполнено	on top      •      Filled	上方      •      已填
+из 4	of 4	/ 4
+Каждая сторона даёт одну из своих двух букв с равными шансами. Решётка соединяет буквы попарно. Даже одинаковые буквы занимают отдельные строки или столбцы.	Each parent contributes either letter with equal probability. The grid pairs them up. Even identical letters get separate rows or columns.	双亲各自等概率地提供一个字母。方格将字母两两配对。即使字母相同，也各占一行或一列。
+Доля типа = число его клеток ÷ 4	Fraction = matching cells ÷ 4	比例 = 符合条件的格数 ÷ 4
+Сложи буквы слева и сверху в каждой клетке. Aa = aA.	Combine the left and top letters in each cell. Aa = aA.	每格组合左侧和上方的字母。Aa = aA。
+У этой пары клеток Aa получается	This pair gives Aa in	这对亲本产生的 Aa 格数为
+из 4. Это	of 4 cells. That's	/ 4，即
+% всех вариантов. Четыре клетки показывают шансы. Маленькие букеты по составу бывают разными.	% of the possibilities. Four cells show probabilities. Small bouquets can vary.	% 的可能组合。四格表示概率，少量花朵的实际比例可能不同。
+Стрелки • клетка    A или R1 • пара    L1 • назад	Arrows • cell    A or R1 • pair    L1 • back	方向键 • 选格    A 或 R1 • 配对    L1 • 返回
+Найди родителей и долю	Find the parents and fraction of	找出亲本及以下类型的比例
+в решётке	in the grid	在方格中
+Запись сада    •	Garden log    •	花园记录    •
+У алого цветка возможны пары AA и Aa. У белого только aa. Сверяем все четыре клетки решётки с записью сада. Запись показывает все равновероятные варианты.	Red flowers can be AA or Aa. White flowers must be aa. Compare all four cells with the garden log. It lists every equally likely outcome.	红花可以是 AA 或 Aa，白花只能是 aa。将四格与花园记录对比。记录列出了全部等可能结果。
+Клетка aa возможна, если оба могут дать a	aa is possible if both can pass on a	双亲都能提供 a 时才可能出现 aa
+Сосчитай нужные клетки в решётке и укажи долю.	Count the matching cells and set the fraction.	数出符合条件的格子，填入比例。
+Сверь оба цвета, подсказку и числа AA, Aa, aa с записью.	Check both colors, the clue and the counts of AA, Aa and aa.	核对两种花色、提示以及 AA、Aa、aa 的数量。
+Для пары	For parents	亲本
+получается	we get	得到
+. При совпадении с записью проверь цвета и подсказку о букве в паре.	. If this matches the log, check the colors and the letter clue.	。若与记录吻合，再检查花色和字母提示。
+Родитель 1	Parent 1	亲本 1
+Родитель 2	Parent 2	亲本 2
+Собери 16 сочетаний   •   Клумба	Make 16 combinations   •   Bed	组成 16 种组合   •   花坛
+×     Родитель 2	×     Parent 2	×     亲本 2
+Окраска и крапинки выбираются независимо. Одной A достаточно для алого цвета, одной B для крапинок. Каждая из четырёх клеток цвета сочетается с четырьмя клетками узора.	Color and spots are independent. One A gives red, one B gives spots. Each of the four color cells combines with all four pattern cells.	花色和斑点独立遗传。一个 A 就能呈红色，一个 B 就能有斑点。四个花色格分别与四个花纹格配对。
+P(алый и в крапинку) = P(алый) × P(крапинки)	P(red and spotted) = P(red) × P(spotted)	P(红色且有斑点) = P(红色) × P(斑点)
+Алых клеток	Red cells	红色格
+из 4, с крапинками	of 4, spotted	/ 4，斑点格
+из 4. Вместе	of 4. Both	/ 4。两者兼有
+из 16. Такое умножение работает при независимом выборе признаков.	of 16. Multiply this way for independent traits.	/ 16。性状独立时才能这样相乘。
+Сложи две алые цели и раздели на 4. Так же найди узор.	Add the two red targets and divide by 4. Repeat for spots.	两个红色目标数相加后除以 4。斑点也同样计算。
+Цвет 1	Color 1	花色 1
+Цвет 2	Color 2	花色 2
+Узор 1	Pattern 1	花纹 1
+Узор 2	Pattern 2	花纹 2
+Выбранная клетка	Selected cell	所选格
+Сверху	Above	上方
+Варианты ответа	Choices	选项
+Любая A даёт алый цвет	Any A gives red	含 A 就是红色
+Родитель	Parent	亲本
+Есть буква a	Has an a	含有 a
+Пара	Pair	配对
+Твоя решётка	Your grid	你的方格
+Алые	Red	红花
+Крапинки	Spots	斑点
+Сад	Garden	花园
+Чистые	Plain	纯色
+В точку	Spotted	有斑点
+ч	h	小时
+мин	min	min
+Справа	Right	右侧
+Дверь	Door	门
+Слои	Layers	层数
+Крышка	Lid	盖子
+Стены	Walls	墙壁
+Окна	Windows	窗户
+Крыша	Roof	屋顶
+Тень	Shade	遮阳
+Приток	Airflow	进风
+Холод	Cooling	制冷
+Ночью	At night	夜间
+Днём	By day	白天
+открыта	open	开
+закрыта	closed	关
+есть	yes	有
+нет	no	无
+кВт	kW	kW
+Меняй упаковку кружки. Линия показывает температуру чая или долю оставшегося льда. Стрелками выбери строку и сдвинь бегунок. A листает время.	Change the cup's insulation. The line shows tea temperature or the fraction of ice left. Choose a row and move the slider with the arrows. A advances time.	改变杯子的保温层。曲线显示茶温或剩余冰量比例。用方向键选行并调节滑块。按 A 切换时间。
+Дом остывает сам. Слой на стенах или окнах стоит 2 монеты, на крыше 1. Утепли дом в пределах сметы. A показывает каждый час на графике.	The house cools on its own. A wall or window layer costs 2 coins, a roof layer costs 1. Insulate within budget. Press A to inspect each hour on the graph.	房屋自然降温。墙壁或窗户每层保温花 2 枚金币，屋顶每层 1 枚。控制预算做好保温。按 A 逐小时查看曲线。
+Шторы убирают и свет, и тепло. Приток меняет воздух в комнате, охладитель отводит тепло. Подбери режим на весь срок. A листает часы.	Curtains block light and heat. Ventilation swaps room air. Cooling removes heat. Pick settings for the whole period. Press A to step through the hours.	窗帘挡住光和热。通风更换室内空气，制冷带走热量。为整个时段选择设置。按 A 切换小时。
+Две смены одной длины. Удержи температуру в зелёной полосе и уложись в запас энергии. A листает часы. В опытах 6–10 настрой обе печи и дверь на весь срок.	Two periods of equal length. Keep the temperature in the green band within your energy budget. A steps through hours. In experiments 6–10, set both heaters and the door for the entire run.	两个时段等长。在能量预算内保持温度处于绿色区域。按 A 逐小时查看。实验 6–10 中，两台暖炉和门的设置全程有效。
+↑↓ строка   ←→ настройка   A или L1 R1 время	↑↓ row   ←→ adjust   A or L1 R1 time	↑↓ 选行   ←→ 调整   A 或 L1 R1 时间
+Час	Hour	小时
+Печи и дверь действуют с начала опыта. Сравни линии.	Heaters and door settings apply from the start. Compare the lines.	暖炉和门从实验开始就生效。比较曲线。
+За	Over	经过
+печи дали	the heaters supplied	暖炉共提供
+кВт·ч    Разница	kWh    Difference	kWh    温差
+Оставь одну печь. Открой дверь и сравни линии.	Keep one heater on. Open the door and compare the curves.	只开一台暖炉。打开门，比较曲线。
+Через открытую дверь тепло переходит из тёплой комнаты в холодную. Чем ближе температуры, тем слабее поток. Обе комнаты ещё отдают тепло на улицу.	Heat flows through the open door from the warmer to the cooler room. As temperatures approach one another, flow drops. Both rooms also lose heat outdoors.	门打开时，热量从较暖的房间流向较冷的房间。温差越小，热流越弱。两个房间还会向室外散热。
+Поток в кВт = коэффициент × разница в °C	Heat flow in kW = coefficient × difference in °C	热流功率 kW = 系数 × 温差 °C
+кВт. Сколько тепла ушло из одной комнаты, столько пришло в другую. В каждой 1 кВт·ч тепла даёт 1 °C. Перегородка изолирована.	kW. Heat lost by one room enters the other. In each, 1 kWh of heat gives 1 °C. The partition is insulated.	kW。一个房间流出的热量等于另一个房间得到的热量。每个房间吸收 1 kWh 会升温 1 °C。隔墙绝热。
+Через	After	经过
+оставь льда	keep this much ice	剩余冰量
+остуди чай до	cool the tea to	将茶冷却至
+Лёд	Ice	冰
+через	after	经过
+Укутай кружку плотнее или увеличь порцию.	Wrap the cup more tightly or increase the portion.	包紧杯子或增加分量。
+Убери утепление или уменьши порцию.	Remove insulation or reduce the portion.	减少保温层或分量。
+Лёд при 0 °C забирает тепло из комнаты. Пока он тает, энергия уходит на плавление. Крышка и обёртка замедляют приток тепла.	Ice at 0 °C absorbs heat from the room. While it melts, energy goes into melting it. A lid and wrapping slow the heat transfer.	0 °C 的冰从室内吸热。融化时，能量用于熔化。杯盖与保温层能减缓热量传入。
+Теплота плавления ≈ 334 Дж × масса в граммах	Heat to melt ≈ 334 J × mass in grams	熔化所需热量 ≈ 334 J × 克数
+Растаяло около	About	约融化了
+г. Это	g melted. That's	克。相当于
+кДж. Считаем до исчезновения льда при постоянной температуре комнаты.	kJ. We stop when all ice has melted and keep room temperature constant.	kJ。计算到冰完全融化为止，室温保持恒定。
+Чай отдаёт тепло воздуху. Чем горячее чай по сравнению с комнатой, тем быстрее он остывает. Толстая обёртка уменьшает потери.	Tea loses heat to the air. The hotter the tea relative to the room, the faster it cools. Thick wrapping reduces heat loss.	茶向空气散热。茶温比室温高得越多，降温越快。厚保温层能减少散热。
+Остывание за 5 мин ≈ доля × (чай − воздух)	Cooling in 5 min ≈ fraction × (tea − air)	5 分钟降温 ≈ 比例 × (茶温 − 气温)
+Первый шаг даёт	The first step gives	第一步得到
+°C. Берём одинаковую температуру во всей кружке и постоянную долю потерь.	°C. We assume uniform tea temperature and a constant loss fraction.	°C。假设整杯茶温度均匀，散热比例恒定。
+сохрани ≥	keep ≥	保持 ≥
+при смете ≤	at cost ≤	费用 ≤
+Снаружи	Outside	室外
+Дом	House	房屋
+Сними дорогой слой там, где он мало помогает.	Remove a costly layer where it helps least.	去掉效果较小的昂贵保温层。
+Сначала утепли стены. Проверь и крышу за 1 монету.	Insulate the walls first. Try the roof for 1 coin too.	先给墙壁保温。再试试只花 1 枚金币的屋顶。
+Тепло уходит сразу через стены, окна и крышу. Первый слой вдвое уменьшает потери своей части дома. Каждый новый слой даёт всё меньшую прибавку.	Walls, windows and roof lose heat at once. The first layer halves the loss through that part. Each extra layer saves a little less.	墙壁、窗户和屋顶同时散热。第一层将该处散热减半。之后每增加一层，节省的热量都更少。
+Потери за час = доля × (дом − улица)	Hourly loss = fraction × (house − outside)	每小时降温 = 比例 × (室温 − 室外温度)
+За первый час уйдёт	In the first hour the house loses	第一小时损失温差的
+% разницы, около	% of the difference, about	%，约
+°C. В модели весь дом одной температуры. Печь выключена, ветра нет.	°C. The whole house has one temperature in this model. The heater is off and there is no wind.	°C。模型中房屋各处温度相同，暖炉关闭且无风。
+± 0,6 °C   Свет ≥	± 0.6 °C   Light ≥	± 0.6 °C   光照 ≥
+%   Холод ≤	%   Cooling ≤	%   制冷 ≤
+%    Солнце даёт	%    Sun adds	%    阳光提供
+Если на улице теплее, приток может нагреть дом.	If it's warmer outside, incoming air can heat the house.	室外更热时，进风会让房屋升温。
+Открой шторы для света. Сверься с температурой улицы.	Open curtains for light. Check the outdoor temperature.	拉开窗帘采光。查看室外温度。
+Уменьши холод и попробуй подобрать тень.	Use less cooling and try adjusting the shade.	减小制冷，试着调节遮阳。
+Впусти больше солнца или ослабь охлаждение.	Let in more sun or reduce cooling.	让更多阳光进入，或减小制冷。
+Солнце греет через окно. Штора спасает от жары, но в комнате темнеет. Свежий воздух уносит тепло только тогда, когда снаружи прохладнее.	Sunlight heats the room through the window. A curtain blocks heat but darkens the room. Fresh air only cools the room when it's cooler outside.	阳光透过窗户加热房间。窗帘能隔热，也使房间变暗。只有室外较凉时，通风才会降温。
+Тепло за час = солнце + обмен с улицей − холод	Hourly heat = sun + outdoor exchange − cooling	每小时热量 = 日照 + 室外换热 − 制冷
+За первый час дом получит	In the first hour the house gains	第一小时房屋获得
+кВт·ч. В модели 1 кВт·ч меняет температуру дома на 1 °C.	kWh. Here, 1 kWh changes the indoor temperature by 1 °C.	kWh。模型中每 1 kWh 使室温改变 1 °C。
+Держи 18–23 °C все	Hold 18–23 °C for	保持 18–23 °C，持续
+Энергия ≤	Energy ≤	能耗 ≤
+кВт·ч	kWh	kWh
+Расход	Usage	用量
+Сократи нагрев днём или ночью для экономии.	Use less heat by day or night to save energy.	减少白天或夜间供暖以节能。
+Подними мощность до первого провала под полосу.	Raise the power before the first dip below the band.	在首次跌出绿带前增大功率。
+Уменьши нагрев в часы выхода за верх полосы.	Lower the heat when the line rises above the band.	曲线超过绿带上缘时，减小供暖。
+Дом запасает тепло днём и отдаёт его ночью. В мороз разница температур больше, поэтому потери растут. Проверь температуру в конце каждого часа.	The house stores heat by day and releases it at night. Colder weather increases the temperature gap and heat loss. Check the end of every hour.	房屋白天储热，夜间放热。天气越冷，温差越大，散热越多。检查每小时结束时的温度。
+Энергия = мощность × время	Energy = power × time	能量 = 功率 × 时间
+За две смены (	Over two periods (	两个时段共 (
+кВт·ч. Дом теряет	kWh. Each hour the house loses	kWh。房屋每小时损失室内外温差的
+% разницы с улицей в час. Вся энергия печи идёт в тепло.	% of the difference from outdoors. All heater energy becomes heat.	%。暖炉所耗能量全部转化为热量。
+Улица	Outdoors	室外
+Дверь закрыта	Door closed	门已关闭
+Поток ≈ 0 кВт	Flow ≈ 0 kW	热流 ≈ 0 kW
+Вправо	Right	向右
+Влево	Left	向左
+Две комнаты	Two rooms	两个房间
+Отопление	Heating	供暖
+Окно и воздух	Window and air	窗户与空气
+Слои за монеты	Buy insulation	购买保温层
+Лёд при 0 °C	Ice at 0 °C	0 °C 的冰
+1 шаг = 5 мин	1 step = 5 min	每步 5 分钟
+Стена 2 · окно 2	Wall 2 · window 2	墙 2 · 窗 2
+Смена	Period	时段
+Крыша 1	Roof 1	屋顶 1
+На свету	In sunlight	光照下
+Ночь с	Night from	夜间开始于
+День  /  ночь	Day  /  night	白天  /  夜间
+Потери	Losses	损失
+% в час	% per hour	% 每小时
+Порция 200 г	200 g portion	每份 200 克
+Без охладителя	No cooler	无制冷
+Остаток льда	Ice remaining	剩余冰量
+В доме	Indoors	室内
+Ночь →	Night →	夜间 →
+Посев	Seeding	播种
+Полив	Watering	灌溉
+Овцы	Sheep	羊
+Волки	Wolves	狼
+Плотины	Dams	水坝
+ед.	units	单位
+Начни с 60 единиц воды. Посев добавляет 5 пунктов травы за 6 единиц воды. Задай ежегодный полив. Голубая линия показывает воду, зелёная — траву. A листает годы.	Start with 60 water units. Seeding adds 5 grass points for 6 water units. Set annual watering. Blue shows water, green shows grass. A steps through years.	初始水量 60 单位。播种消耗 6 单位水，增加 5 点草量。设置每年灌溉量。蓝线表示水，绿线表示草。按 A 切换年份。
+Выбери начальное стадо и полив. Сохрани нужную долю травы в конце каждого года. Овец считаем в конце срока. A показывает отдельный год на графике.	Set the starting flock and watering. Keep enough grass at the end of every year. Sheep count at the end of the run. A shows a year on the graph.	设置初始羊群和灌溉量。每年年末保持足够的草量。最后统计羊数。按 A 查看图中某一年。
+Сколько волков и овец выпустить? Каждый год после зимы проверяем минимум овец. Траву и волков оцениваем в конце срока. Красная линия показывает волков в масштабе × 10.	How many wolves and sheep will you release? Each winter we check the sheep count. Grass and wolves are scored at the end. The red line shows wolves × 10.	放养多少狼和羊？每年冬后检查羊数是否达标。最后评估草量和狼数。红线表示狼数乘以 10。
+Сохрани три показателя каждый год целого века. Плотины запасают воду и занимают часть луга. A листает по году, L1 и R1 по десять лет. На графике волки × 10.	Keep all three measures above their limits every year for a century. Dams store water but take up meadow space. A steps one year, L1 and R1 ten years. Wolves are shown × 10.	连续一百年让三项指标每年都达标。水坝储水，也会占用草地。按 A 逐年查看，L1 和 R1 跳十年。图中狼数乘以 10。
+↑↓ строка   ←→ план   A год   L1 R1 по 10 лет	↑↓ row   ←→ plan   A year   L1 R1 decade	↑↓ 选行   ←→ 方案   A 逐年   L1 R1 十年
+↑↓ строка   ←→ план   A год   L1 R1 годы	↑↓ row   ←→ plan   A year   L1 R1 years	↑↓ 选行   ←→ 方案   A 逐年   L1 R1 年份
+К концу года №	By the end of year	年末目标 · 年份
+трава ≥	grass ≥	草量 ≥
+%   вода ≥	%   water ≥	%   水量 ≥
+В конце    Трава	Final    Grass	最终    草量
+Убавь полив, чтобы сберечь воду к концу срока.	Reduce watering to save water for the end.	减少灌溉，留水到最后。
+Добавь полив или посей траву, проверь остаток воды.	Water more or sow grass. Check the water left.	多浇水或播草种。查看剩余水量。
+Трава растёт быстрее во влажной земле. Лишняя вода испаряется, а когда луг полон, рост замедляется. В засуху приходит пятая часть обычных осадков.	Grass grows faster in moist soil. Excess water evaporates. Growth slows as the meadow fills. Drought brings only a fifth of the usual rain.	土壤湿润时草长得更快。多余的水会蒸发，草地长满时生长减慢。干旱时降水量只有平时的五分之一。
+Запас = (вода + приток − полив) × 0,85	Reserve = (water + inflow − watering) × 0.85	储水量 = (水量 + 流入量 − 灌溉量) × 0.85
+В первый год (	In year one (	第一年 (
+ед. Бак вмещает 100. Испаряется 15% остатка. Приток задан, погода повторяется.	units. The tank holds 100. Of the water left, 15% evaporates. Inflow is fixed and weather repeats.	单位。水箱容量为 100。余水蒸发 15%。流入量已给定，天气循环变化。
+Год	Year	年份
+Трава всегда ≥	Grass always ≥	草量始终 ≥
+%   В конце овец ≥	%   Final sheep ≥	%   最终羊数 ≥
+Минимум травы	Min grass	最低草量
+В конце овец	Final sheep	最终羊数
+Сократи стадо или усили полив в сухие годы.	Reduce the flock or water more in dry years.	缩小羊群，或在旱年增加灌溉。
+Добавь овец в начале или увеличь запас травы.	Start with more sheep or increase the grass supply.	增加初始羊数或草量。
+Овцы едят траву. На богатом лугу стадо растёт. При нехватке травы овцы голодают, и стадо уменьшается. Порой луг восстанавливается слишком поздно.	Sheep eat grass. A rich meadow helps the flock grow. When grass runs low the sheep go hungry and the flock shrinks. The grass can recover too late.	羊吃草。草多时羊群壮大，缺草时羊挨饿，羊群缩小。有时草地恢复得太晚。
+Трава через год = начало + рост − съеденная трава	Grass after a year = start + growth − grass eaten	年末草量 = 年初草量 + 生长量 − 被吃掉的草量
+В первый год	In year one	第一年
+% луга. Поголовье усреднено. В модели корм только на лугу, запасов сена нет.	% of the meadow. Flock size is an average. Sheep feed only on grass here. There is no hay reserve.	% 的草地。羊数取平均值。模型中羊只吃牧草，没有干草储备。
+Овец всегда ≥	Sheep always ≥	羊数始终 ≥
+В конце волков ≥	Final wolves ≥	最终狼数 ≥
+Трава ≥	Grass ≥	草量 ≥
+Овец минимум	Min sheep	最少羊数
+В конце волков	Final wolves	最终狼数
+Трава	Grass	草量
+Сократи стаю или добавь овец. Проверь запас травы.	Reduce the pack or add sheep. Check the grass supply.	减少狼数或增加羊数。检查草量。
+Дай лугу отрасти. Уменьши стадо или добавь волков.	Let the meadow recover. Keep fewer sheep or add wolves.	让草地恢复。减少羊数或增加狼数。
+Малой стае нужна добыча. Проверь и размер стаи.	A small pack needs prey. Check the pack size too.	小狼群需要猎物。也要检查狼群规模。
+Волки ловят овец и помогают лугу восстановиться. Слишком много хищников истощат стадо. Тогда самим волкам не хватит еды.	Wolves hunt sheep and help the grass recover. Too many predators deplete the flock, then run short of food themselves.	狼捕食羊，有助于草地恢复。捕食者太多会使羊群数量锐减，随后狼自己也会缺食。
+Прирост стаи = 0,23 × добыча − потери	Pack growth = 0.23 × prey caught − losses	狼群增长量 = 0.23 × 捕获量 − 损失量
+Первый год даёт волкам около	In year one, wolves catch about	第一年狼约捕获
+овец. Вклад в стаю 0,23 ×	sheep. The pack gains 0.23 ×	只羊。狼群增加 0.23 ×
+. Числа средние. Считаем вид исчезнувшим при числе меньше 1.	. Values are averages. Below 1, a species dies out in the model.	。数量为平均值。模型中数量低于 1 的物种视为灭绝。
+100 лет   Трава ≥	100 years   Grass ≥	100 年   草量 ≥
+%   Овцы ≥	%   Sheep ≥	%   羊数 ≥
+Волки ≥	Wolves ≥	狼数 ≥
+Минимумы    Трава	Minima    Grass	最低值    草量
+Сократи стаю и проверь корм на время долгой засухи.	Reduce the pack and check food during long droughts.	减少狼数，检查长期干旱时的食物储备。
+Если бак пустеет, добавь плотину или убавь полив.	If the tank runs dry, add a dam or water less.	水箱见底时，加一座水坝或减少灌溉。
+Снизь напор хищников. Проверь, не исчезнет ли луг.	Reduce the number of predators. Check the meadow survives.	减少捕食者数量。检查草地能否存活。
+Добавь воды лугу. Проследи за волками после засухи.	Give the meadow more water. Watch the wolves after a drought.	多给草地浇水。观察旱灾后的狼群。
+Плотина ловит сток и замедляет испарение, но затапливает часть луга. Засухи повторяются. Смотри на худший год каждого вида за весь век.	A dam collects runoff and slows evaporation but floods some grassland. Droughts recur. Check the worst year for each species over the century.	水坝收集径流并减缓蒸发，但也会淹没部分草地。干旱反复出现。查看百年间各物种最糟糕的一年。
+Предел травы = 100% − 4% × число плотин	Grass limit = 100% − 4% × number of dams	草量上限 = 100% − 4% × 水坝数
+Предел луга 100 − 4 ×	Meadow limit is 100 − 4 ×	草量上限为 100 − 4 ×
+%. За год уходит	%. Each year,	%。每年损失
+% воды после полива. Виды с числом ниже 1 исчезают. Переселения и случайных бедствий нет.	% of water left after watering evaporates. Species below 1 die out. No migration or random disasters.	% 的灌溉后余水。数量低于 1 的物种灭绝。忽略迁徙和随机灾害。
+Засуха	Drought	干旱
+Обычный год	Normal year	正常年份
+До старта	Before start	开始前
+Трава %	Grass %	草量 %
+Волки ×10	Wolves ×10	狼数 ×10
+Сухие годы	Dry years	旱年
+Дождь	Rain	降雨
+Без засухи	No drought	无干旱
+Бак 60 ед.	Tank 60 units	储水 60 单位
+В год	Per year	每年
+В начале	At start	初始
+НЕ ИЛИ	NOR	或非
+НЕ A	NOT A	非 A
+НЕ B	NOT B	非 B
+A и ¬B	A AND ¬B	A 与 ¬B
+¬A и B	¬A AND B	¬A 与 B
+Свет только при двух единицах	Light only for two 1s	两个输入为 1 时才亮
+Сигнал от любой кнопки	Signal from either button	任一按键发出信号
+Ровно один датчик активен	Exactly one sensor active	恰好一个传感器激活
+Выключить лишь при двух единицах	Turn off only for two 1s	两个输入为 1 时才关
+Только если оба входа нулевые	Only when both inputs are 0	两个输入都为 0 时才开启
+Сигнал при равных входах	Signal when inputs match	输入相同时发出信号
+Инвертируй вход A, игнорируя B	Invert A and ignore B	A 取反，忽略 B
+Инвертируй вход B, игнорируя A	Invert B and ignore A	B 取反，忽略 A
+Вход A с запретом от B	A enabled unless B is on	B 禁止 A 通过
+Вход B с запретом от A	B enabled unless A is on	A 禁止 B 通过
+Свет · движение A или B, и темнота C	Light · motion A or B, and darkness C	照明 · A 或 B 感应到运动，且 C 表示天黑
+Замок · оба ключа или допуск C	Lock · both keys or override C	门锁 · 两把钥匙都在，或 C 授权
+Тревога · только один вход и охрана C	Alarm · exactly one input and armed C	报警 · 只有一个输入有效且 C 已布防
+Вал · кнопка A или B без стопа C	Shaft · A or B pressed, no stop C	转轴 · 按下 A 或 B，且未按停止键 C
+Светофор · оба датчика и таймер C	Traffic light · both sensors and timer C	信号灯 · 两个传感器和定时器 C 都有效
+Выход · любой из трёх датчиков	Output · any of three sensors	输出 · 三个传感器中任一个有效
+Запуск · равные A и B, ключ C	Start · A and B match, key C is on	启动 · A 与 B 相同，且钥匙 C 已打开
+Нечётное число активных входов	An odd number of active inputs	有效输入数为奇数
+Звонок · только A без B, либо C	Bell · A without B, or C	铃声 · 仅 A 有效而 B 无效，或 C 有效
+Дежурный свет · нет ни A, ни B, ни C	Night light · A, B and C all off	夜灯 · A、B、C 都关闭
+Полусумматор · A + B	Half adder · A + B	半加器 · A + B
+Полувычитатель · A − B	Half subtractor · A − B	半减器 · A − B
+Обратная разность · B − A	Reverse difference · B − A	反向求差 · B − A
+Сложи A и инверсию B	Add A and inverted B	A 加上 B 的反值
+Сложи две инверсии A и B	Add inverted A and inverted B	A 和 B 分别取反再相加
+Полный сумматор · A + B + C	Full adder · A + B + C	全加器 · A + B + C
+Вычитатель · A − B − C	Subtractor · A − B − C	减法器 · A − B − C
+Вычитатель · B − A − C	Subtractor · B − A − C	减法器 · B − A − C
+Сложи A, инверсию B и C	Add A, inverted B and C	A、B 的反值和 C 相加
+Сложи инверсии A и B с C	Add inverted A, inverted B and C	A 的反值、B 的反值和 C 相加
+Память · запиши A, сохрани старший бит	Memory · write A, keep the high bit	存储 · 写入 A，保留高位
+Задержка · сохрани два последних A	Delay · keep the last two values of A	延迟 · 保存 A 的最近两个值
+Переключай младший бит по A	Toggle the low bit when A is 1	A 为 1 时翻转低位
+Счётчик · плюс один каждый такт	Counter · add one each tick	计数器 · 每拍加一
+Счётчик · минус один каждый такт	Counter · subtract one each tick	计数器 · 每拍减一
+Разрешение · считай вверх по A	Enable · count up when A is 1	使能 · A 为 1 时递增
+Разрешение · считай вниз по A	Enable · count down when A is 1	使能 · A 为 1 时递减
+Два бита · запиши A и его инверсию	Two bits · write A and its inverse	两位 · 写入 A 和其反值
+Регистр · задержи инверсию A	Register · delay inverted A	寄存器 · 延迟 A 的反值
+Делитель · чередуй младший и копируй его	Divider · toggle the low bit and copy it	分频器 · 翻转低位并复制它
+Хранить	Hold	保持
+Стрелки ↑↓ выбирают строку таблицы. Твой выход должен совпасть с целью для каждого входа. Выбери операцию по A или L1. Символ ¬ означает НЕ.	Use ↑↓ to select a row. Match the target output for every input. Press A or L1 to choose an operation. The symbol ¬ means NOT.	用 ↑↓ 选择表格行。每组输入的输出都要符合目标。按 A 或 L1 选择运算。符号 ¬ 表示非。
+Выбери блок по ←→. Сначала объедини A с B, затем результат с C. Имена A и B внутри блока означают его верхний и нижний входы.	Select a block with ←→. Combine A and B, then combine that result with C. Within a block, A and B mean its top and bottom inputs.	用 ←→ 选择模块。先组合 A 和 B，再将结果与 C 组合。模块内的 A 和 B 分别表示上、下输入。
+В паре цифр справа сумма или разность, слева перенос или заём. Верхние блоки считают младший бит, нижние дают перенос. C входит со второй ступени.	The right digit is the sum or difference. The left digit is carry or borrow. Upper blocks compute the low bit, lower ones the carry. C enters at stage two.	右边是和或差，左边是进位或借位。上方模块计算低位，下方模块计算进位。C 从第二级接入。
+Смотри восемь тактов сверху вниз. Q означает старый младший бит. D записывает значение, T при единице меняет бит на обратный. Оба обновляются одновременно.	Read eight ticks from top to bottom. Q is the previous low bit. D writes a value. T toggles its bit on 1. Both bits update together.	从上到下看八个时钟周期。Q 是原来的低位。D 写入数值，T 在输入为 1 时翻转。两位同时更新。
+Совпало	Matched	匹配
+·     Выход	·     Output	·     输出
+·     Цель	·     Target	·     目标
+Проверь	Check	检查
+такт	tick	时钟周期
+строку	row	行
+. Измени блок и сравни выходы.	. Change a block and compare outputs.	。修改模块并比较输出。
+Все выходы соответствуют цели.	All outputs match the target.	全部输出符合目标。
+Блок	Block	模块
+←→ блок    ↑↓ входы    A и L1 выбор операции	←→ block    ↑↓ inputs    A and L1 operation	←→ 模块    ↑↓ 输入    A 和 L1 选择运算
+Начало	Start	起点
+Q — младший бит	Q is the low bit	Q 为低位
+Такт	Tick	时钟周期
+. До фронта	. Before the edge	。时钟沿之前
+, вход A =	, input A =	，输入 A =
+. После фронта	. After the edge	。时钟沿之后
+. Два бита хранят числа от 0 до 3. Счёт идёт по кругу.	. Two bits store 0 to 3. The count wraps around.	。两位可存储 0 到 3 的数值，计数循环进行。
+И требует двух единиц, ИЛИ хотя бы одной. XOR отмечает разные биты, XNOR одинаковые. При выбранных входах блок даёт	AND needs two 1s, OR at least one. XOR marks different bits and XNOR equal bits. For these inputs the block gives	与门要求两个 1，或门至少一个 1。异或门判断两位不同，同或门判断两位相同。当前输入下模块输出
+Первый блок дал	The first block gave	第一个模块输出
+. Второй принял это значение сверху и	. The second took that value above and	。第二个模块的上方输入该值，下方输入
+снизу. Сравни итог	below. Compare the result	。比较结果
+с требуемым	with the target	与目标
+во всех восьми строках.	in all eight rows.	，检查全部八行。
+. Младший бит на выходе	. Low output bit	。输出低位
+, старший	, high bit	，高位
+. При вычитании старший бит показывает, понадобился ли заём.	. In subtraction the high bit tells you if a borrow was needed.	。做减法时，高位表示是否借位。
+Старший	High	高位
+Младший	Low	低位
+Перенос	Carry	进位
+Два каскада	Two stages	两级级联
+Проба входов	Test inputs	测试输入
+Светлый провод несёт единицу	A bright wire carries a 1	亮线表示 1
+Две ступени	Two stages	两级
+Два выхода	Two outputs	两个输出
+Старший бит — перенос или заём	High bit = carry or borrow	高位表示进位或借位
+·  такт	·  tick	·  时钟周期
+Ст.	Hi	高
+Мл.	Lo	低
+Было	Before	原值
+→     Стало	→     After	→     新值
+Такт   A	Tick   A	时钟   A
+Водород	Hydrogen	氢
+Кислород	Oxygen	氧
+Углерод	Carbon	碳
+Азот	Nitrogen	氮
+Углекислый газ	Carbon dioxide	二氧化碳
+Аммиак	Ammonia	氨
+Метан	Methane	甲烷
+Этен	Ethene	乙烯
+Этан	Ethane	乙烷
+Метанол	Methanol	甲醇
+Пропан	Propane	丙烷
+Этанол	Ethanol	乙醇
+Уксусная кислота	Acetic acid	乙酸
+Сосчитай шары каждой буквы в образце. Стрелками выбери элемент. A кладёт один жетон в лоток, L1 убирает. Индекс в формуле показывает, сколько нужно таких атомов.	Count the balls for each letter in the model. Select an element with the arrows. A adds a token to its tray, L1 removes one. A subscript tells you how many atoms you need.	数出模型中每种字母的小球。用方向键选择元素。按 A 添加一个筹码，按 L1 移除一个。化学式的下标表示所需原子数。
+Стрелки перебирают линии. A добавляет штрих, L1 убирает. Число на узле показывает занятые связи и цель через дробь. Добейся равенства на каждом узле.	Select a line with the arrows. A adds a stroke, L1 removes one. Each node shows current bonds over the target count. Match both numbers at every node.	用方向键选择连线。按 A 加一笔，按 L1 减一笔。节点上显示已有键数和目标键数。让每个节点的两个数相等。
+Подбери самые маленькие целые множители перед карточками. Их можно менять, маленькие числа внутри формул закреплены. Слева и справа должно быть поровну атомов каждой буквы.	Find the smallest whole-number coefficients for the cards. Keep the subscripts within formulas fixed. Each element needs the same number of atoms on both sides.	为卡片设置最小的整数系数。化学式内的下标固定。每种元素左右两侧的原子数都要相等。
+Собирай полные наборы по карточке. Найди максимум наборов, выбери запас, который мешает собрать следующий, и укажи оба остатка. Если не хватает обоих, выбери «Оба».	Make complete sets as shown. Find the maximum number, choose the supply that prevents another set and enter both leftovers. Choose Both if both run short.	按卡片组成完整套组。找出最多套数，选出限制下一套的原料，并填入两种余量。两者都不足时选“两者”。
+Собери состав по модели   •	Match the model   •	按模型组合   •
+В лотке	In tray	盘中
+Считай по буквам. Проверь и те лотки, где цель равна нулю.	Count by letter. Check the trays with a zero target too.	按字母计数。目标为零的托盘也要检查。
+Модель состоит из цветных шаров с буквами элементов. В формуле справа от буквы стоит число атомов этого элемента. Одна буква без числа обозначает один атом.	Each colored ball carries an element symbol. The subscript after a symbol counts atoms of that element. A symbol on its own means one atom.	每个彩色小球标有元素符号。符号右下方的数字表示该元素的原子数。没有下标表示一个原子。
+содержит	contains	含有
+атомов в одной модели. У тебя сейчас	atoms per model. You have	个原子。你现在有
+жетонов. Проверь каждую букву отдельно. Лоток показывает состав модели.	tokens. Check each symbol separately. Trays show the model's composition.	个筹码。逐个核对元素符号。托盘表示模型的组成。
+Добавить	Add	添加
+Восстанови связи   •	Restore the bonds   •	还原化学键   •
+Готовые узлы	Nodes ready	已完成节点
+•    Линия	•    Line	•    连线
+Сверь оба конца линии. У каждого узла нужна своя сумма.	Check both ends. Each node needs its own total.	检查连线两端。每个节点都有自己的目标总数。
+В модели каждую связь изображает один штрих. Двойная связь занимает два места у каждого соседа, тройная три. Все штрихи, касающиеся узла, входят в его сумму.	One stroke is one bond in this model. A double bond uses two slots on each atom, a triple bond uses three. Count all the strokes touching a node.	模型中每一笔代表一个键。双键占用两端原子的两个位置，三键占三个。数出与节点相连的所有线条。
+На концах линии сейчас	The endpoints now have	连线两端现有
+штрихов. Нужно	strokes. They need	笔。需要
+. Здесь у узлов заданы соседи. Модель показывает только штрихи.	. Each node has fixed neighbors. We show only the bond lines.	。各节点的相邻原子已固定。模型只显示键线。
+←→ линия   A или R1 добавить   L1 убрать	←→ line   A or R1 add   L1 remove	←→ 连线   A 或 R1 添加   L1 移除
+Связать	Bond	连键
+Уравняй атомы самыми малыми целыми числами	Balance atoms with the smallest integers	用最小整数配平原子数
+Проверь общий делитель и сократи все множители.	Find a common divisor and reduce all coefficients.	找出公因数，约简所有系数。
+Сверь по строкам число атомов каждой буквы слева и справа.	Check each row for equal atom counts on both sides.	逐行核对左右两侧的原子数。
+Коэффициент умножает целую карточку. Индексы внутри неё остаются на месте. Чтобы сбалансировать схему, уравняй число атомов каждого элемента по обе стороны.	A coefficient multiplies the entire card. Subscripts within it stay fixed. Balance the equation by matching the atom count for each element on both sides.	系数乘以整张卡片，内部的下标保持不变。要配平方程式，每种元素两侧的原子数都要相等。
+Атомов = число карточек × индекс элемента	Atoms = cards × element subscript	原子数 = 卡片数 × 元素下标
+Сверим	Check	检查
+. Слева	. Left	。左边
+, справа	, right	，右边
+. Разница по модулю	. Absolute difference	。差的绝对值
+. Схема сравнивает только числа атомов. Общий делитель множителей равен	. Only atom counts are compared. The common divisor of the coefficients is	。这里只比较原子数。各系数的公因数是
+Первый	First	第一种
+Второй	Second	第二种
+Оба	Both	两者
+Собери максимум наборов. Найди лимит и остатки	Make the most sets. Find the limit and leftovers	组成最多套组。找出限制原料和余量
+Хватит на ещё один набор. Добавь его первой кнопкой.	You have enough for another set. Add it with the first control.	还够再组一套。用第一项增加套数。
+Проверь, чего мало для следующего набора, и оба остатка.	Check what's missing for the next set and both leftovers.	检查下一套缺少什么，并核对两种余量。
+Карточки соединяются целыми наборами. Для каждого запаса раздели стартовое число на расход за один набор и округли вниз. Самый маленький результат задаёт предел.	Use whole sets. For each supply, divide the starting amount by the cost per set and round down. The smallest result gives the limit.	只能组成整套。分别用初始原料量除以每套用量，向下取整。较小的结果就是套数上限。
+Остаток = запас − наборы × расход	Leftover = supply − sets × cost per set	余量 = 库存 − 套数 × 每套用量
+Для первого запаса осталось	First supply remaining	第一种原料剩余
+. Так же проверь второй запас. Можно собрать лишь столько наборов, сколько допускают оба запаса.	. Check the second in the same way. The number of sets must work for both supplies.	。同样检查第二种原料。套数必须同时满足两种原料的限制。
+Остаток 1	Left over 1	余量 1
+Остаток 2	Left over 2	余量 2
+Занято / нужно	Used / needed	已有 / 需要
+Кольцо цвета мяты — узел готов	Mint ring = node ready	薄荷绿圆环表示节点完成
+Один шар — один атом	One ball = one atom	一个球代表一个原子
+Лотки с жетонами	Token trays	筹码托盘
+Цель узла	Node target	节点目标
+Выбранная линия	Selected line	所选连线
+Одинарная	Single	单键
+Тройная	Triple	三键
+По	Per set	每套
+Собрано	Assembled	已组成
+Золото • следующий набор	Gold • next set	金色 • 下一套
+Призма	Prism	棱镜
+Падение	Incidence	入射
+Экран	Screen	光屏
+Свеча	Candle	蜡烛
+Фокус	Focus	焦点
+Луч	Beam	光束
+Труба	Tube	镜筒
+Окуляр	Eyepiece	目镜
+Объектив	Objective	物镜
+вода	water	水
+стекло	glass	玻璃
+Углы отсчитывай от нормали — прямой под 90° к границе. Тонкая линия показывает отражение. В призме белый луч делится на цвета. Угол отклонения считай от исходного луча.	Measure angles from the normal, a line at 90° to the boundary. A thin line shows reflection. A prism splits white light into colors. Measure deviation from the original beam.	角度从法线量起。法线与界面成 90°。细线表示反射光。棱镜将白光分成彩色光。偏向角从原光线方向量起。
+Свеча слева, экран справа. Сдвинь экран к пересечению лучей. В режиме лупы найди точку встречи их продолжений слева. Фокус и расстояния заданы в сантиметрах.	Candle on the left, screen on the right. Move the screen to the ray crossing. With the magnifier, find where the rays would meet if extended to the left. Distances are in cm.	蜡烛在左，光屏在右。把光屏移至光线交点。使用放大镜时，向左延长光线并找到交点。焦距和距离都以厘米为单位。
+Меняй яркость A, B, C. Три полоски показывают красный, зелёный и синий каналы. Совмести концы полосок с белыми метками. У каждого луча свой вклад в каналы.	Adjust the brightness of A, B and C. The bars show red, green and blue. Match their ends to the white marks. Each beam contributes to the channels.	调整 A、B、C 的亮度。三条色带表示红、绿、蓝通道。将色带末端对准白色标记。每束光对各通道的贡献不同。
+Поставь окуляр так, чтобы после него лучи шли параллельно. Большая линза слева — объектив. Для микроскопа учитывай расстояние от образца до объектива.	Place the eyepiece so rays leave it parallel. The large lens on the left is the objective. For the microscope, include the sample-to-objective distance.	调整目镜位置，使出射光线平行。左边的大透镜是物镜。使用显微镜时，还要考虑样品到物镜的距离。
+↑↓ строка    ←→ настройка    A шаг    L1 R1 по 5	↑↓ row    ←→ adjust    A step    L1 R1 by 5	↑↓ 选行    ←→ 调整    A 单步    L1 R1 每次 5
+Получить угол преломления	Get a refraction angle of	使折射角达到
+Первый шаг полного отражения из	Find the first total reflection step from	找出首次全反射的角度，来自
+воды	water	水中
+Полное отражение	Total reflection	全反射
+Преломление	Refraction	折射
+Уменьши угол падения до границы выхода луча.	Reduce the incidence angle until the ray just emerges.	减小入射角，直到光线刚好射出。
+Угол считают от нормали. Подвигай падающий луч.	Measure from the normal. Move the incident ray.	从法线量角。移动入射光线。
+Показатель преломления n задаёт замедление света в среде. При переходе в воздух из воды или стекла луч может целиком отразиться обратно.	Refractive index n describes how much light slows in a medium. Light heading into air from water or glass can reflect entirely back inside.	折射率 n 反映光在介质中的减速程度。光从水或玻璃射向空气时，可能全部反射回去。
+Закон Снеллиуса    n1 × sin α = n2 × sin β	Snell's law    n1 × sin α = n2 × sin β	斯涅尔定律    n1 × sin α = n2 × sin β
+Для синуса выхода	Sine of exit angle	出射角的正弦
+Это больше 1. Выхода нет. Граница гладкая, поглощение в среде не учитываем.	Greater than 1, so no ray exits. We assume a smooth surface and no absorption.	大于 1，光线无法射出。假设界面光滑，忽略吸收。
+Отсюда угол	This gives an angle of	所以角度为
+. Берём один цвет и гладкую границу без поглощения.	. We use one color, a smooth surface and no absorption.	。使用单色光，假设界面光滑，不考虑吸收。
+Выведи три луча. Отклони зелёный на	Get all three rays out. Bend green by	让三束光都射出。绿光偏转
+Зелёный	Green	绿色
+отражён	reflected	反射
+Разброс	Spread	分散角
+нет выхода	no exit	未射出
+Увеличь угол падения или сузь призму.	Increase incidence or narrow the prism angle.	增大入射角或减小棱镜顶角。
+Сравни отклонение при двух соседних углах призмы.	Compare deviations at two adjacent prism angles.	比较相邻两个棱镜顶角对应的偏向角。
+В призме луч дважды меняет направление. Синий свет в этом стекле замедляется сильнее красного. Разное преломление цветов называют дисперсией.	Light bends twice in a prism. Blue light slows more than red in this glass. The different bending of colors is called dispersion.	光线在棱镜中偏折两次。这种玻璃中蓝光比红光慢。不同颜色的光折射程度不同，称为色散。
+Отклонение = падение + выход − угол призмы	Deviation = incidence + exit angle − prism angle	偏向角 = 入射角 + 出射角 − 棱镜顶角
+У второй грани 1,519 × sin	At the second face, 1.519 × sin	在第二个界面，1.519 × sin
+. Больше 1, луч отражается внутри. Для простоты следим только до первого отражения.	. Above 1, the ray reflects inside. We stop at the first reflection for simplicity.	。大于 1，光线在内部反射。为简化模型只追踪到第一次反射。
+Для зелёного	For green	对于绿光
+. Показатели стекла для трёх цветов от 1,514 до 1,528. Небольшие блики опущены.	. The three refractive indices range from 1.514 to 1.528. Faint reflections are omitted.	。三种颜色对应的折射率在 1.514 到 1.528 之间。忽略微弱反光。
+Лупа. Образ слева в	Magnifier. Image on left at	放大镜。左侧成像距离
+Резкость на экране в	Sharp image on screen at	光屏清晰成像距离
+Размер ×	Size ×	大小 ×
+Образ	Image	像
+на бесконечности	at infinity	在无穷远处
+справа	right	右侧
+слева	left	左侧
+Попробуй изменить расстояние между свечой и линзой.	Try changing the distance from candle to lens.	尝试改变蜡烛到透镜的距离。
+Сначала подведи экран к нужной отметке.	First move the screen to the target mark.	先把光屏移到目标刻度。
+Для лупы поставь свечу ближе фокуса.	For a magnifier, put the candle inside the focal length.	作放大镜时，把蜡烛放在焦距以内。
+Отодвинь предмет за фокус линзы.	Move the object beyond the focal point.	将物体移到焦点以外。
+Сравни отношение расстояний с нужным размером.	Compare the distance ratio with the target size.	比较距离比和目标放大倍数。
+Собирающая линза сводит лучи от одной точки в другую. Если предмет ближе фокуса, расходящиеся лучи кажутся идущими от увеличенного изображения за предметом.	A converging lens brings rays from one point to another. Inside the focal length, rays spread as if coming from a larger image behind the object.	凸透镜使同一点发出的光线会聚。物体位于焦距以内时，发散光线看似来自物体后方的放大虚像。
+1 / фокус = 1 / предмет + 1 / образ	1 / focal length = 1 / object distance + 1 / image distance	1 / 焦距 = 1 / 物距 + 1 / 像距
+на см.	per cm.	每厘米。
+Лучи параллельны.	The rays are parallel.	光线平行。
+Образ на	Image at	像的位置
+Берём тонкую линзу и лучи около оси. Минус означает образ слева.	We use a thin lens and rays near the axis. A minus sign puts the image on the left.	采用薄透镜和近轴光线。负号表示像在左侧。
+Собери цвет RGB	Make RGB	调出 RGB
+Получилось RGB	Result RGB	当前 RGB
+%    Шкала до 100%	%    Range to 100%	%    满刻度 100%
+Красный	Red	红色
+Синий	Blue	蓝色
+канал.	channel.	通道。
+Добавь свет этого цвета.	Add more light of this color.	增加这种颜色的光。
+Убавь вклад одного из лучей.	Reduce one beam's contribution.	减小一束光的贡献。
+Цветные источники складывают свет. Красный с зелёным даёт жёлтый. В поздних наборах одна лампа сразу меняет несколько каналов. Следи за тремя шкалами.	Colored lights add. Red and green make yellow. In later sets, one lamp changes several channels at once. Watch all three bars.	彩色光可以叠加。红光加绿光得到黄光。后面的组合中，一盏灯可同时改变多个通道。观察三条色带。
+Свет канала = вклад A + вклад B + вклад C	Channel light = A + B + C contributions	通道光强 = A 的贡献 + B 的贡献 + C 的贡献
+Красный канал	Red channel	红色通道
+%. Складываем линейные доли света. Цвет экрана приближён, фильтры заданы условно.	%. We add linear light intensities. Screen color is approximate and the filters are simplified.	%。光强按线性比例相加。屏幕颜色为近似值，滤光片为简化模型。
+Микроскоп	Microscope	显微镜
+Труба Галилея	Galilean telescope	伽利略望远镜
+Труба Кеплера	Keplerian telescope	开普勒望远镜
+Фокус на ∞   ×	Focus at ∞   ×	对焦无穷远   ×
+Нужна длина	Length needed	所需长度
+При фокусе ×	In focus ×	对焦时 ×
+Нет действительного образа у объектива	The objective forms no real image	物镜无法形成实像
+Сначала подбери увеличение, затем длину трубы.	Choose the magnification, then adjust the tube length.	先选放大倍数，再调镜筒长度。
+Сделай фокус объектива короче пути от образца.	Make the objective focal length shorter than the sample distance.	使物镜焦距小于样品到物镜的距离。
+Сдвинь окуляр до параллельности выходящих лучей.	Move the eyepiece until the outgoing rays are parallel.	移动目镜，让出射光线平行。
+Бери длину фокуса окуляра по модулю для деления.	Divide by the absolute value of the eyepiece focal length.	除以目镜焦距的绝对值。
+Объектив строит увеличенный образ рядом с окуляром. Окуляр служит лупой. Глаз отдыхает, когда промежуточный образ попадает в передний фокус окуляра.	The objective forms a magnified image near the eyepiece, which acts as a magnifier. The eye can relax when that image lies at the eyepiece's front focal point.	物镜在目镜附近形成放大的像，目镜相当于放大镜。中间像位于目镜前焦点时，眼睛可以放松。
+Увеличение = (образ / предмет) × (25 / окуляр)	Magnification = (image dist. / object dist.) × (25 / eyepiece f)	放大倍数 = (像距 / 物距) × (25 / 目镜焦距)
+При фокусировке (	When focused (	对焦时 (
+. Все длины в см. Для глаза берём 25 см. Линзы тонкие, лучи близки к оси.	. All lengths are in cm. We use 25 cm for the eye, thin lenses and rays near the axis.	。长度单位为厘米。明视距离取 25 厘米，采用薄透镜和近轴光线。
+Предмет в	The object is	物体距离物镜
+см от объектива при фокусе	cm from the objective. Its focal length is	厘米，物镜焦距为
+см. Для промежуточного образа справа нужно большее расстояние. Модель тонких линз.	cm. Move the object farther away to get a real image on the right. We use thin lenses.	厘米。要在右侧得到中间实像，需增大物距。这里采用薄透镜模型。
+Окуляр с отрицательным фокусом перехватывает лучи до их пересечения. Труба получается короче. Изображение далёкого предмета прямое.	A negative eyepiece intercepts rays before they cross. This shortens the tube and gives an upright view of a distant object.	负焦距目镜在光线交叉前截住光束，镜筒因此更短。远处物体成正立像。
+Дальний источник даёт почти параллельные лучи. Объектив строит образ у фокуса. Окуляр снова делает лучи параллельными. Изображение перевёрнуто.	Light from a distant source arrives nearly parallel. The objective forms an image near its focus. The eyepiece makes the rays parallel again. The image is inverted.	远处光源发出近乎平行的光。物镜在焦点附近成像，目镜使光线重新平行。成像倒立。
+Длина = фокус объектива + фокус окуляра	Length = objective focal length + eyepiece focal length	镜筒长度 = 物镜焦距 + 目镜焦距
+Для резкости	For sharp focus	清晰对焦时
+. Увеличение	. Magnification	。放大倍数
+. Считаем тонкие линзы и далёкие звёзды. Искажения опущены.	. Assume thin lenses and distant stars. We ignore distortion.	。假设采用薄透镜并观测遥远星体，忽略像差。
+воздух	air	空气
+Нормаль	Normal	法线
+Отражение	Reflection	反射
+Белый свет   ·   угол призмы	White light   ·   prism angle	白光   ·   棱镜顶角
+Отражён	Reflected	已反射
+Лупа    ·    продолжения лучей	Magnifier    ·    ray extensions	放大镜    ·    光线延长线
+Оптическая скамья	Optical bench	光具座
+Лучи параллельны	Parallel rays	光线平行
+Мнимый прямой образ	Upright virtual image	正立虚像
+В резкости	In focus	已对焦
+Перевёрнутый образ	Inverted image	倒立像
+Лампы и смеситель	Lamps and mixer	光源与混光器
+Смесь	Mix	混合
+Свет далёкой звезды	Light from a distant star	远处恒星的光
+Образец в	Sample	样品距离
+от объектива	from the objective	到物镜
+Предмет в фокусе или ближе	Object at or inside focus	物体在焦点或焦距内
+Настрой выходящие лучи	Adjust outgoing rays	调整出射光线
+Граница сред	Boundary	介质界面
+Яркость ламп	Lamp brightness	光源亮度
+Две линзы	Two lenses	两枚透镜
+Дисперсия	Dispersion	色散
+Лупа	Magnifier	放大镜
+n зелёного 1,519	Green n = 1.519	绿光 n = 1.519
+Воздух снаружи	Air outside	外部为空气
+Отсчёт от нормали	From the normal	从法线量起
+Ось в сантиметрах	Axis in cm	横轴单位为厘米
+Образ слева	Image on left	像在左侧
+Экран справа	Screen on right	光屏在右侧
+за шаг	per step	每步
+Предмет	Object	物体
+Окуляр с минусом	Negative eyepiece	负焦距目镜
+Источник на ∞	Source at ∞	无穷远光源
+км	km	千米
+Старт справа. Угол отсчитывается от касательной, положительный наклон направлен от планеты. Подгони обе высоты. Орбита не должна пересекать поверхность.	Launch from the right. Measure the angle from the tangent. Positive angles point away from the planet. Match both altitudes without crossing the surface.	从右侧发射。角度从切线量起，正角度朝远离行星的方向。让两个高度都达标，轨道不能穿过地表。
+Подбери высоту и скорость кругового полёта с заданным периодом. На круге ближняя и дальняя высоты совпадают. На большем радиусе круговая скорость ниже.	Choose the altitude and speed for a circular orbit with the target period. The low and high points have equal altitudes on a circle. A larger radius means lower circular speed.	调整高度和速度，使圆轨道周期达标。圆轨道的最低和最高点等高。半径越大，圆轨道速度越低。
+Первый импульс переносит дальний или ближний край эллипса на целевой круг. Второй выравнивает скорость. Знак минус означает торможение.	The first burn moves the near or far end of the ellipse to the target orbit. The second matches its circular speed. A minus sign means braking.	第一次变速将椭圆轨道的近拱点或远拱点移到目标圆轨道。第二次变速匹配圆轨道速度。负号表示减速。
+Для встречи с почтовой станцией подбери оба импульса, затем время ожидания. За полёт станция тоже движется. R1 повторяет перелёт от первого импульса.	To meet the mail station, set both burns and then the wait time. The station keeps moving during your flight. Press R1 to replay from the first burn.	要与邮站会合，先调两次变速，再调等待时间。飞行时邮站也在移动。按 R1 从第一次变速开始重播。
+Стрелки выбирают    A и L1 меняют    R1 повтор	Arrows select    A and L1 change    R1 replay	方向键选择    A 和 L1 调整    R1 重播
+Высоты орбиты от	Orbit altitudes from	轨道高度从
+до	to	至
+Скорость	Speed	速度
+Угол	Angle	角度
+Высоты от	Altitudes from	高度从
+Скорость меняет размер эллипса, угол влияет на вытянутость.	Speed changes the size of the ellipse. Angle changes its shape.	速度影响椭圆的大小，角度影响扁长程度。
+Параметр планеты μ =	Planet parameter μ =	行星引力参数 μ =
+км³/с². Радиус старта	km³/s². Initial radius	km³/s²。初始半径
+. По скорости получили большую полуось a =	. From speed we get semimajor axis a =	。由速度得到半长轴 a =
+. Высота отсчитывается от поверхности.	. Altitude is measured from the surface.	。高度从地表量起。
+Круговая орбита с периодом	Circular orbit with a period of	圆轨道周期
+Период	Period	周期
+·    Перепад высот	·    Altitude gap	·    高度差
+Подбери скорость, чтобы перепад высот стал нулевым.	Adjust speed until the altitude gap is zero.	调节速度，使高度差为零。
+Для большего периода нужен больший радиус.	A longer period requires a larger radius.	周期越长，所需半径越大。
+На расстоянии	At a distance of	距离行星中心
+от центра круговая скорость равна	from the center, circular speed is	时，圆轨道速度为
+. Период кругового движения здесь	. The circular period here is	。该处圆轨道周期为
+. Текущий период	. Current period	。当前周期
+Круговой перелёт	Orbit transfer	圆轨道转移
+·  высота	·  altitude	·  高度
+Импульс 1	Burn 1	变速 1
+Импульс 2	Burn 2	变速 2
+Запас Δv	Δv budget	Δv 预算
+·   Расход	·   Used	·   已用
+На финише	At arrival	到达时
+·   Разность скоростей	·   Speed difference	·   速度差
+Меняй первый импульс до совпадения высот.	Adjust the first burn to match the target altitude.	调整第一次变速，使高度达标。
+Вторым импульсом убери разницу круговых скоростей.	Use the second burn to match circular speed.	用第二次变速匹配圆轨道速度。
+Сдвинь время старта, пока станция не встретит корабль.	Shift launch time until the station meets the ship.	调整出发时间，让飞船与邮站会合。
+Полуоборот до высоты	Half an orbit to altitude	半圈飞至高度
+занимает	takes	用时
+. На финише отличие от круговой скорости	. At arrival the difference from circular speed is	。到达时与圆轨道速度相差
+. Импульсы мгновенные, сопротивления нет.	. Burns are instantaneous. We ignore drag.	。假设瞬时变速，忽略阻力。
+Траектория пересекает поверхность	Path crosses the surface	轨迹穿过地表
+Полёт	Flight	飞行
+Ускорено	Fast forward	加速播放
+Высота старта	Launch altitude	起始高度
+Нижняя точка	Low point	最低点
+Верхняя точка	High point	最高点
+Наклон к касательной	Angle to tangent	与切线夹角
+Радиус от центра	Orbital radius	轨道半径
+Для круга	For a circle	圆轨道
+Период сейчас	Current period	当前周期
+Высота после дуги	Arrival altitude	到达高度
+Отличие от круговой	Speed vs. circular orbit	与圆轨道速度差
+Положение станции	Station position	邮站位置
+Время перелёта	Flight time	飞行时间
+Ф	F	F
+Пустая ячейка	Empty cell	空格
+Повтор следующей команды	Repeat next command	重复下一条指令
+Шаг, если свободно	Step if clear	路通就走一步
+Выполнить строку Ф	Run row F	执行 F 行
+Прибавить 1 к N	Add 1 to N	N 加 1
+Вычесть 1 из N	Subtract 1 from N	N 减 1
+Повторить N раз	Repeat N times	重复 N 次
+После знака повтора нужна команда.	A repeat sign needs a command after it.	重复符号后要有一条指令。
+Ставь повтор перед одной командой.	Put a repeat sign before a single command.	把重复符号放在一条指令之前。
+Внутри Ф нельзя снова вызывать Ф.	F can't call itself.	F 内不能再次调用 F。
+Заполни нижнюю строку Ф.	Fill in row F at the bottom.	填写下方的 F 行。
+Переменная N должна быть от 1 до 4.	N must stay between 1 and 4.	变量 N 必须在 1 到 4 之间。
+Программа слишком длинная.	The program is too long.	程序太长。
+На пути дом или край. Измени шаг	House or map edge ahead. Change step	前方是房屋或地图边界。修改步骤
+Маршрут слишком длинный.	Route too long.	路线太长。
+Сократи запись. Удали лишние команды по L1.	Shorten the code. Use L1 to erase extra commands.	精简程序，按 L1 删除多余指令。
+Выбери первый шаг и запусти программу по R1.	Pick the first step. Press R1 to run the program.	选择第一步，按 R1 运行程序。
+Посети все конверты, затем вернись на почту.	Visit every envelope, then return to the post office.	收集所有信封，再返回邮局。
+Закончи путь на красном почтовом ящике.	End your route at the red mailbox.	在红色邮筒处结束路线。
+Поставь ×2, ×3 или ×4 перед повторяемым шагом.	Put ×2, ×3 or ×4 before the step to repeat.	在要重复的步骤前加上 ×2、×3 或 ×4。
+Проверь путь и на свободной клетке, и у стены.	Test the path both on open ground and at a wall.	在空地和墙边都要检查通路。
+Вызови строку Ф хотя бы дважды.	Call row F at least twice.	至少调用两次 F 行。
+Увеличь N и повтори команду знаком ×N.	Increase N, then repeat a command with ×N.	增大 N，再用 ×N 重复一条指令。
+Примени N−, чтобы уменьшить переменную.	Use N− to decrease the variable.	用 N− 减小变量。
+Собери все конверты и остановись у красного ящика. Команды выполняются слева направо, строка за строкой. Стрелка означает один шаг по экрану.	Collect all the envelopes and stop at the red mailbox. Commands run left to right, one row at a time. Each arrow moves one step on the screen.	收集所有信封，停在红色邮筒处。指令逐行从左向右执行。每个箭头表示在屏幕上移动一步。
+Знак ×3 перед стрелкой повторит следующий шаг трижды. Запиши путь короче с помощью хотя бы одного повтора. Пустая клетка сразу после знака запрещена.	Place ×3 before an arrow to repeat that step three times. Use at least one repeat to shorten the code. Don't leave a gap after a repeat sign.	箭头前的 ×3 表示走三次。至少用一次重复来缩短代码。重复符号后不能留空。
+Знак ? перед стрелкой пропускает шаг, если путь закрыт. Применяй условие и на свободной клетке, и у стены. Например, ×4 ?→ доведёт до стены в пределах 4 шагов.	A ? before an arrow skips a blocked step. Use the test on an open tile and at a wall. For example, ×4 ?→ moves up to four steps right, stopping at a wall.	箭头前加 ? 表示遇到障碍就跳过这一步。在空地和墙边都要使用判断。例如 ×4 ?→ 最多向右走四步，遇墙停下。
+Ф вызывает нижнюю строку. В задачах 7–10 есть переменная N от 1 до 4. Сначала N = 1. Команды N+ и N− меняют её на 1. ×N повторяет следующую команду N раз.	F calls the bottom row. Problems 7–10 add a variable N from 1 to 4, starting at 1. N+ and N− change it by 1. ×N repeats the next command N times.	F 调用下方一行。第 7–10 题有变量 N，范围为 1 至 4，初始为 1。N+ 与 N− 让它加减 1。×N 将下一条指令重复 N 次。
+Доставь письма	Deliver the mail	投递信件
+Примени повтор	Use a repeat	使用重复
+Проверь путь у стены и на дороге	Test at a wall and on the road	在墙边和道路上检查通路
+Вызови Ф хотя бы дважды	Call F at least twice	至少调用两次 F
+Ф от 2 раз, N+, N− и ×N	Call F twice or more, use N+, N− and ×N	调用 F 至少两次，使用 N+、N− 和 ×N
+Ф от 2 раз, увеличь N и примени ×N	Call F twice or more, raise N and use ×N	调用 F 至少两次，增大 N 并使用 ×N
+·  до	·  up to	·  最多
+команд	commands	条指令
+Письма	Letters	信件
+·   Шаги	·   Steps	·   步数
+·   Команды	·   Commands	·   指令
+Программа завершена	Program finished	程序结束
+Робот в пути	Robot moving	机器人移动中
+Маршрут готов. Нажми R1 и проследи за роботом.	Route ready. Press R1 to watch the robot.	路线已就绪。按 R1 观察机器人。
+1 стрелка = 1 шаг	1 arrow = 1 step	一个箭头走一步
+?→ = шаг вправо, если путь открыт	?→ = step right if clear	?→ = 右侧畅通就向右走一步
+Ф = вызов нижней строки	F = call the bottom row	F = 调用下方一行
+N = 1     N+   ×N   →     даёт два шага вправо	N = 1     N+   ×N   →     moves two steps right	N = 1     N+   ×N   →     向右走两步
+В записи	Code has	程序中有
+команд. Робот делает	commands. The robot takes	条指令。机器人走了
+шагов. Проверок пути	steps. Path checks	步。通路检查次数
+, пропусков	, skips	，跳过次数
+, вызовов Ф	, calls to F	，调用 F 次数
+Все письма у цели.	All mail delivered.	所有信件已送达。
+Звезда за кратчайший путь!	A star for the shortest route!	最短路线，获得星星！
+Звезда за минимум шагов ·	Fewest steps for a star ·	获星所需最少步数 ·
+←→ ячейка   ↑↓ команда   L1 стереть   R1 пуск	←→ cell   ↑↓ command   L1 erase   R1 run	←→ 选格   ↑↓ 指令   L1 删除   R1 运行
+Стрелки перемещают    A меняет клетку    L1 к коду	Arrows move    A changes tile    L1 to code	方向键移动    A 改变方格    L1 回到代码
+Нажми A, чтобы менять карту опыта	Press A to edit the experiment map	按 A 编辑实验地图
+Клетка	Cell	方格
+Карта	Map	地图
+Команда	Command	指令
+Карта · письмо / дом / дорога	Map · letter / house / road	地图 · 信件 / 房屋 / 道路
+Кадр	Frame	帧
+·   пропуск	·   skip	·   跳过
+От робота к красному ящику	From robot to red mailbox	从机器人到红色邮筒
+Звезда за кратчайший путь ·	Star for shortest path ·	最短路线奖励星星 ·
+Программа	Program	程序
+Процедура Ф	Procedure F	子程序 F
+?→   если путь свободен	?→   if the path is clear	?→   前方畅通时
+Собери все конверты	Collect all envelopes	收集所有信封
+Знак перед командой	Sign before command	指令前的符号
+Иначе пропусти шаг	Otherwise skip a step	否则跳过此步
+Редактор карты	Map editor	地图编辑器
+Карта после последней ячейки	Map follows the last cell	最后一格后进入地图
+R1 снова к записи	R1 back to code	R1 回到代码
+N от 1 до 4  ·  старт с 1	N from 1 to 4  ·  starts at 1	N 为 1 至 4  ·  初始值 1
+L1 очистит ячейку	L1 clears cell	L1 清空方格
+Меняй уровень воды в башне и высоту закрытого крана. За каждый метр ниже поверхности давление воды в кране возрастает на 10 кПа. Шкала начинается от земли.	Change the tower's water level and the height of the closed tap. Each meter below the surface adds 10 kPa of pressure at the tap. The scale starts at ground level.	调整水塔水位和关闭的水龙头高度。水面下每深 1 米，水龙头处的压强增加 10 kPa。刻度从地面算起。
+Задай начальные уровни и площади дна. Кран между баками откроется сам. Дождись выравнивания уровней или смотри расчёт внизу. Один кубический дециметр равен литру.	Set initial levels and base areas. The valve between the tanks opens automatically. Wait for the levels to equalize or read the calculation below. One cubic decimeter is a liter.	设置初始水位和底面积。水箱间的阀门会自动打开。等待水位相同，或查看下方计算。1 立方分米等于 1 升。
+Стрелками выбери вентиль или насос. Кнопка A открывает и закрывает ветвь или меняет напор. Число R показывает, сколько кПа нужно для потока 1 л/мин.	Select a valve or pump with the arrows. Press A to open or close a branch, or adjust pump pressure. R gives the kPa needed for 1 L/min of flow.	用方向键选择阀门或水泵。按 A 开关支路或调整泵压。R 表示达到 1 升/分流量所需的压差，单位为 kPa。
+Малый поршень давит вниз, большой движется вверх. Установи силу и ход. Подбери площадь поршня там, где это доступно. Показан один рабочий ход в замедленном повторе.	The small piston pushes down and the large one rises. Set force and stroke. Change piston area where available. Watch a single stroke replay in slow motion.	小活塞下压，大活塞上升。设置力和行程。条件允许时调整活塞面积。画面慢放一次工作行程。
+кПа	kPa	kPa
+дм²	dm²	dm²
+см²	cm²	cm²
+л/мин	L/min	升/分
+Установи давление у крана	Set tap pressure to	将水龙头压强调至
+· кран ≥	· tap ≥	· 龙头高度 ≥
+Уровень	Level	水位
+·   кран	·   tap	·   龙头
+·   давление	·   pressure	·   压强
+В открытом баке поверхность воды под атмосферным давлением. У закрытого крана манометр показывает добавку от столба воды. Вес литра воды принимаем за 10 Н.	The open tank surface is at atmospheric pressure. At a closed tap the gauge shows the extra pressure of the water column. We take 1 L of water to weigh 10 N.	敞口水箱的水面受大气压。关闭水龙头时，压力表显示水柱产生的额外压强。取每升水重 10 N。
+Давление сверх атмосферного = 10 кПа × глубина в м	Gauge pressure = 10 kPa × depth in m	表压 = 10 kPa × 深度米数
+Перепад высот	Height difference	高度差
+Кран выше поверхности воды. Вода до него не доходит, манометр в опорожнённой трубе показывает 0 кПа.	The tap is above the water surface. Water can't reach it. The gauge on the empty pipe reads 0 kPa.	水龙头高于水面，水流不到那里。空管中的压力表读数为 0 kPa。
+У крана получаем	At the tap we get	水龙头处得到
+. Форма бака и изгиб трубы на результат не влияют.	. The tank shape and pipe bends don't affect this result.	。水箱形状和管道弯曲不影响结果。
+Подними кран до нужной высоты и настрой башню.	Raise the tap to the required height and adjust the tower.	把水龙头升到指定高度，再调整水塔。
+Раздели нужное давление на 10 и найди перепад высот.	Divide target pressure by 10 to find the height difference.	目标压强除以 10 即为高度差。
+Уровень воды	Water level	水位
+Высота крана	Tap height	龙头高度
+После открытия крана получи уровень	Open the valve to reach a level of	打开阀门后水位达到
+дм	dm	分米
+· всего	· total	· 总量
+Всего	Total	总量
+л   ·   общий уровень	L   ·   shared level	升   ·   共同水位
+Вода течёт из бака с более высоким уровнем, пока поверхности не сравняются. Оба бака открыты. Учитываем всю воду в баках, объём трубки считаем малым.	Water flows from the higher tank until the surfaces are level. Both tanks are open. Count all the water in them and ignore the small pipe volume.	水从水位高的水箱流出，直到水面齐平。两个箱子都敞口。计入两箱中的全部水量，忽略细管容积。
+Общий уровень = весь объём / сумма площадей дна	Final level = total volume / combined base area	共同水位 = 总体积 / 底面积之和
+Бак А содержит	Tank A holds	水箱 A 有
+л. В баке Б	L. Tank B holds	升。水箱 B 有
+л. Общий уровень	L. Final level	升。共同水位
+дм. Перетечёт	dm. Water transferred	分米。转移水量
+л.	L.	升。
+Раздели нужный объём на уровень. Это сумма площадей.	Divide target volume by level to get the combined area.	目标体积除以水位，得到底面积之和。
+Нужный объём равен уровню, умноженному на сумму площадей.	Target volume equals level times combined area.	目标体积等于水位乘以底面积之和。
+Уровень Б	Level B	水位 B
+Дно Б	Base B	底面 B
+Уровень А	Level A	水位 A
+Дно А	Base A	底面 A
+Подай ровно	Deliver exactly	精确供水
+· открыто ветвей ≤	· open branches ≤	· 开启支路数 ≤
+Насос	Pump	水泵
+·   открыто	·   open	·   已开
+·   поток	·   flow	·   流量
+В каждой открытой ветви один перепад давления. В этой модели расход растёт прямо с давлением. Насос держит его постоянным при любом наборе открытых ветвей.	Every open branch has the same pressure drop. Here, flow is proportional to pressure drop. The pump keeps it steady regardless of how many branches are open.	每条开通支路的压差相同。模型中流量与压差成正比。无论开多少条支路，水泵都保持压差恒定。
+Расход ветви = перепад давления / сопротивление R	Branch flow = pressure drop / resistance R	支路流量 = 压差 / 阻力 R
+Для открытой ветви с R =	For an open branch with R =	对于已开支路，R =
+получим	we get	得到
+. Сумма четырёх расходов сейчас	. The four flows add up to	。四条支路的总流量为
+Закрой лишние ветви и подбери давление насоса.	Close extra branches and adjust the pump pressure.	关闭多余支路，调节泵压。
+Больше воды проходит через ветвь с меньшим R.	A branch with lower R carries more water.	R 越小的支路，流量越大。
+Закрой часть ветвей. Сложи расходы оставшихся.	Close some branches. Add the remaining flows.	关闭部分支路。把其余支路的流量相加。
+Настроить	Adjust	调节
+Закрыть	Close	关闭
+↑↓ выбор    A и R1 изменить    L1 назад	↑↓ select    A and R1 change    L1 back	↑↓ 选择    A 和 R1 调整    L1 上一项
+На выходе нужны	Output needed	所需输出
+Н и ход	N and a stroke of	N，行程为
+Давление	Pressure	压强
+кПа   ·   выход	kPa   ·   output	kPa   ·   输出
+Н   ·   ход	N   ·   stroke	N   ·   行程
+Давление передаётся через жидкость к большому поршню. Его площадь даёт выигрыш в силе. Потери и вес поршней опускаем. Вытесненные объёмы одинаковы.	Fluid transmits pressure to the large piston. Its area multiplies the force. Ignore losses and piston weight. Both pistons displace the same volume.	液体将压强传到大活塞。大活塞的面积使力增大。忽略损耗和活塞自重。两活塞排开的体积相同。
+Сила / площадь одинакова · ход × площадь постоянен	Equal force / area · constant stroke × area	力 / 面积相等 · 行程 × 面积不变
+Отношение площадей	Area ratio	面积比
+. Сила	. Force	。力
+Н. Ход	N. Stroke	N。行程
+см. Сжатием жидкости пренебрегаем.	cm. We ignore compression of the fluid.	厘米。忽略液体压缩。
+Раздели нужную силу на отношение площадей.	Divide target force by the area ratio.	将所需的力除以面积比。
+Умножь нужный подъём на отношение площадей поршней.	Multiply the required lift by the piston area ratio.	将所需提升高度乘以活塞面积比。
+Сила вниз	Down force	下压力
+Ход вниз	Down stroke	下压行程
+Малый	Small	小活塞
+Большой	Large	大活塞
+Кран	Tap	水龙头
+Манометр	Gauge	压力表
+Труба сухая	Dry pipe	管内无水
+Кран закрыт	Tap closed	龙头关闭
+· дно	· base	· 底面
+Бак А	Tank A	水箱 A
+Бак Б	Tank B	水箱 B
+Итог	Result	结果
+До открытия	Before opening	打开前
+Уровни равны	Levels equal	水位相同
+После выравнивания	After leveling	齐平后
+Вода из А в Б	Water from A to B	水从 A 流向 B
+Вода из Б в А	Water from B to A	水从 B 流向 A
+Вентили	Valves	阀门
+Сопротивление	Resistance	阻力
+30–120 кПа	30–120 kPa	30–120 kPa
+Меняй давление насоса шагом 30 кПа	Change pump pressure in steps of 30 kPa	泵压每次调整 30 kPa
+· при открытии	· when open	· 开启时
+Площадь	Area	面积
+Ход поршней	Piston stroke	活塞行程
+Конец хода	End of stroke	行程结束
+Начало хода	Start of stroke	行程开始
+Подъём	Lift	提升
+Влага	Moisture	水分
+Остудить	Cool	降温
+Запад	West	西
+Восток	East	东
+Путь	Distance	距离
+Почва	Soil	土壤
+на	by	降低
+гПа	hPa	hPa
+из 6	of 6	/ 6
+песок	sand	沙地
+луг	meadow	草地
+болото	marsh	沼泽
+Охлаждай воздух в закрытом сосуде. При насыщении лишний пар станет каплями. Влага задаёт начальную влажность. Измени её, если вторая шкала открыта.	Cool the air in a sealed jar. At saturation, excess vapor forms droplets. Moisture sets the initial humidity. Adjust it when the second scale is available.	冷却密闭容器内的空气。饱和后多余水蒸气会凝结成水滴。水分设定初始湿度。第二条刻度可用时，可以调整。
+Запад слева, восток справа. Настрой давление в обеих точках. Сравни скорость после минуты разгона. Если путь меняется, проверь его длину и среднее давление.	West is left, east is right. Set the pressure at each station. Compare wind speed after a minute. If you can change the distance, check that and the mean pressure.	左西右东。设置两地气压，比较加速一分钟后的风速。若距离可调，检查距离和平均气压。
+Воздух идёт через хребет и оставляет воду на склоне подъёма. Меняй высоту, ветер и влажность у подножия. Количество осадков дано на килограмм сухого воздуха.	Air crosses the ridge and drops rain on the rising slope. Change height, wind and humidity at the foot. Rainfall is measured per kilogram of dry air.	空气翻过山脊，在迎风坡降水。改变山高、风向和山脚湿度。降水量按每千克干空气计算。
+Море слева, берег справа. Выбери время наблюдения. Солнце греет с 6 до 18 ч. Песок прогревается быстрее луга и болота. Следи за направлением нижней стрелки.	Sea on the left, land on the right. Choose an observation time. The sun heats from 6 to 18 h. Sand warms faster than grass or marsh. Watch the lower arrow.	左边是海，右边是陆地。选择观察时刻。日照从 6 时到 18 时。沙地比草地和沼泽升温快。观察下方箭头的方向。
+↑↓ строка    ←→ настройка    A шаг    L1 назад	↑↓ row    ←→ adjust    A step    L1 back	↑↓ 选行    ←→ 调整    A 单步    L1 上一步
+Получи	Reach	达到
+°C и	°C and	°C 且
+капли	droplets	水滴
+г в 1 м³	g in 1 m³	克/立方米
+влажность	humidity	湿度
+% без капель	% with no droplets	%，无水滴
+°C    Влажность	°C    Humidity	°C    湿度
+%    Капли	%    Droplets	%    水滴
+Остуди воздух сильнее до нужной температуры.	Cool the air further to reach the target.	继续冷却空气至目标温度。
+Уменьши охлаждение до нужной температуры.	Reduce cooling to reach the target.	减少冷却量至目标温度。
+Добавь пара в начале опыта.	Add more vapor at the start.	在开始时增加水蒸气。
+Уменьши начальную влажность.	Lower the initial humidity.	降低初始湿度。
+При охлаждении всё меньше воды может оставаться паром. При влажности 100% пар насыщен. Дальше образуются капельки, из которых состоит туман.	As air cools, less water can remain as vapor. At 100% humidity the vapor is saturated. Further cooling forms droplets, the tiny drops we see as fog.	空气越冷，能以气态存在的水越少。湿度达到 100% 时水蒸气饱和。继续降温会形成小水滴，许多小水滴就形成雾。
+Вода в каплях = весь запас − оставшийся пар	Droplet mass = total water − remaining vapor	水滴质量 = 总水量 − 剩余水蒸气质量
+В 1 м³ из	In 1 m³, out of	在 1 立方米中，原有
+г воды осталось паром	g of water, vapor accounts for	克水，其中仍为水蒸气的有
+г. В каплях около	g. Droplets account for about	克。水滴约有
+г. Охлаждаем при постоянном объёме, теплоту конденсации отводим.	g. Volume stays constant and condensation heat is removed.	克。冷却时体积不变，并移走凝结放出的热量。
+За 1 мин	After 1 min	1 分钟后
+Среднее	Mean	平均值
+Поток	Flow	气流
+Раздвинь станции до нужного расстояния.	Move the stations farther apart to reach the target distance.	拉开两个气象站的距离，达到目标间距。
+Подними давление со стороны хвоста стрелки.	Raise pressure at the tail of the arrow.	提高箭尾一侧的气压。
+Сблизь давления или раздвинь станции.	Reduce the pressure gap or move the stations apart.	减小气压差，或增大站点间距。
+Увеличь разницу давлений.	Increase the pressure difference.	增大气压差。
+Для сдвига среднего меняй оба давления поровну.	Change both pressures equally to shift the mean.	等量调节两个气压值，改变平均气压。
+Из покоя воздух разгоняется от высокого давления к низкому. Чем ближе станции при той же разнице, тем сильнее толчок на каждый метр.	Air accelerates from rest toward lower pressure. For the same pressure difference, closer stations give a steeper pressure gradient.	空气从静止开始由高压处向低压处加速。气压差相同时，站点越近，每米的气压变化越大。
+Скорость ≈ Δ давления × время / (плотность × путь)	Speed ≈ pressure difference × time / (density × distance)	速度 ≈ 气压差 × 时间 / (密度 × 距离)
+По модулю	Magnitude	大小
+Па × 60 с / (1,2 ×	Pa × 60 s / (1.2 ×	Pa × 60 s / (1.2 ×
+м/с. Плотность 1,2 кг/м³. Считаем первую минуту без трения и вращения Земли.	m/s. Air density is 1.2 kg/m³. For the first minute, ignore friction and Earth's rotation.	米/秒。空气密度为 1.2 kg/m³。只算第一分钟，忽略摩擦和地球自转。
+г/кг на	g/kg on the	g/kg，位于
+восточном	east	东
+западном	west	西
+склоне	slope	坡
+Осадки	Rainfall	降水量
+г/кг    Вершина	g/kg    Summit	g/kg    山顶
+°C    За горой	°C    Beyond ridge	°C    山后
+Направь ветер так, чтобы воздух шёл вверх у цели.	Set the wind so air rises on the target slope.	调整风向，让空气在目标山坡上升。
+Подними хребет или добавь влаги на входе.	Raise the ridge or increase the incoming moisture.	升高山脊或增加初始水分。
+Уменьши подъём или начальную влажность.	Lower the ridge or reduce initial humidity.	降低山脊或减小初始湿度。
+На подъёме воздух расширяется и остывает. Пар превращается в капли и выделяет тепло. За перевалом более сухой воздух сжимается и нагревается.	Rising air expands and cools. Vapor turns into droplets and releases heat. On the other side, drier air compresses and warms.	空气上升时膨胀冷却。水蒸气凝结成水滴并放热。翻过山口后，较干的空气受压升温。
+Осадки = пар у подножия − пар на вершине	Rainfall = vapor at the foot − vapor at the summit	降水量 = 山脚水汽量 − 山顶水汽量
+На 1 кг сухого воздуха	Per kg of dry air,	每千克干空气产生
+г осадков. В модели вся вода сразу выпадает. На спуске температура растёт на 1 °C за 100 м.	g of rain. All condensed water falls at once. Descending air warms 1 °C per 100 m.	克降水。模型中凝结水立即落下。下降时每 100 米升温 1 °C。
+Бриз	Breeze	微风
+Суша ≈	Land ≈	陆地 ≈
+Море	Sea	海洋
+°C    Суша	°C    Land	°C    陆地
+°C    Бриз	°C    Breeze	°C    微风
+Поймай час, когда земля теплее моря.	Find an hour when land is warmer than sea.	找出陆地比海洋温暖的时刻。
+Ищи час после остывания суши.	Try an hour after the land has cooled.	试试陆地降温之后的时刻。
+Меняй час. Сильнее разница температур — сильнее бриз.	Change the hour. A larger temperature gap makes a stronger breeze.	改变时刻。温差越大，风越强。
+Днём суша быстро нагревается и тёплый воздух поднимается. С моря приходит прохлада. Ночью земля остывает быстрее воды, и бриз разворачивается.	By day, land heats quickly and warm air rises. Cooler air moves in from the sea. At night land cools faster than water and the breeze reverses.	白天陆地升温快，暖空气上升。凉空气从海上吹来。夜晚陆地比水降温快，风向随之反转。
+Бриз у земли ≈ 0,75 × (суша − море)	Surface breeze ≈ 0.75 × (land − sea)	近地面风速 ≈ 0.75 × (陆温 − 海温)
+ч получаем 0,75 × (	h we get 0.75 × (	时得到 0.75 × (
+м/с. Коэффициент учебный. Вода запасает больше тепла. Общего ветра нет.	m/s. This is a teaching coefficient. Water stores more heat. There is no background wind.	米/秒。系数仅供教学。水能储存更多热量。模型不计背景风。
+Воздух 1 м³	1 m³ of air	1 立方米空气
+Пар	Vapor	水汽
+Капли	Droplets	水滴
+°C    Роса при	°C    Dew at	°C    露点
+Штиль	Calm	无风
+°C у моря	°C at sea	°C 海边
+Облако от	Cloud from	云底高度
+Подъём без дождя	Dry ascent	上升无雨
+Суша	Land	陆地
+Грунт —	Soil —	地面 —
+Сосуд	Jar	容器
+Барометры	Barometers	气压计
+На старте	At start	初始
+г/м³	g/m³	g/m³
+день	day	白天
+ночь	night	夜晚
+←  меньше     больше  →	←  less     more  →	←  减少     增加  →

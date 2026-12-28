@@ -1,0 +1,16 @@
+.git
+.github
+.gitignore
+**/.DS_Store
+**/._*
+**/__pycache__
+**/saves
+**/*.log
+**/.pocket-lab
+**/players.a
+**/players.b
+dist
+build
+out
+media
+README.md

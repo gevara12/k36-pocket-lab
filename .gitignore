@@ -1,0 +1,16 @@
+/dist/
+/build/
+/out/
+*.log
+*.writing
+*.o
+*.pack
+*.art
+.DS_Store
+._*
+__pycache__/
+*.pyc
+saves/
+.pocket-lab/
+players.a
+players.b
